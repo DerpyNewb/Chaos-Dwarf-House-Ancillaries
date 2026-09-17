@@ -63,6 +63,8 @@ cm:set_non_scripted_ancillaries_disabled(true)   -- curate the whole economy
 
 ## Recommended: a rarity ladder, one route per rung
 
+> **The salvage sink is dropped — decided 2026-09-17.** It was never built: `ancillary_salvage_resources_tables` has never been in any version of the pack. It is not coming. The 344 non-Uniques already ship `can_be_destroyed = true`, so a player can bin one through the game's own UI; what they do not get is resources back, and that is the whole of what was lost. The menu row above stays because it is a true statement about vanilla, not a plan.
+
 Each rung uses a different system, so nothing competes and every tier feels different.
 
 | Rung | Route | Cost | New tables |
@@ -71,7 +73,6 @@ Each rung uses a different system, so nothing competes and every tier feels diff
 | **Uncommon** (90) | Hell-Forge commission — a cheap ritual | Labour | rituals + `ritual_payload_ancillaries` |
 | **Rare** (130/145) | Hell-Forge commission — an expensive ritual | Labour + Armaments | same set |
 | **Unique** (200) | claiming that house's **Tower of Zharr seat** | a seat | `ritual_payload_ancillaries` on the seat's payload, or Lua on `RitualCompletedEvent` |
-| *(sink)* | scrap anything back into Labour | — | `ancillary_salvage_resources` |
 
 Why this shape:
 
@@ -83,7 +84,7 @@ Why this shape:
 - **The middle rungs reuse the Hell-Forge fiction** and the two pooled resources the mod
   already runs on. It is the Dwarf forge with the serial numbers filed off, which is exactly
   what a Chaos Dwarf forge should be.
-- **Commons stay random**, so there is always background churn to salvage.
+- **Commons stay random**, so there is always background churn.
 
 ## The wrinkle worth knowing before building
 
