@@ -1,0 +1,7 @@
+component	icon	state	sort_order
+#campaign_payload_ui_details_tables;2;db/campaign_payload_ui_details_tables/derpy_chd_house_anc_commission
+derpy_chd_commission_exhausted	ui/skins/default/icon_alert_message.png	negative	0
+derpy_chd_binding_kept	ui/skins/default/icon_check.png	default	0
+derpy_chd_binding_risk	ui/skins/default/icon_alert_message.png	default	0
+derpy_chd_binding_great	ui/skins/default/icon_alert_message.png	default	0
+derpy_chd_binding_melt	ui/skins/default/icon_check.png	default	0

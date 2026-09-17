@@ -1,0 +1,4 @@
+group	id	priority
+#campaign_group_members_tables;1;db/campaign_group_members_tables/derpy_chd_house_anc_commission
+derpy_chd_event_feed_binding_good	derpy_chd_event_feed_binding_good	0
+derpy_chd_event_feed_binding_bad	derpy_chd_event_feed_binding_bad	0

@@ -1,0 +1,4 @@
+effect	icon	priority	icon_negative	category	is_positive_value_good
+#effects_tables;0;db/effects_tables/derpy_chd_house_anc_commission
+derpy_chd_commission_cooldown_mod	chd_hellforge.png	1	chd_hellforge.png	campaign	false
+derpy_chd_commission_cost_mod	chd_armaments.png	1	chd_armaments.png	campaign	false

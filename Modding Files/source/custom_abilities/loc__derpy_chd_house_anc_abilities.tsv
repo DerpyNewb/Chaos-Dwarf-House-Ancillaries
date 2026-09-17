@@ -1,0 +1,92 @@
+key	text	tooltip
+#Loc;1;text/db/derpy_chd_house_anc_abilities.loc
+unit_abilities_onscreen_name_derpy_chd_abil_ruinous_edge	Ruinous Edge	false
+unit_abilities_tooltip_text_derpy_chd_abil_ruinous_edge	The edge does not dull so much as decide. For a while, nothing it meets keeps its shape.	false
+effects_description_derpy_chd_effect_ability_enable_ruinous_edge	Ability: "Ruinous Edge"	false
+unit_abilities_onscreen_name_derpy_chd_abil_tithe_of_blood	Tithe of Blood	false
+unit_abilities_tooltip_text_derpy_chd_abil_tithe_of_blood	The House collects. What is owed is taken out of whoever is standing closest.	false
+effects_description_derpy_chd_effect_ability_enable_tithe_of_blood	Ability: "Tithe of Blood"	false
+unit_abilities_onscreen_name_derpy_chd_abil_slag_temper	Slag-Temper	false
+unit_abilities_tooltip_text_derpy_chd_abil_slag_temper	Heat left in from the forge and never let out. The metal remembers the furnace and behaves accordingly.	false
+effects_description_derpy_chd_effect_ability_enable_slag_temper	Ability: "Slag-Temper"	false
+unit_abilities_onscreen_name_derpy_chd_abil_oathbreakers_due	Oathbreaker's Due	false
+unit_abilities_tooltip_text_derpy_chd_abil_oathbreakers_due	Sworn on, then broken. The weapon has an opinion about that and expresses it at length.	false
+effects_description_derpy_chd_effect_ability_enable_oathbreakers_due	Ability: "Oathbreaker's Due"	false
+unit_abilities_onscreen_name_derpy_chd_abil_rendering_stroke	Rendering Stroke	false
+unit_abilities_tooltip_text_derpy_chd_abil_rendering_stroke	Not aimed at the armour. Aimed at the seam, and through it.	false
+effects_description_derpy_chd_effect_ability_enable_rendering_stroke	Ability: "Rendering Stroke"	false
+unit_abilities_onscreen_name_derpy_chd_abil_anvil_stance	Anvil Stance	false
+unit_abilities_tooltip_text_derpy_chd_abil_anvil_stance	The Dawi Zharr do not dodge. They let it land and let the plate answer.	false
+effects_description_derpy_chd_effect_ability_enable_anvil_stance	Ability: "Anvil Stance"	false
+unit_abilities_onscreen_name_derpy_chd_abil_slagskin	Slagskin	false
+unit_abilities_tooltip_text_derpy_chd_abil_slagskin	Furnace runoff, cured onto the plate. It stinks, it never chips, and it has outlived four wearers.	false
+effects_description_derpy_chd_effect_ability_enable_slagskin	Ability: "Slagskin"	false
+unit_abilities_onscreen_name_derpy_chd_abil_unyielding_guard	Unyielding Guard	false
+unit_abilities_tooltip_text_derpy_chd_abil_unyielding_guard	The line does not step back. The plate is only there to make that survivable.	false
+effects_description_derpy_chd_effect_ability_enable_unyielding_guard	Ability: "Unyielding Guard"	false
+unit_abilities_onscreen_name_derpy_chd_abil_blackshard_set	Blackshard Set	false
+unit_abilities_tooltip_text_derpy_chd_abil_blackshard_set	Poor steel, superbly heavy. Whatever hits it stops rather than passes.	false
+effects_description_derpy_chd_effect_ability_enable_blackshard_set	Ability: "Blackshard Set"	false
+unit_abilities_onscreen_name_derpy_chd_abil_cinder_ward	Cinder-Ward	false
+unit_abilities_tooltip_text_derpy_chd_abil_cinder_ward	Ash worked through the joints. Fire arrives and finds the wearer uninterested.	false
+effects_description_derpy_chd_effect_ability_enable_cinder_ward	Ability: "Cinder-Ward"	false
+unit_abilities_onscreen_name_derpy_chd_abil_the_hosts_fury	The Host's Fury	false
+unit_abilities_tooltip_text_derpy_chd_abil_the_hosts_fury	Raised, and the line remembers what it came here to do.	false
+effects_description_derpy_chd_effect_ability_enable_the_hosts_fury	Ability: "The Host's Fury"	false
+unit_abilities_onscreen_name_derpy_chd_abil_iron_discipline	Iron Discipline	false
+unit_abilities_tooltip_text_derpy_chd_abil_iron_discipline	Nobody under this banner has been given permission to break.	false
+effects_description_derpy_chd_effect_ability_enable_iron_discipline	Ability: "Iron Discipline"	false
+unit_abilities_onscreen_name_derpy_chd_abil_advance_unbroken	Advance Unbroken	false
+unit_abilities_tooltip_text_derpy_chd_abil_advance_unbroken	It goes forward at the same pace whatever is in front of it. So does everyone behind it.	false
+effects_description_derpy_chd_effect_ability_enable_advance_unbroken	Ability: "Advance Unbroken"	false
+unit_abilities_onscreen_name_derpy_chd_abil_tally_of_the_fallen	Tally of the Fallen	false
+unit_abilities_tooltip_text_derpy_chd_abil_tally_of_the_fallen	Every notch was somebody who did not come back. The living are expected to notice.	false
+effects_description_derpy_chd_effect_ability_enable_tally_of_the_fallen	Ability: "Tally of the Fallen"	false
+unit_abilities_onscreen_name_derpy_chd_abil_smoke_of_zharr	Smoke of Zharr	false
+unit_abilities_tooltip_text_derpy_chd_abil_smoke_of_zharr	The furnace smoke follows the banner. Aiming into it is a matter of guesswork.	false
+effects_description_derpy_chd_effect_ability_enable_smoke_of_zharr	Ability: "Smoke of Zharr"	false
+unit_abilities_onscreen_name_derpy_chd_abil_retainers_counsel	Retainer's Counsel	false
+unit_abilities_tooltip_text_derpy_chd_abil_retainers_counsel	He says the useful thing at the useful moment, which is rarer than courage and better paid.	false
+effects_description_derpy_chd_effect_ability_enable_retainers_counsel	Ability: "Retainer's Counsel"	false
+unit_abilities_onscreen_name_derpy_chd_abil_overseers_lash	Overseer's Lash	false
+unit_abilities_tooltip_text_derpy_chd_abil_overseers_lash	Encouragement, of the only kind the House has ever budgeted for.	false
+effects_description_derpy_chd_effect_ability_enable_overseers_lash	Ability: "Overseer's Lash"	false
+unit_abilities_onscreen_name_derpy_chd_abil_bodyguards_oath	Bodyguard's Oath	false
+unit_abilities_tooltip_text_derpy_chd_abil_bodyguards_oath	He steps in front. That is the whole of the arrangement and he has never renegotiated it.	false
+effects_description_derpy_chd_effect_ability_enable_bodyguards_oath	Ability: "Bodyguard's Oath"	false
+unit_abilities_onscreen_name_derpy_chd_abil_hell_works_labour	Hell-Works Labour	false
+unit_abilities_tooltip_text_derpy_chd_abil_hell_works_labour	Somebody has already done the heavy part, badly paid and out of sight, and the lord reaps it.	false
+effects_description_derpy_chd_effect_ability_enable_hell_works_labour	Ability: "Hell-Works Labour"	false
+unit_abilities_onscreen_name_derpy_chd_abil_press_ganged_zeal	Press-Ganged Zeal	false
+unit_abilities_tooltip_text_derpy_chd_abil_press_ganged_zeal	They fight because the alternative has been explained to them in detail.	false
+effects_description_derpy_chd_effect_ability_enable_press_ganged_zeal	Ability: "Press-Ganged Zeal"	false
+unit_abilities_onscreen_name_derpy_chd_abil_warding_sigil	Warding Sigil	false
+unit_abilities_tooltip_text_derpy_chd_abil_warding_sigil	Cut small, worn close, and checked far more often than the wearer admits.	false
+effects_description_derpy_chd_effect_ability_enable_warding_sigil	Ability: "Warding Sigil"	false
+unit_abilities_onscreen_name_derpy_chd_abil_stonewrought_ward	Stonewrought Ward	false
+unit_abilities_tooltip_text_derpy_chd_abil_stonewrought_ward	Whatever lands is taken by the stone first. The stone has taken a great deal.	false
+effects_description_derpy_chd_effect_ability_enable_stonewrought_ward	Ability: "Stonewrought Ward"	false
+unit_abilities_onscreen_name_derpy_chd_abil_null_charm	Null Charm	false
+unit_abilities_tooltip_text_derpy_chd_abil_null_charm	Sorcery arrives, finds nothing to grip, and goes elsewhere. The wearer does not thank it.	false
+effects_description_derpy_chd_effect_ability_enable_null_charm	Ability: "Null Charm"	false
+unit_abilities_onscreen_name_derpy_chd_abil_bound_reprieve	Bound Reprieve	false
+unit_abilities_tooltip_text_derpy_chd_abil_bound_reprieve	Something in it is paying the wound instead of you. It is not doing so willingly.	false
+effects_description_derpy_chd_effect_ability_enable_bound_reprieve	Ability: "Bound Reprieve"	false
+unit_abilities_onscreen_name_derpy_chd_abil_ancestors_regard	Ancestor's Regard	false
+unit_abilities_tooltip_text_derpy_chd_abil_ancestors_regard	Nine generations are watching. Dying now would be discourteous.	false
+effects_description_derpy_chd_effect_ability_enable_ancestors_regard	Ability: "Ancestor's Regard"	false
+unit_abilities_onscreen_name_derpy_chd_abil_emberflare	Emberflare	false
+unit_abilities_tooltip_text_derpy_chd_abil_emberflare	It goes up without warning and the wielder has learned to look away first.	false
+effects_description_derpy_chd_effect_ability_enable_emberflare	Ability: "Emberflare"	false
+unit_abilities_onscreen_name_derpy_chd_abil_arcane_surge	Arcane Surge	false
+unit_abilities_tooltip_text_derpy_chd_abil_arcane_surge	The winds come easier for a moment, and cost more afterwards.	false
+effects_description_derpy_chd_effect_ability_enable_arcane_surge	Ability: "Arcane Surge"	false
+unit_abilities_onscreen_name_derpy_chd_abil_veilstep	Veilstep	false
+unit_abilities_tooltip_text_derpy_chd_abil_veilstep	A stride that is briefly somewhere else. The House does not recommend counting on the return.	false
+effects_description_derpy_chd_effect_ability_enable_veilstep	Ability: "Veilstep"	false
+unit_abilities_onscreen_name_derpy_chd_abil_binders_focus	Binder's Focus	false
+unit_abilities_tooltip_text_derpy_chd_abil_binders_focus	Concentration, held by something that would rather he lost it.	false
+effects_description_derpy_chd_effect_ability_enable_binders_focus	Ability: "Binder's Focus"	false
+unit_abilities_onscreen_name_derpy_chd_abil_furnace_light	Furnace-Light	false
+unit_abilities_tooltip_text_derpy_chd_abil_furnace_light	It throws a red light that nothing in the Dark Lands mistakes for a friendly one.	false
+effects_description_derpy_chd_effect_ability_enable_furnace_light	Ability: "Furnace-Light"	false

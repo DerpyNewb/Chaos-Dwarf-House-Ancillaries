@@ -1,0 +1,142 @@
+key	text	tooltip
+#Loc;1;text/db/derpy_chd_house_anc_followers.loc
+ancillaries_onscreen_name_derpy_khorakk_debt_scribe	Debt-Scribe	false
+ancillaries_colour_text_derpy_khorakk_debt_scribe	[[col:red]]From the House of Khorakk.[[/col]] He does not fight. He writes down who owes what, and the House sends someone else to collect.	false
+ancillaries_onscreen_name_derpy_khorakk_oath_warden	Oath-Warden	false
+ancillaries_colour_text_derpy_khorakk_oath_warden	[[col:red]]From the House of Khorakk.[[/col]] Keeps the ledger of sworn words. An oath he has not witnessed does not count, and one he has is never forgotten.	false
+ancillaries_onscreen_name_derpy_khorakk_deathmask_executioner	Deathmask Executioner	false
+ancillaries_colour_text_derpy_khorakk_deathmask_executioner	[[col:red]]From the House of Khorakk.[[/col]] The mask is not for fear. It is so the condemned cannot tell which of his creditors is holding the axe.	false
+ancillaries_onscreen_name_derpy_khorakk_master_of_the_tithe	Master of the Tithe	false
+ancillaries_colour_text_derpy_khorakk_master_of_the_tithe	[[col:red]]From the House of Khorakk.[[/col]] Every hold in the Dark Lands owes Khorakk something. He is the one who remembers exactly how much.	false
+ancillaries_onscreen_name_derpy_khorakk_bloodsworn	Khorakk's Bloodsworn	false
+ancillaries_colour_text_derpy_khorakk_bloodsworn	[[col:red]]From the House of Khorakk.[[/col]] Urzkhal's chains hold slaves. This one is held by an oath, which the Chainlord considers the stronger of the two.	false
+ancillaries_onscreen_name_derpy_baal_lineage_scribe	Lineage Scribe	false
+ancillaries_colour_text_derpy_baal_lineage_scribe	[[col:red]]From the House of Baal.[[/col]] Records births, deaths, and which of the two was more useful to the House.	false
+ancillaries_onscreen_name_derpy_baal_keeper_of_the_bloodline	Keeper of the Bloodline	false
+ancillaries_colour_text_derpy_baal_keeper_of_the_bloodline	[[col:red]]From the House of Baal.[[/col]] He can recite nine generations without pausing. He is not permitted to write any of it down.	false
+ancillaries_onscreen_name_derpy_baal_rite_master_of_baal	Rite-Master of Baal	false
+ancillaries_colour_text_derpy_baal_rite_master_of_baal	[[col:red]]From the House of Baal.[[/col]] Runs the ceremonies that keep the ancestors quiet. They are not, strictly speaking, dead enough to stay that way.	false
+ancillaries_onscreen_name_derpy_baal_ancestral_confessor	Ancestral Confessor	false
+ancillaries_colour_text_derpy_baal_ancestral_confessor	[[col:red]]From the House of Baal.[[/col]] Hears what the elders would rather not say aloud, and reminds them of it at useful moments.	false
+ancillaries_onscreen_name_derpy_baal_the_first_father_s_voice	The First Father's Voice	false
+ancillaries_colour_text_derpy_baal_the_first_father_s_voice	[[col:red]]From the House of Baal.[[/col]] Speaks only in the cadence of the House's founder. Gargath finds the effect useful when binding something that argues back.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_ash_bearer	Ash-Bearer	false
+ancillaries_colour_text_derpy_fists_of_hashut_ash_bearer	[[col:red]]From the Fists of Hashut.[[/col]] Carries the altar's ash to the front and back again. It is a holy duty, which is how they justify not paying him.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_altar_flagellant	Altar Flagellant	false
+ancillaries_colour_text_derpy_fists_of_hashut_altar_flagellant	[[col:red]]From the Fists of Hashut.[[/col]] Whips himself before battle so the enemy understands what he is prepared to do to them.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_censer_keeper	Censer-Keeper	false
+ancillaries_colour_text_derpy_fists_of_hashut_censer_keeper	[[col:red]]From the Fists of Hashut.[[/col]] Keeps the coals lit. Should they go out, tradition says he goes into the altar to relight them.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_zealot_prime	Zealot Prime	false
+ancillaries_colour_text_derpy_fists_of_hashut_zealot_prime	[[col:red]]From the Fists of Hashut.[[/col]] The first to the wall and the last to notice he is on fire. Balur promotes on exactly this basis.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_voice_of_the_black_altar	Voice of the Black Altar	false
+ancillaries_colour_text_derpy_fists_of_hashut_voice_of_the_black_altar	[[col:red]]From the Fists of Hashut.[[/col]] Screams the litanies that hold Balur's Legion together. He has not spoken quietly in forty years.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_herd_goad	Herd-Goad	false
+ancillaries_colour_text_derpy_horns_of_hashut_herd_goad	[[col:red]]From the Horns of Hashut.[[/col]] Prods the Bull Centaurs into line. He is well aware this is a temporary arrangement.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_bull_centaur_herdmaster	Bull Centaur Herdmaster	false
+ancillaries_colour_text_derpy_horns_of_hashut_bull_centaur_herdmaster	[[col:red]]From the Horns of Hashut.[[/col]] Knows every beast in the herd by the sound of its hooves, which is the only warning most of them give.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_renderlord	Renderlord	false
+ancillaries_colour_text_derpy_horns_of_hashut_renderlord	[[col:red]]From the Horns of Hashut.[[/col]] Oversees the rendering pits. The herd's fallen are not wasted, and the herd approves.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_master_of_the_stampede	Master of the Stampede	false
+ancillaries_colour_text_derpy_horns_of_hashut_master_of_the_stampede	[[col:red]]From the Horns of Hashut.[[/col]] Decides when the charge goes in. He has never once been asked to decide when it stops.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_firstborn_of_the_great_bull	Firstborn of the Great Bull	false
+ancillaries_colour_text_derpy_horns_of_hashut_firstborn_of_the_great_bull	[[col:red]]From the Horns of Hashut.[[/col]] The eldest calf of Vraznak's own herd. Its ferocity is inherited, and the Horned One takes the credit anyway.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_chain_tallyman	Chain-Tallyman	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_chain_tallyman	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Counts the chains, not the slaves. Chains are worth replacing.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_pit_overseer	Pit Overseer	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_pit_overseer	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Runs one shaft and everything in it. Production is up; he does not say by what method.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_slave_driver_prime	Slave-Driver Prime	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_slave_driver_prime	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Promoted for keeping a column moving through a rockfall. The column was smaller afterwards, but it moved.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_master_of_the_column	Master of the Column	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_master_of_the_column	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Sets the marching pace for the whole host. It has not been reduced in his lifetime.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_the_black_dwarf_s_voice	The Black Dwarf's Voice	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_the_black_dwarf_s_voice	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Speaks the orders his master no longer bothers to. The stone in that throat has made brevity a virtue.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_manifest_clerk	Manifest Clerk	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_manifest_clerk	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Counts what comes off the ships. Cargo and labour are the same column in his ledger.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_convoy_enforcer	Convoy Enforcer	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_convoy_enforcer	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Walks the length of the convoy so that the convoy keeps walking.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_dock_overseer	Dock Overseer	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_dock_overseer	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Owns the quay from the waterline to the warehouse doors. Nothing crosses either without his mark.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_master_of_manifests	Master of Manifests	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_master_of_manifests	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Knows what every hold in Uzkulak is carrying, and what it is really carrying.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_admiral_of_the_labourfleet	Admiral of the Labourfleet	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_admiral_of_the_labourfleet	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Abnagg's own sailing-master. He has never lost a hull, and loses labour at a rate the ledgers call acceptable.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_chart_reader	Chart-Reader	false
+ancillaries_colour_text_derpy_black_kraken_armada_chart_reader	[[col:green]]From the Black Kraken Armada.[[/col]] Reads the charts, and more usefully knows which of them are lies.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_press_ganged_bosun	Press-Ganged Bosun	false
+ancillaries_colour_text_derpy_black_kraken_armada_press_ganged_bosun	[[col:green]]From the Black Kraken Armada.[[/col]] Was taken off a Bretonnian merchantman. He has stopped complaining, mostly.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_raid_quartermaster	Raid Quartermaster	false
+ancillaries_colour_text_derpy_black_kraken_armada_raid_quartermaster	[[col:green]]From the Black Kraken Armada.[[/col]] Decides what is worth carrying home. His decisions are final and occasionally thrown overboard.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_master_of_the_deep_charts	Master of the Deep Charts	false
+ancillaries_colour_text_derpy_black_kraken_armada_master_of_the_deep_charts	[[col:green]]From the Black Kraken Armada.[[/col]] Charts the water nobody sounds twice. What he has drawn there is not shown to the crews.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_tordrek_s_reaver_captain	Tordrek's Reaver-Captain	false
+ancillaries_colour_text_derpy_black_kraken_armada_tordrek_s_reaver_captain	[[col:green]]From the Black Kraken Armada.[[/col]] Runs the lead hull of the Abyssal Fleet. Tordrek gives him a coast and expects it back in pieces.	false
+ancillaries_onscreen_name_derpy_bzaark_ash_scribe	Ash-Scribe	false
+ancillaries_colour_text_derpy_bzaark_ash_scribe	[[col:yellow]]From the House of Bzaark.[[/col]] Writes the binding-formulae in ash, so a mistake can be swept away before anyone reads it aloud.	false
+ancillaries_onscreen_name_derpy_bzaark_bound_daemon_attendant	Bound Daemon Attendant	false
+ancillaries_colour_text_derpy_bzaark_bound_daemon_attendant	[[col:yellow]]From the House of Bzaark.[[/col]] Fetches tools. It resents this enormously, which is rather the point of the binding.	false
+ancillaries_onscreen_name_derpy_bzaark_binding_adept	Binding Adept	false
+ancillaries_colour_text_derpy_bzaark_binding_adept	[[col:yellow]]From the House of Bzaark.[[/col]] Can hold a minor daemon in a cage for a full watch. Bzaark considers this entry-level.	false
+ancillaries_onscreen_name_derpy_bzaark_master_of_the_riven_veil	Master of the Riven Veil	false
+ancillaries_colour_text_derpy_bzaark_master_of_the_riven_veil	[[col:yellow]]From the House of Bzaark.[[/col]] Opens the veil and, more importantly, closes it. The House pays for the second part.	false
+ancillaries_onscreen_name_derpy_bzaark_chained_daemon	Bzaark's Chained Daemon	false
+ancillaries_colour_text_derpy_bzaark_chained_daemon	[[col:yellow]]From the House of Bzaark.[[/col]] A greater thing than the House should be able to hold. Bzaark's tome holds it anyway, and he checks the chain daily.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_powder_monkey	Powder Monkey	false
+ancillaries_colour_text_derpy_snakebeards_artificers_powder_monkey	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Carries powder to the guns. Longevity is not part of the trade.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_master_gunsmith	Master Gunsmith	false
+ancillaries_colour_text_derpy_snakebeards_artificers_master_gunsmith	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Rifles bores by hand and refuses to explain how. Thymbrin permits the secrecy because the results hold up.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_blueprint_keeper	Blueprint Keeper	false
+ancillaries_colour_text_derpy_snakebeards_artificers_blueprint_keeper	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Guards the plans. He has memorised them, which the House regards as a security problem.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_chief_artificer	Chief Artificer	false
+ancillaries_colour_text_derpy_snakebeards_artificers_chief_artificer	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Signs off on every barrel that leaves the workshop. Nothing leaves that he has not signed.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_snakebeard_s_apprentice	Snakebeard's Apprentice	false
+ancillaries_colour_text_derpy_snakebeards_artificers_snakebeard_s_apprentice	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Trained to Thymbrin's own tolerances: every shot lands where it was aimed, or the work is done again.	false
+ancillaries_onscreen_name_derpy_azeros_bellows_thrall	Bellows-Thrall	false
+ancillaries_colour_text_derpy_azeros_bellows_thrall	[[col:yellow]]From the House of Azeros.[[/col]] Works the bellows until he cannot, and is then replaced without ceremony.	false
+ancillaries_onscreen_name_derpy_azeros_forge_thrall_apprentice	Forge-Thrall Apprentice	false
+ancillaries_colour_text_derpy_azeros_forge_thrall_apprentice	[[col:yellow]]From the House of Azeros.[[/col]] Has survived long enough to be taught something. The House considers this an investment.	false
+ancillaries_onscreen_name_derpy_azeros_ember_adept	Ember Adept	false
+ancillaries_colour_text_derpy_azeros_ember_adept	[[col:yellow]]From the House of Azeros.[[/col]] Keeps the First Forge's coals at temperature. They have not gone out in living memory and he intends to keep it so.	false
+ancillaries_onscreen_name_derpy_azeros_master_of_the_first_forge	Master of the First Forge	false
+ancillaries_colour_text_derpy_azeros_master_of_the_first_forge	[[col:yellow]]From the House of Azeros.[[/col]] Runs the oldest fire in the House, and decides what is worth putting into it.	false
+ancillaries_onscreen_name_derpy_azeros_flamewright	Azeros' Flamewright	false
+ancillaries_colour_text_derpy_azeros_flamewright	[[col:yellow]]From the House of Azeros.[[/col]] Shapes fire the way others shape iron. Azeros keeps him because his elite come out cheaper to arm and quicker to field.	false
+ancillaries_onscreen_name_derpy_astragoth_conclave_clerk	Conclave Clerk	false
+ancillaries_colour_text_derpy_astragoth_conclave_clerk	[[col:magic]]From the Disciples of Hashut.[[/col]] Records the Conclave's rulings. He is not permitted to record the arguments.	false
+ancillaries_onscreen_name_derpy_astragoth_temple_adept	Temple Adept	false
+ancillaries_colour_text_derpy_astragoth_temple_adept	[[col:magic]]From the Disciples of Hashut.[[/col]] Tends the temple fires and the Sorcerer-Prophets who watch them. The fires are the less demanding of the two.	false
+ancillaries_onscreen_name_derpy_astragoth_prophet_s_attendant	Prophet's Attendant	false
+ancillaries_colour_text_derpy_astragoth_prophet_s_attendant	[[col:magic]]From the Disciples of Hashut.[[/col]] Carries what the Prophet's hands no longer can, and says nothing about it, ever.	false
+ancillaries_onscreen_name_derpy_astragoth_voice_of_the_conclave	Voice of the Conclave	false
+ancillaries_colour_text_derpy_astragoth_voice_of_the_conclave	[[col:magic]]From the Disciples of Hashut.[[/col]] Speaks the ruling once it is made. The Conclave finds this preferable to speaking themselves.	false
+ancillaries_onscreen_name_derpy_astragoth_chosen_acolyte	Astragoth's Chosen Acolyte	false
+ancillaries_colour_text_derpy_astragoth_chosen_acolyte	[[col:magic]]From the Disciples of Hashut.[[/col]] Chosen by the eldest Sorcerer-Prophet alive. The honour is understood to be a sentence as much as a promotion.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_ash_acolyte	Ash-Acolyte	false
+ancillaries_colour_text_derpy_legion_of_azgorh_ash_acolyte	[[col:magic]]From the Legion of Azgorh.[[/col]] Sweeps the Black Fortress. There is always more ash, and there is always more sweeping.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_hellsmith_attendant	Hellsmith Attendant	false
+ancillaries_colour_text_derpy_legion_of_azgorh_hellsmith_attendant	[[col:magic]]From the Legion of Azgorh.[[/col]] Feeds the Fortress forges. He has been told what happens if they cool, and he believes it.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_k_daai_binder	K'daai Binder	false
+ancillaries_colour_text_derpy_legion_of_azgorh_k_daai_binder	[[col:magic]]From the Legion of Azgorh.[[/col]] Keeps the fire-daemons inside their iron. The post is filled rather more often than the Legion advertises.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_master_of_the_black_fortress	Master of the Black Fortress	false
+ancillaries_colour_text_derpy_legion_of_azgorh_master_of_the_black_fortress	[[col:magic]]From the Legion of Azgorh.[[/col]] Holds Azgorh while Drazhoath is in the field, which is most of the time.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_drazhoath_s_firewright	Drazhoath's Firewright	false
+ancillaries_colour_text_derpy_legion_of_azgorh_drazhoath_s_firewright	[[col:magic]]From the Legion of Azgorh.[[/col]] Works flame the way the Hellsmiths work metal. The Ashen Lord keeps him within shouting distance of the K'daai.	false
+ancillaries_onscreen_name_derpy_zhatan_guard_drummer	Guard Drummer	false
+ancillaries_colour_text_derpy_zhatan_guard_drummer	[[col:magic]]From the Warhost of Zharr.[[/col]] Beats the Infernal Guard's step. He has never been asked to beat a retreat and would not know how.	false
+ancillaries_onscreen_name_derpy_zhatan_infernal_guard_sergeant	Infernal Guard Sergeant	false
+ancillaries_colour_text_derpy_zhatan_infernal_guard_sergeant	[[col:magic]]From the Warhost of Zharr.[[/col]] Holds the line, and the men holding the line. Both by the throat, where required.	false
+ancillaries_onscreen_name_derpy_zhatan_blackshard_quartermaster	Blackshard Quartermaster	false
+ancillaries_colour_text_derpy_zhatan_blackshard_quartermaster	[[col:magic]]From the Warhost of Zharr.[[/col]] Issues blackshard plate and accounts for every piece. The dead are expected to return theirs.	false
+ancillaries_onscreen_name_derpy_zhatan_warden_of_the_tower	Warden of the Tower	false
+ancillaries_colour_text_derpy_zhatan_warden_of_the_tower	[[col:magic]]From the Warhost of Zharr.[[/col]] Answers for the Tower of Zharr's lower gates. He has answered for them for ninety years.	false
+ancillaries_onscreen_name_derpy_zhatan_chosen_guard	Zhatan's Chosen Guard	false
+ancillaries_colour_text_derpy_zhatan_chosen_guard	[[col:magic]]From the Warhost of Zharr.[[/col]] Hand-picked from the Infernal Guard, which was already hand-picked. Discipline is a trade, and Zhatan employs its practitioners.	false
+ancillaries_onscreen_name_derpy_conclave_door_warden	Door-Warden	false
+ancillaries_colour_text_derpy_conclave_door_warden	[[col:magic]]From the Servants of the Conclave.[[/col]] Stands outside the chamber and decides who is expected. Nobody has ever been expected who did not first speak to him.	false
+ancillaries_onscreen_name_derpy_conclave_vote_counter	Vote-Counter	false
+ancillaries_colour_text_derpy_conclave_vote_counter	[[col:magic]]From the Servants of the Conclave.[[/col]] Counts the hands, then counts them again if the first number was wrong. It is always the first number that was wrong.	false
+ancillaries_onscreen_name_derpy_conclave_keeper_of_precedent	Keeper of Precedent	false
+ancillaries_colour_text_derpy_conclave_keeper_of_precedent	[[col:magic]]From the Servants of the Conclave.[[/col]] Can quote a ruling from four centuries back that settles today's argument. He is never asked whether it is the only one.	false
+ancillaries_onscreen_name_derpy_conclave_master_of_whispers	Master of Whispers	false
+ancillaries_colour_text_derpy_conclave_master_of_whispers	[[col:magic]]From the Servants of the Conclave.[[/col]] Knows what every Sorcerer-Prophet would rather not have said. He is paid to keep knowing it, and paid rather well.	false
+ancillaries_onscreen_name_derpy_conclave_ghorth_s_hooded_confidant	Ghorth's Hooded Confidant	false
+ancillaries_colour_text_derpy_conclave_ghorth_s_hooded_confidant	[[col:magic]]From the Servants of the Conclave.[[/col]] Ghorth does not need him to speak. He needs him seen, in the gallery, taking notes nobody is permitted to read.	false

@@ -1,0 +1,6 @@
+id	treasury_cost	expenditure_type	income_type	expenditure_type_when_regular	income_type_when_regular
+#resource_costs_tables;0;db/resource_costs_tables/derpy_chd_house_anc_commission
+derpy_chd_commission_lesser_cost	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
+derpy_chd_commission_greater_cost	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
+derpy_chd_commission_master_cost	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
+derpy_chd_commission_grand_cost	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME

@@ -1,0 +1,198 @@
+key	text	tooltip
+#Loc;1;text/db/derpy_chd_house_anc_banners.loc
+ancillaries_onscreen_name_derpy_khorakk_tally_of_the_fallen	Tally of the Fallen	false
+ancillaries_colour_text_derpy_khorakk_tally_of_the_fallen	[[col:red]]From the House of Khorakk.[[/col]] A strip of hide with notches cut into it. Each notch was a Dawi Zharr who died still owing the House money.	false
+ancillaries_onscreen_name_derpy_khorakk_standard_of_the_bound_oath	Standard of the Bound Oath	false
+ancillaries_colour_text_derpy_khorakk_standard_of_the_bound_oath	[[col:red]]From the House of Khorakk.[[/col]] Two names, stitched facing each other. Neither party may lower it until the debt between them is settled.	false
+ancillaries_onscreen_name_derpy_khorakk_banner_of_broken_oaths	Banner of Broken Oaths	false
+ancillaries_colour_text_derpy_khorakk_banner_of_broken_oaths	[[col:red]]From the House of Khorakk.[[/col]] Carried in front of the army marching to punish the oathbreaker, so that he can see it coming for some time.	false
+effect_bundles_localised_title_derpy_khorakk_skullpost_of_khorakk	Skullpost of Khorakk	false
+effect_bundles_localised_description_derpy_khorakk_skullpost_of_khorakk	[[col:red]]From the House of Khorakk.[[/col]] The skulls are rotated seasonally. There is never a shortage, and an empty post is taken as an admission of weakness.	false
+ancillaries_onscreen_name_derpy_khorakk_skullpost_of_khorakk	Skullpost of Khorakk	false
+ancillaries_colour_text_derpy_khorakk_skullpost_of_khorakk	[[col:red]]From the House of Khorakk.[[/col]] The skulls are rotated seasonally. There is never a shortage, and an empty post is taken as an admission of weakness.	false
+effect_bundles_localised_title_derpy_khorakk_the_crown_standard	The Crown Standard	false
+effect_bundles_localised_description_derpy_khorakk_the_crown_standard	[[col:red]]From the House of Khorakk.[[/col]] Raised only when the House itself takes the field. The iron crown atop it has never been worn by anyone still living.	false
+ancillaries_onscreen_name_derpy_khorakk_the_crown_standard	The Crown Standard	false
+ancillaries_colour_text_derpy_khorakk_the_crown_standard	[[col:red]]From the House of Khorakk.[[/col]] Raised only when the House itself takes the field. The iron crown atop it has never been worn by anyone still living.	false
+ancillaries_onscreen_name_derpy_baal_lineage_marker	Lineage Marker	false
+ancillaries_colour_text_derpy_baal_lineage_marker	[[col:red]]From the House of Baal.[[/col]] A name, a date, and the mark of who begat whom. Baal considers this sufficient decoration.	false
+ancillaries_onscreen_name_derpy_baal_standard_of_the_elder_line	Standard of the Elder Line	false
+ancillaries_colour_text_derpy_baal_standard_of_the_elder_line	[[col:red]]From the House of Baal.[[/col]] Nine strips of hide, one per generation. A tenth is added when the ninth is proven beyond dispute.	false
+ancillaries_onscreen_name_derpy_baal_banner_of_nine_ancestors	Banner of Nine Ancestors	false
+ancillaries_colour_text_derpy_baal_banner_of_nine_ancestors	[[col:red]]From the House of Baal.[[/col]] Nine death-masks in miniature, hung in order of seniority. They are said to argue on windy days.	false
+effect_bundles_localised_title_derpy_baal_blood_register_standard	Blood-Register Standard	false
+effect_bundles_localised_description_derpy_baal_blood_register_standard	[[col:red]]From the House of Baal.[[/col]] The oldest cloth in the Bloodline quarter, and the only one never taken. It goes to whichever unit is least likely to lose it.	false
+ancillaries_onscreen_name_derpy_baal_blood_register_standard	Blood-Register Standard	false
+ancillaries_colour_text_derpy_baal_blood_register_standard	[[col:red]]From the House of Baal.[[/col]] The oldest cloth in the Bloodline quarter, and the only one never taken. It goes to whichever unit is least likely to lose it.	false
+effect_bundles_localised_title_derpy_baal_the_progenitor_standard	The Progenitor Standard	false
+effect_bundles_localised_description_derpy_baal_the_progenitor_standard	[[col:red]]From the House of Baal.[[/col]] Bears the sigil of the first father of Baal. Gargath raises it when he wants the daemons to understand who is speaking.	false
+ancillaries_onscreen_name_derpy_baal_the_progenitor_standard	The Progenitor Standard	false
+ancillaries_colour_text_derpy_baal_the_progenitor_standard	[[col:red]]From the House of Baal.[[/col]] Bears the sigil of the first father of Baal. Gargath raises it when he wants the daemons to understand who is speaking.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_ash_streamer	Ash-Streamer	false
+ancillaries_colour_text_derpy_fists_of_hashut_ash_streamer	[[col:red]]From the Fists of Hashut.[[/col]] Strips of cloth dragged through the altar's ashes. They leave a grey smear on everything they touch, the enemy included.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_altar_pennant	Altar Pennant	false
+ancillaries_colour_text_derpy_fists_of_hashut_altar_pennant	[[col:red]]From the Fists of Hashut.[[/col]] Blessed at the Black Altar and never washed. The stains are the blessing.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_standard_of_unbroken_fury	Standard of Unbroken Fury	false
+ancillaries_colour_text_derpy_fists_of_hashut_standard_of_unbroken_fury	[[col:red]]From the Fists of Hashut.[[/col]] Torn a dozen times, restitched each time by whoever carried it and lived.	false
+effect_bundles_localised_title_derpy_fists_of_hashut_banner_of_the_hungering	Banner of the Hungering	false
+effect_bundles_localised_description_derpy_fists_of_hashut_banner_of_the_hungering	[[col:red]]From the Fists of Hashut.[[/col]] The Fists do not feed the altar. The altar feeds on them, and this cloth marks whose turn it is.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_banner_of_the_hungering	Banner of the Hungering	false
+ancillaries_colour_text_derpy_fists_of_hashut_banner_of_the_hungering	[[col:red]]From the Fists of Hashut.[[/col]] The Fists do not feed the altar. The altar feeds on them, and this cloth marks whose turn it is.	false
+effect_bundles_localised_title_derpy_fists_of_hashut_the_black_altar_standard	The Black Altar Standard	false
+effect_bundles_localised_description_derpy_fists_of_hashut_the_black_altar_standard	[[col:red]]From the Fists of Hashut.[[/col]] Cut from the altar's own drape. Balur's will fortifies whoever stands beneath it, and standing beneath it is not optional.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_the_black_altar_standard	The Black Altar Standard	false
+ancillaries_colour_text_derpy_fists_of_hashut_the_black_altar_standard	[[col:red]]From the Fists of Hashut.[[/col]] Cut from the altar's own drape. Balur's will fortifies whoever stands beneath it, and standing beneath it is not optional.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_herd_pennant	Herd Pennant	false
+ancillaries_colour_text_derpy_horns_of_hashut_herd_pennant	[[col:red]]From the Horns of Hashut.[[/col]] A scrap of hide on a goad. It tells the herd which way to run, which is most of the job.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_standard_of_the_thundering_hooves	Standard of the Thundering Hooves	false
+ancillaries_colour_text_derpy_horns_of_hashut_standard_of_the_thundering_hooves	[[col:red]]From the Horns of Hashut.[[/col]] Weighted at the base so it stays upright through a charge. Everything else does not.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_banner_of_the_goring_charge	Banner of the Goring Charge	false
+ancillaries_colour_text_derpy_horns_of_hashut_banner_of_the_goring_charge	[[col:red]]From the Horns of Hashut.[[/col]] Carried at the point of the wedge. It has been through more shield walls than the bearer has.	false
+effect_bundles_localised_title_derpy_horns_of_hashut_horn_standard_of_the_herd	Horn-Standard of the Herd	false
+effect_bundles_localised_description_derpy_horns_of_hashut_horn_standard_of_the_herd	[[col:red]]From the Horns of Hashut.[[/col]] Capped with the horns of the herd's greatest bull. Vraznak's beasts follow it without being told twice.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_horn_standard_of_the_herd	Horn-Standard of the Herd	false
+ancillaries_colour_text_derpy_horns_of_hashut_horn_standard_of_the_herd	[[col:red]]From the Horns of Hashut.[[/col]] Capped with the horns of the herd's greatest bull. Vraznak's beasts follow it without being told twice.	false
+effect_bundles_localised_title_derpy_horns_of_hashut_the_great_bull_standard	The Great Bull Standard	false
+effect_bundles_localised_description_derpy_horns_of_hashut_the_great_bull_standard	[[col:red]]From the Horns of Hashut.[[/col]] Hashut's own beast, rendered in iron and hide. When it moves the herd moves, and Vraznak merely points.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_the_great_bull_standard	The Great Bull Standard	false
+ancillaries_colour_text_derpy_horns_of_hashut_the_great_bull_standard	[[col:red]]From the Horns of Hashut.[[/col]] Hashut's own beast, rendered in iron and hide. When it moves the herd moves, and Vraznak merely points.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_column_marker	Column Marker	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_column_marker	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Planted at the head of a labour column so the overseers know which one to shout at.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_standard_of_the_endless_column	Standard of the Endless Column	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_standard_of_the_endless_column	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] The column has a front. Nobody has reported finding the back.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_banner_of_the_chained_host	Banner of the Chained Host	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_banner_of_the_chained_host	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Iron links stitched into the cloth. It is heavy on purpose, and the bearer is not relieved.	false
+effect_bundles_localised_title_derpy_slaves_of_the_black_dwarf_tally_standard	Tally-Standard	false
+effect_bundles_localised_description_derpy_slaves_of_the_black_dwarf_tally_standard	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] The day's quota, raised where the Hobgoblins can read it. They are given the numbers before the tools.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_tally_standard	Tally-Standard	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_tally_standard	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] The day's quota, raised where the Hobgoblins can read it. They are given the numbers before the tools.	false
+effect_bundles_localised_title_derpy_slaves_of_the_black_dwarf_the_black_dwarf_s_standard	The Black Dwarf's Standard	false
+effect_bundles_localised_description_derpy_slaves_of_the_black_dwarf_the_black_dwarf_s_standard	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Grey as its master, and about as yielding. Those who stand behind it learn to take a blow the way granite does.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_the_black_dwarf_s_standard	The Black Dwarf's Standard	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_the_black_dwarf_s_standard	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Grey as its master, and about as yielding. Those who stand behind it learn to take a blow the way granite does.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_convoy_pennant	Convoy Pennant	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_convoy_pennant	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Flown at the head of a column so the rear can see where the front got to.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_standard_of_the_iron_tide	Standard of the Iron Tide	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_standard_of_the_iron_tide	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Uzkulak does not raid a coast. It arrives on it, unloads, and stays.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_banner_of_the_laden_hold	Banner of the Laden Hold	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_banner_of_the_laden_hold	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Raised over a full hold. Empty ones do not get a banner.	false
+effect_bundles_localised_title_derpy_warfleet_of_uzkulak_dockmaster_s_standard	Dockmaster's Standard	false
+effect_bundles_localised_description_derpy_warfleet_of_uzkulak_dockmaster_s_standard	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Carried by the Hobgoblin gangs, who understand it to mean the dockmaster is watching from somewhere.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_dockmaster_s_standard	Dockmaster's Standard	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_dockmaster_s_standard	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Carried by the Hobgoblin gangs, who understand it to mean the dockmaster is watching from somewhere.	false
+effect_bundles_localised_title_derpy_warfleet_of_uzkulak_the_labourfleet_standard	The Labourfleet Standard	false
+effect_bundles_localised_description_derpy_warfleet_of_uzkulak_the_labourfleet_standard	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] The whole fleet's colours, salt-rotted and never replaced. Abnagg holds that a new flag would imply the old one failed.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_the_labourfleet_standard	The Labourfleet Standard	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_the_labourfleet_standard	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] The whole fleet's colours, salt-rotted and never replaced. Abnagg holds that a new flag would imply the old one failed.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_raider_s_pennant	Raider's Pennant	false
+ancillaries_colour_text_derpy_black_kraken_armada_raider_s_pennant	[[col:green]]From the Black Kraken Armada.[[/col]] Run up as the boats go in. It means the same thing in every port on the Dark Lands coast.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_black_kraken_standard	Black Kraken Standard	false
+ancillaries_colour_text_derpy_black_kraken_armada_black_kraken_standard	[[col:green]]From the Black Kraken Armada.[[/col]] The Armada's mark, tarred against the spray. It has been recovered from three wrecks and looks it.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_banner_of_the_drowned_host	Banner of the Drowned Host	false
+ancillaries_colour_text_derpy_black_kraken_armada_banner_of_the_drowned_host	[[col:green]]From the Black Kraken Armada.[[/col]] The names of hulls lost with all hands. There is no room left on the cloth.	false
+effect_bundles_localised_title_derpy_black_kraken_armada_sunken_flag_of_uzkulak	Sunken Flag of Uzkulak	false
+effect_bundles_localised_description_derpy_black_kraken_armada_sunken_flag_of_uzkulak	[[col:green]]From the Black Kraken Armada.[[/col]] Cut from a rival's mast after the Armada put the rival under. Flown upside down, which is not an accident.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_sunken_flag_of_uzkulak	Sunken Flag of Uzkulak	false
+ancillaries_colour_text_derpy_black_kraken_armada_sunken_flag_of_uzkulak	[[col:green]]From the Black Kraken Armada.[[/col]] Cut from a rival's mast after the Armada put the rival under. Flown upside down, which is not an accident.	false
+effect_bundles_localised_title_derpy_black_kraken_armada_the_kraken_standard	The Kraken Standard	false
+effect_bundles_localised_description_derpy_black_kraken_armada_the_kraken_standard	[[col:green]]From the Black Kraken Armada.[[/col]] Black on black, visible only when it moves. Tordrek raises it when a coast is not to be raided so much as emptied.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_the_kraken_standard	The Kraken Standard	false
+ancillaries_colour_text_derpy_black_kraken_armada_the_kraken_standard	[[col:green]]From the Black Kraken Armada.[[/col]] Black on black, visible only when it moves. Tordrek raises it when a coast is not to be raided so much as emptied.	false
+ancillaries_onscreen_name_derpy_bzaark_veil_tatter	Veil-Tatter	false
+ancillaries_colour_text_derpy_bzaark_veil_tatter	[[col:yellow]]From the House of Bzaark.[[/col]] A rag that was somewhere else for a moment. It has not hung correctly since.	false
+ancillaries_onscreen_name_derpy_bzaark_standard_of_the_riven_veil	Standard of the Riven Veil	false
+ancillaries_colour_text_derpy_bzaark_standard_of_the_riven_veil	[[col:yellow]]From the House of Bzaark.[[/col]] The cloth is a little transparent from certain angles. The House maintains that this is decorative.	false
+ancillaries_onscreen_name_derpy_bzaark_banner_of_screaming_ash	Banner of Screaming Ash	false
+ancillaries_colour_text_derpy_bzaark_banner_of_screaming_ash	[[col:yellow]]From the House of Bzaark.[[/col]] Ash from a failed binding, sewn into the weave. On still days it can be heard.	false
+effect_bundles_localised_title_derpy_bzaark_binding_post_standard	Binding-Post Standard	false
+effect_bundles_localised_description_derpy_bzaark_binding_post_standard	[[col:yellow]]From the House of Bzaark.[[/col]] The post a lesser daemon was pinned to for a century. Whatever it learned there soaked into the wood, and the engines beneath it run hot.	false
+ancillaries_onscreen_name_derpy_bzaark_binding_post_standard	Binding-Post Standard	false
+ancillaries_colour_text_derpy_bzaark_binding_post_standard	[[col:yellow]]From the House of Bzaark.[[/col]] The post a lesser daemon was pinned to for a century. Whatever it learned there soaked into the wood, and the engines beneath it run hot.	false
+effect_bundles_localised_title_derpy_bzaark_the_daemonbinder_s_standard	The Daemonbinder's Standard	false
+effect_bundles_localised_description_derpy_bzaark_the_daemonbinder_s_standard	[[col:yellow]]From the House of Bzaark.[[/col]] Bzaark's own colours, marked with the sigils that keep his engines obedient. It is furious, and inscribed to stay that way.	false
+ancillaries_onscreen_name_derpy_bzaark_the_daemonbinder_s_standard	The Daemonbinder's Standard	false
+ancillaries_colour_text_derpy_bzaark_the_daemonbinder_s_standard	[[col:yellow]]From the House of Bzaark.[[/col]] Bzaark's own colours, marked with the sigils that keep his engines obedient. It is furious, and inscribed to stay that way.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_workshop_pennant	Workshop Pennant	false
+ancillaries_colour_text_derpy_snakebeards_artificers_workshop_pennant	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Hung over the bench. It has more oil on it than dye.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_standard_of_cog_and_flame	Standard of Cog and Flame	false
+ancillaries_colour_text_derpy_snakebeards_artificers_standard_of_cog_and_flame	[[col:yellow]]From Snakebeard's Artificers.[[/col]] The House sigil, stamped rather than sewn. Thymbrin finds embroidery imprecise.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_banner_of_the_steady_hand	Banner of the Steady Hand	false
+ancillaries_colour_text_derpy_snakebeards_artificers_banner_of_the_steady_hand	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Given to the crew with the tightest grouping that season. It is competed for viciously.	false
+effect_bundles_localised_title_derpy_snakebeards_artificers_gunnery_standard	Gunnery Standard	false
+effect_bundles_localised_description_derpy_snakebeards_artificers_gunnery_standard	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Raised over the battery. Beneath it the guns fire on a count, and Thymbrin's crews do not miss the count.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_gunnery_standard	Gunnery Standard	false
+ancillaries_colour_text_derpy_snakebeards_artificers_gunnery_standard	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Raised over the battery. Beneath it the guns fire on a count, and Thymbrin's crews do not miss the count.	false
+effect_bundles_localised_title_derpy_snakebeards_artificers_the_artificer_s_standard	The Artificer's Standard	false
+effect_bundles_localised_description_derpy_snakebeards_artificers_the_artificer_s_standard	[[col:yellow]]From Snakebeard's Artificers.[[/col]] The House colours, calibrated to a finger's width. Every gun beneath it is held to the same tolerance.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_the_artificer_s_standard	The Artificer's Standard	false
+ancillaries_colour_text_derpy_snakebeards_artificers_the_artificer_s_standard	[[col:yellow]]From Snakebeard's Artificers.[[/col]] The House colours, calibrated to a finger's width. Every gun beneath it is held to the same tolerance.	false
+ancillaries_onscreen_name_derpy_azeros_ember_pennant	Ember Pennant	false
+ancillaries_colour_text_derpy_azeros_ember_pennant	[[col:yellow]]From the House of Azeros.[[/col]] Scorched at the edges on purpose. The House holds that an unburnt banner has not been anywhere.	false
+ancillaries_onscreen_name_derpy_azeros_standard_of_the_kindled_sky	Standard of the Kindled Sky	false
+ancillaries_colour_text_derpy_azeros_standard_of_the_kindled_sky	[[col:yellow]]From the House of Azeros.[[/col]] Raised when the forges are lit for war. The glow over Azeros can be seen from the Plain of Zharr.	false
+ancillaries_onscreen_name_derpy_azeros_banner_of_the_firstflame	Banner of the Firstflame	false
+ancillaries_colour_text_derpy_azeros_banner_of_the_firstflame	[[col:yellow]]From the House of Azeros.[[/col]] Carries a thread from the First Forge's original fire. It has been rewoven eleven times around that thread.	false
+effect_bundles_localised_title_derpy_azeros_ashfall_standard	Ashfall Standard	false
+effect_bundles_localised_description_derpy_azeros_ashfall_standard	[[col:yellow]]From the House of Azeros.[[/col]] Grey ash falls from it constantly and never runs out. Nobody in the House will say where it is stored.	false
+ancillaries_onscreen_name_derpy_azeros_ashfall_standard	Ashfall Standard	false
+ancillaries_colour_text_derpy_azeros_ashfall_standard	[[col:yellow]]From the House of Azeros.[[/col]] Grey ash falls from it constantly and never runs out. Nobody in the House will say where it is stored.	false
+effect_bundles_localised_title_derpy_azeros_the_first_forge_standard	The First Forge Standard	false
+effect_bundles_localised_description_derpy_azeros_the_first_forge_standard	[[col:yellow]]From the House of Azeros.[[/col]] The oldest colours in the House, hung above the oldest fire. Azeros' tyranny is measured by what comes out from under it.	false
+ancillaries_onscreen_name_derpy_azeros_the_first_forge_standard	The First Forge Standard	false
+ancillaries_colour_text_derpy_azeros_the_first_forge_standard	[[col:yellow]]From the House of Azeros.[[/col]] The oldest colours in the House, hung above the oldest fire. Azeros' tyranny is measured by what comes out from under it.	false
+ancillaries_onscreen_name_derpy_astragoth_conclave_pennant	Conclave Pennant	false
+ancillaries_colour_text_derpy_astragoth_conclave_pennant	[[col:magic]]From the Disciples of Hashut.[[/col]] Marks a delegation. It confers no authority whatsoever and is treated as though it does.	false
+ancillaries_onscreen_name_derpy_astragoth_standard_of_the_ancient_word	Standard of the Ancient Word	false
+ancillaries_colour_text_derpy_astragoth_standard_of_the_ancient_word	[[col:magic]]From the Disciples of Hashut.[[/col]] Inscribed in a script four Prophets old. Three of the four would have disputed the transcription.	false
+ancillaries_onscreen_name_derpy_astragoth_banner_of_the_ossified_host	Banner of the Ossified Host	false
+ancillaries_colour_text_derpy_astragoth_banner_of_the_ossified_host	[[col:magic]]From the Disciples of Hashut.[[/col]] Grey and stiff as the ones who march under it. It does not furl.	false
+effect_bundles_localised_title_derpy_astragoth_prophet_s_standard	Prophet's Standard	false
+effect_bundles_localised_description_derpy_astragoth_prophet_s_standard	[[col:magic]]From the Disciples of Hashut.[[/col]] Raised over the Conclave's own guard. Hashut's word is said to carry further beneath it.	false
+ancillaries_onscreen_name_derpy_astragoth_prophet_s_standard	Prophet's Standard	false
+ancillaries_colour_text_derpy_astragoth_prophet_s_standard	[[col:magic]]From the Disciples of Hashut.[[/col]] Raised over the Conclave's own guard. Hashut's word is said to carry further beneath it.	false
+effect_bundles_localised_title_derpy_astragoth_the_ironhand_standard	The Ironhand Standard	false
+effect_bundles_localised_description_derpy_astragoth_the_ironhand_standard	[[col:magic]]From the Disciples of Hashut.[[/col]] Astragoth's colours, older than most holds in the Dark Lands. He has outlasted everyone who said they would fall.	false
+ancillaries_onscreen_name_derpy_astragoth_the_ironhand_standard	The Ironhand Standard	false
+ancillaries_colour_text_derpy_astragoth_the_ironhand_standard	[[col:magic]]From the Disciples of Hashut.[[/col]] Astragoth's colours, older than most holds in the Dark Lands. He has outlasted everyone who said they would fall.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_legion_pennant	Legion Pennant	false
+ancillaries_colour_text_derpy_legion_of_azgorh_legion_pennant	[[col:magic]]From the Legion of Azgorh.[[/col]] Issued by the hundred to the Legion of Azgorh. Grey, and quickly greyer.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_standard_of_azgorh	Standard of Azgorh	false
+ancillaries_colour_text_derpy_legion_of_azgorh_standard_of_azgorh	[[col:magic]]From the Legion of Azgorh.[[/col]] The Fortress's own mark. Carried out of it far more often than back into it.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_banner_of_the_hellfire_legion	Banner of the Hellfire Legion	false
+ancillaries_colour_text_derpy_legion_of_azgorh_banner_of_the_hellfire_legion	[[col:magic]]From the Legion of Azgorh.[[/col]] Singed through in places and never repaired. The Legion holds that the holes are the record.	false
+effect_bundles_localised_title_derpy_legion_of_azgorh_cinderbreath_standard	Cinderbreath Standard	false
+effect_bundles_localised_description_derpy_legion_of_azgorh_cinderbreath_standard	[[col:magic]]From the Legion of Azgorh.[[/col]] Flown from the saddle of Drazhoath's own Bale Taurus. Where it passes, the ground sparks beneath the hooves.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_cinderbreath_standard	Cinderbreath Standard	false
+ancillaries_colour_text_derpy_legion_of_azgorh_cinderbreath_standard	[[col:magic]]From the Legion of Azgorh.[[/col]] Flown from the saddle of Drazhoath's own Bale Taurus. Where it passes, the ground sparks beneath the hooves.	false
+effect_bundles_localised_title_derpy_legion_of_azgorh_the_ashen_standard	The Ashen Standard	false
+effect_bundles_localised_description_derpy_legion_of_azgorh_the_ashen_standard	[[col:magic]]From the Legion of Azgorh.[[/col]] Drazhoath's colours, grey with the ash of everything the Legion has already burned. It is never washed and never needs to be.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_the_ashen_standard	The Ashen Standard	false
+ancillaries_colour_text_derpy_legion_of_azgorh_the_ashen_standard	[[col:magic]]From the Legion of Azgorh.[[/col]] Drazhoath's colours, grey with the ash of everything the Legion has already burned. It is never washed and never needs to be.	false
+ancillaries_onscreen_name_derpy_zhatan_guard_pennant	Guard Pennant	false
+ancillaries_colour_text_derpy_zhatan_guard_pennant	[[col:magic]]From the Warhost of Zharr.[[/col]] Carried at the end of the line, so that the line can find its end.	false
+ancillaries_onscreen_name_derpy_zhatan_standard_of_the_infernal_guard	Standard of the Infernal Guard	false
+ancillaries_colour_text_derpy_zhatan_standard_of_the_infernal_guard	[[col:magic]]From the Warhost of Zharr.[[/col]] Black cloth, blackshard fittings. The Guard is not interested in being seen from far away.	false
+ancillaries_onscreen_name_derpy_zhatan_banner_of_the_blackshard_host	Banner of the Blackshard Host	false
+ancillaries_colour_text_derpy_zhatan_banner_of_the_blackshard_host	[[col:magic]]From the Warhost of Zharr.[[/col]] Every plate on the staff came off a Guardsman who did not come back. There are a great many plates.	false
+effect_bundles_localised_title_derpy_zhatan_tower_standard_of_zharr	Tower Standard of Zharr	false
+effect_bundles_localised_description_derpy_zhatan_tower_standard_of_zharr	[[col:magic]]From the Warhost of Zharr.[[/col]] The Tower's own sigil, taken into the field. Those who stand behind it find their will unshakeable, even at the end.	false
+ancillaries_onscreen_name_derpy_zhatan_tower_standard_of_zharr	Tower Standard of Zharr	false
+ancillaries_colour_text_derpy_zhatan_tower_standard_of_zharr	[[col:magic]]From the Warhost of Zharr.[[/col]] The Tower's own sigil, taken into the field. Those who stand behind it find their will unshakeable, even at the end.	false
+effect_bundles_localised_title_derpy_zhatan_black_standard	Zhatan's Black Standard	false
+effect_bundles_localised_description_derpy_zhatan_black_standard	[[col:magic]]From the Warhost of Zharr.[[/col]] The Guard does not break. Zhatan raises this anyway, so the enemy knows the formality has been observed.	false
+ancillaries_onscreen_name_derpy_zhatan_black_standard	Zhatan's Black Standard	false
+ancillaries_colour_text_derpy_zhatan_black_standard	[[col:magic]]From the Warhost of Zharr.[[/col]] The Guard does not break. Zhatan raises this anyway, so the enemy knows the formality has been observed.	false
+ancillaries_onscreen_name_derpy_conclave_summons_pennant	Summons Pennant	false
+ancillaries_colour_text_derpy_conclave_summons_pennant	[[col:magic]]From the Servants of the Conclave.[[/col]] Hung on the door of whoever has been called to answer. Attendance is not, strictly speaking, compulsory.	false
+ancillaries_onscreen_name_derpy_conclave_standard_of_the_long_session	Standard of the Long Session	false
+ancillaries_colour_text_derpy_conclave_standard_of_the_long_session	[[col:magic]]From the Servants of the Conclave.[[/col]] Raised when the Conclave sits and lowered when it rises. It has been raised for eleven years.	false
+ancillaries_onscreen_name_derpy_conclave_banner_of_compelled_consent	Banner of Compelled Consent	false
+ancillaries_colour_text_derpy_conclave_banner_of_compelled_consent	[[col:magic]]From the Servants of the Conclave.[[/col]] Carried behind the delegation sent to secure a vote. The delegation is armed, and the vote is secured.	false
+effect_bundles_localised_title_derpy_conclave_auspex_standard	Auspex Standard	false
+effect_bundles_localised_description_derpy_conclave_auspex_standard	[[col:magic]]From the Servants of the Conclave.[[/col]] Read before the host marches. The omens have never once advised against it, which is taken as proof of the method.	false
+ancillaries_onscreen_name_derpy_conclave_auspex_standard	Auspex Standard	false
+ancillaries_colour_text_derpy_conclave_auspex_standard	[[col:magic]]From the Servants of the Conclave.[[/col]] Read before the host marches. The omens have never once advised against it, which is taken as proof of the method.	false
+effect_bundles_localised_title_derpy_conclave_the_standard_unanimous	The Standard Unanimous	false
+effect_bundles_localised_description_derpy_conclave_the_standard_unanimous	[[col:magic]]From the Servants of the Conclave.[[/col]] Every seal of the Conclave in one column, all agreeing. Three of the sealholders have been dead a while and agree still.	false
+ancillaries_onscreen_name_derpy_conclave_the_standard_unanimous	The Standard Unanimous	false
+ancillaries_colour_text_derpy_conclave_the_standard_unanimous	[[col:magic]]From the Servants of the Conclave.[[/col]] Every seal of the Conclave in one column, all agreeing. Three of the sealholders have been dead a while and agree still.	false

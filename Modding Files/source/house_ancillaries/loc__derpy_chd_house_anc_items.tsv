@@ -1,0 +1,582 @@
+key	text	tooltip
+#Loc;1;text/db/derpy_chd_house_anc_items.loc
+ancillaries_onscreen_name_derpy_khorakk_tithe_taker_s_cleaver	Tithe-Taker's Cleaver	false
+ancillaries_colour_text_derpy_khorakk_tithe_taker_s_cleaver	[[col:red]]From the House of Khorakk.[[/col]] Issued to collectors working the lower terraces. Persuasion first, obviously, but the cleaver saves a great deal of talking.	false
+ancillaries_onscreen_name_derpy_khorakk_oathbreaker_s_maul	Oathbreaker's Maul	false
+ancillaries_colour_text_derpy_khorakk_oathbreaker_s_maul	[[col:red]]From the House of Khorakk.[[/col]] The head is cast from the melted-down oath-rings of those who broke them. It is heavier every year.	false
+ancillaries_onscreen_name_derpy_khorakk_skull_chained_gauntlets	Skull-Chained Gauntlets	false
+ancillaries_colour_text_derpy_khorakk_skull_chained_gauntlets	[[col:red]]From the House of Khorakk.[[/col]] Each skull on the chain was a debtor. Striking with them makes a sound the Dawi Zharr find reassuring.	false
+ancillaries_onscreen_name_derpy_khorakk_reckoning	Khorakk's Reckoning	false
+ancillaries_colour_text_derpy_khorakk_reckoning	[[col:red]]From the House of Khorakk.[[/col]] The House does not forgive. It merely schedules. This is what arrives when the appointment comes due.	false
+ancillaries_onscreen_name_derpy_khorakk_the_bull_crowned_axe	The Bull-Crowned Axe	false
+ancillaries_colour_text_derpy_khorakk_the_bull_crowned_axe	[[col:red]]From the House of Khorakk.[[/col]] Hashut's horns cap the haft. Urzkhal borrowed it once, returned it promptly, and has never asked again.	false
+ancillaries_onscreen_name_derpy_khorakk_slaghide_jerkin	Slaghide Jerkin	false
+ancillaries_colour_text_derpy_khorakk_slaghide_jerkin	[[col:red]]From the House of Khorakk.[[/col]] Cured in furnace runoff. It stinks, it is stiff, and it has kept more collectors alive than any oath ever did.	false
+ancillaries_onscreen_name_derpy_khorakk_ledger_plate_of_debts	Ledger-Plate of Debts	false
+ancillaries_colour_text_derpy_khorakk_ledger_plate_of_debts	[[col:red]]From the House of Khorakk.[[/col]] Every plate is stamped with an account still open. The wearer is not permitted to have it polished.	false
+ancillaries_onscreen_name_derpy_khorakk_warmask_of_the_bull	Warmask of the Bull	false
+ancillaries_colour_text_derpy_khorakk_warmask_of_the_bull	[[col:red]]From the House of Khorakk.[[/col]] Beaten into the shape of Hashut's own head, so the last thing a defaulter sees is the face of the creditor's god.	false
+ancillaries_onscreen_name_derpy_khorakk_bloodline_cuirass	Bloodline Cuirass	false
+ancillaries_colour_text_derpy_khorakk_bloodline_cuirass	[[col:red]]From the House of Khorakk.[[/col]] Worn by seven masters of the House in turn. The dents from the first four were deliberately left in.	false
+ancillaries_onscreen_name_derpy_khorakk_the_last_accounting	The Last Accounting	false
+ancillaries_colour_text_derpy_khorakk_the_last_accounting	[[col:red]]From the House of Khorakk.[[/col]] The full regalia of Khorakk, worn once a generation. Whoever puts it on is thereafter the debt, not the collector.	false
+ancillaries_onscreen_name_derpy_khorakk_debt_token	Debt-Token	false
+ancillaries_colour_text_derpy_khorakk_debt_token	[[col:red]]From the House of Khorakk.[[/col]] A clay chit stamped with a sum. Carried as proof that somebody, somewhere, still owes.	false
+ancillaries_onscreen_name_derpy_khorakk_creditor_s_seal	Creditor's Seal	false
+ancillaries_colour_text_derpy_khorakk_creditor_s_seal	[[col:red]]From the House of Khorakk.[[/col]] Pressed into wax to close an account. The House does not accept a signature.	false
+ancillaries_onscreen_name_derpy_khorakk_oathstone	Oathstone	false
+ancillaries_colour_text_derpy_khorakk_oathstone	[[col:red]]From the House of Khorakk.[[/col]] Sworn on, then worn. Breaking the oath is said to crack the stone first.	false
+ancillaries_onscreen_name_derpy_khorakk_bull_bone_fetish	Bull-Bone Fetish	false
+ancillaries_colour_text_derpy_khorakk_bull_bone_fetish	[[col:red]]From the House of Khorakk.[[/col]] Bone from a bull that gored three collectors before it was put down. Khorakk kept the horn and the grudge.	false
+ancillaries_onscreen_name_derpy_khorakk_the_unpayable_sum	The Unpayable Sum	false
+ancillaries_colour_text_derpy_khorakk_the_unpayable_sum	[[col:red]]From the House of Khorakk.[[/col]] The debt nobody has ever settled. It is worn, not stored, because the House does not trust a vault with it.	false
+ancillaries_onscreen_name_derpy_khorakk_counting_stone	Counting-Stone	false
+ancillaries_colour_text_derpy_khorakk_counting_stone	[[col:red]]From the House of Khorakk.[[/col]] Clicks once per coin counted. It has not stopped clicking in eleven years.	false
+ancillaries_onscreen_name_derpy_khorakk_ledger_lantern	Ledger-Lantern	false
+ancillaries_colour_text_derpy_khorakk_ledger_lantern	[[col:red]]From the House of Khorakk.[[/col]] Burns without oil for exactly as long as an audit takes. Nobody has found the trick.	false
+ancillaries_onscreen_name_derpy_khorakk_collector_s_glass	Collector's Glass	false
+ancillaries_colour_text_derpy_khorakk_collector_s_glass	[[col:red]]From the House of Khorakk.[[/col]] Hold it up and a debtor's hidden wealth shows as a smear on the glass. Deeply resented.	false
+ancillaries_onscreen_name_derpy_khorakk_ironbound_ledger	Ironbound Ledger	false
+ancillaries_colour_text_derpy_khorakk_ironbound_ledger	[[col:red]]From the House of Khorakk.[[/col]] Bound in the hide of the first oathbreaker the House ever collected from. He is listed inside.	false
+ancillaries_onscreen_name_derpy_khorakk_the_debt_eternal	The Debt Eternal	false
+ancillaries_colour_text_derpy_khorakk_the_debt_eternal	[[col:red]]From the House of Khorakk.[[/col]] Every account the House has ever opened, and not one of them closed. It is getting heavier.	false
+ancillaries_onscreen_name_derpy_baal_ancestor_s_chisel	Ancestor's Chisel	false
+ancillaries_colour_text_derpy_baal_ancestor_s_chisel	[[col:red]]From the House of Baal.[[/col]] Used for cutting names into stone. It works on other materials, though the House prefers not to discuss which.	false
+ancillaries_onscreen_name_derpy_baal_rite_scored_hammer	Rite-Scored Hammer	false
+ancillaries_colour_text_derpy_baal_rite_scored_hammer	[[col:red]]From the House of Baal.[[/col]] Scored with the full binding-rite of the House. Reading it aloud is discouraged while holding it.	false
+ancillaries_onscreen_name_derpy_baal_obsidian_bloodblade	Obsidian Bloodblade	false
+ancillaries_colour_text_derpy_baal_obsidian_bloodblade	[[col:red]]From the House of Baal.[[/col]] Volcanic glass, kept sharp by never being cleaned. What has dried on it is part of the edge now.	false
+ancillaries_onscreen_name_derpy_baal_fang_of_the_first_father	Fang of the First Father	false
+ancillaries_colour_text_derpy_baal_fang_of_the_first_father	[[col:red]]From the House of Baal.[[/col]] Allegedly a tooth of the House's founder, set into a hilt. Nobody in Baal has been foolish enough to have it examined.	false
+ancillaries_onscreen_name_derpy_baal_progenitor_blade	Baal's Progenitor Blade	false
+ancillaries_colour_text_derpy_baal_progenitor_blade	[[col:red]]From the House of Baal.[[/col]] The blade the first father carried, and the last thing nine generations of rivals ever saw. Gargath keeps it sheathed, which everyone finds worse.	false
+ancillaries_onscreen_name_derpy_baal_ash_weave_robes	Ash-Weave Robes	false
+ancillaries_colour_text_derpy_baal_ash_weave_robes	[[col:red]]From the House of Baal.[[/col]] Woven from ash-choked fibre. Cheap, fireproof, and the colour hides most of what happens during a rite.	false
+ancillaries_onscreen_name_derpy_baal_scale_of_the_elder_line	Scale of the Elder Line	false
+ancillaries_colour_text_derpy_baal_scale_of_the_elder_line	[[col:red]]From the House of Baal.[[/col]] Each scale bears an ancestor's mark. Losing one is a matter for the House, not for the armourer.	false
+ancillaries_onscreen_name_derpy_baal_progenitor_s_carapace	Progenitor's Carapace	false
+ancillaries_colour_text_derpy_baal_progenitor_s_carapace	[[col:red]]From the House of Baal.[[/col]] Grown, not forged, in the rite-pits beneath the House. It is warm when nobody is wearing it.	false
+ancillaries_onscreen_name_derpy_baal_mantle_of_nine_fathers	Mantle of Nine Fathers	false
+ancillaries_colour_text_derpy_baal_mantle_of_nine_fathers	[[col:red]]From the House of Baal.[[/col]] Nine layers, one per generation, each stitched by the one before. The innermost has not been unwrapped in two hundred years.	false
+ancillaries_onscreen_name_derpy_baal_the_founder_s_skin	The Founder's Skin	false
+ancillaries_colour_text_derpy_baal_the_founder_s_skin	[[col:red]]From the House of Baal.[[/col]] The founder's own harness. It has outlasted every descendant who claimed to deserve it, and expects to outlast this one.	false
+ancillaries_onscreen_name_derpy_baal_ancestor_bead	Ancestor-Bead	false
+ancillaries_colour_text_derpy_baal_ancestor_bead	[[col:red]]From the House of Baal.[[/col]] One bead per ancestor, worn at the throat. Losing one is a matter the House investigates.	false
+ancillaries_onscreen_name_derpy_baal_rite_warded_torc	Rite-Warded Torc	false
+ancillaries_colour_text_derpy_baal_rite_warded_torc	[[col:red]]From the House of Baal.[[/col]] Warded at every rite the wearer has attended, which for most of Baal is a great many.	false
+ancillaries_onscreen_name_derpy_baal_charm_of_nine_names	Charm of Nine Names	false
+ancillaries_colour_text_derpy_baal_charm_of_nine_names	[[col:red]]From the House of Baal.[[/col]] Nine names cut so small they need a glass to read. Reading them aloud is another matter.	false
+ancillaries_onscreen_name_derpy_baal_progenitor_s_knucklebone	Progenitor's Knucklebone	false
+ancillaries_colour_text_derpy_baal_progenitor_s_knucklebone	[[col:red]]From the House of Baal.[[/col]] A finger-bone of the founder, allegedly. Baal has never permitted the question to be asked twice.	false
+ancillaries_onscreen_name_derpy_baal_the_first_father_s_ward	The First Father's Ward	false
+ancillaries_colour_text_derpy_baal_the_first_father_s_ward	[[col:red]]From the House of Baal.[[/col]] The ward the first father wore. Nine generations have been buried in worse and stayed buried.	false
+ancillaries_onscreen_name_derpy_baal_rite_candle	Rite-Candle	false
+ancillaries_colour_text_derpy_baal_rite_candle	[[col:red]]From the House of Baal.[[/col]] Burns down to nothing over one full rite, and is never short.	false
+ancillaries_onscreen_name_derpy_baal_lineage_glass	Lineage Glass	false
+ancillaries_colour_text_derpy_baal_lineage_glass	[[col:red]]From the House of Baal.[[/col]] Shows the wearer's own face, aged by nine generations. The House finds this instructive.	false
+ancillaries_onscreen_name_derpy_baal_censer_of_the_elder_line	Censer of the Elder Line	false
+ancillaries_colour_text_derpy_baal_censer_of_the_elder_line	[[col:red]]From the House of Baal.[[/col]] The smoke keeps the ancestors attentive. It is lit before anything important is said.	false
+ancillaries_onscreen_name_derpy_baal_ninefold_reliquary	Ninefold Reliquary	false
+ancillaries_colour_text_derpy_baal_ninefold_reliquary	[[col:red]]From the House of Baal.[[/col]] Nine compartments, eight of them full. The ninth is for whoever proves worthy of it.	false
+ancillaries_onscreen_name_derpy_baal_the_progenitor_s_voice	The Progenitor's Voice	false
+ancillaries_colour_text_derpy_baal_the_progenitor_s_voice	[[col:red]]From the House of Baal.[[/col]] The founder's voice, kept. It answers, and Baal is careful about what it is asked.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_zealot_s_brand	Zealot's Brand	false
+ancillaries_colour_text_derpy_fists_of_hashut_zealot_s_brand	[[col:red]]From the Fists of Hashut.[[/col]] A heated iron, more useful for marking the faithful than for killing the faithless. It manages both.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_ashwood_flail	Ashwood Flail	false
+ancillaries_colour_text_derpy_fists_of_hashut_ashwood_flail	[[col:red]]From the Fists of Hashut.[[/col]] Cut from trees that grew in the altar's shadow. The wood burns without being lit.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_hungering_blade	Hungering Blade	false
+ancillaries_colour_text_derpy_fists_of_hashut_hungering_blade	[[col:red]]From the Fists of Hashut.[[/col]] It does not draw blood so much as accept it. The wielder is expected to keep the offerings regular.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_fist_of_the_black_altar	Fist of the Black Altar	false
+ancillaries_colour_text_derpy_fists_of_hashut_fist_of_the_black_altar	[[col:red]]From the Fists of Hashut.[[/col]] A gauntlet of altar-iron. What it grips does not stop burning until the Fists say so.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_the_burning_fist	The Burning Fist	false
+ancillaries_colour_text_derpy_fists_of_hashut_the_burning_fist	[[col:red]]From the Fists of Hashut.[[/col]] The relic the House takes its name from. It has been carried by eleven zealots and buried with none of them.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_cinder_wrap	Cinder-Wrap	false
+ancillaries_colour_text_derpy_fists_of_hashut_cinder_wrap	[[col:red]]From the Fists of Hashut.[[/col]] Rags soaked in altar-ash. It smoulders quietly, which the wearer is told to consider an honour.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_hungering_bracers	Hungering Bracers	false
+ancillaries_colour_text_derpy_fists_of_hashut_hungering_bracers	[[col:red]]From the Fists of Hashut.[[/col]] They tighten during battle. The armourers insist this is intentional.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_flagellant_s_harness	Flagellant's Harness	false
+ancillaries_colour_text_derpy_fists_of_hashut_flagellant_s_harness	[[col:red]]From the Fists of Hashut.[[/col]] Barbed inwards. The Fists hold that pain the enemy did not inflict is pain that cannot be taken away.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_altar_forged_plate	Altar-Forged Plate	false
+ancillaries_colour_text_derpy_fists_of_hashut_altar_forged_plate	[[col:red]]From the Fists of Hashut.[[/col]] Beaten out on the Black Altar itself, so it carries the altar's heat into the fight.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_the_ashen_martyr	The Ashen Martyr	false
+ancillaries_colour_text_derpy_fists_of_hashut_the_ashen_martyr	[[col:red]]From the Fists of Hashut.[[/col]] Balur wore it at the walls and did not come off them. The plate remembers, and so does everyone who watched.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_cinder_bead	Cinder-Bead	false
+ancillaries_colour_text_derpy_fists_of_hashut_cinder_bead	[[col:red]]From the Fists of Hashut.[[/col]] Ash pressed into a bead and strung on wire. It is warm, and the Fists prefer it that way.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_altar_ash_vial	Altar-Ash Vial	false
+ancillaries_colour_text_derpy_fists_of_hashut_altar_ash_vial	[[col:red]]From the Fists of Hashut.[[/col]] A thimble of altar-ash. Taken internally, in extremity, by those who do not expect to return.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_brand_of_the_faithful	Brand of the Faithful	false
+ancillaries_colour_text_derpy_fists_of_hashut_brand_of_the_faithful	[[col:red]]From the Fists of Hashut.[[/col]] The mark of the faithful, worn rather than burned in. A concession, and resented as one.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_hungering_reliquary	Hungering Reliquary	false
+ancillaries_colour_text_derpy_fists_of_hashut_hungering_reliquary	[[col:red]]From the Fists of Hashut.[[/col]] It is not full and never will be. The Fists consider a satisfied relic a dead one.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_the_unquenched_coal	The Unquenched Coal	false
+ancillaries_colour_text_derpy_fists_of_hashut_the_unquenched_coal	[[col:red]]From the Fists of Hashut.[[/col]] A coal from the Black Altar that has not gone out in two hundred years. It is carried bare-handed.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_litany_roll	Litany-Roll	false
+ancillaries_colour_text_derpy_fists_of_hashut_litany_roll	[[col:red]]From the Fists of Hashut.[[/col]] The day's litanies on a strip of hide. Losing it does not excuse anyone from reciting them.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_coal_censer	Coal-Censer	false
+ancillaries_colour_text_derpy_fists_of_hashut_coal_censer	[[col:red]]From the Fists of Hashut.[[/col]] Swung at the head of the column. The smoke is foul and the Fists march faster in it.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_ashen_reliquary	Ashen Reliquary	false
+ancillaries_colour_text_derpy_fists_of_hashut_ashen_reliquary	[[col:red]]From the Fists of Hashut.[[/col]] Holds the ash of everyone the House has fed to the altar. It is nearly full.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_book_of_unbroken_fury	Book of Unbroken Fury	false
+ancillaries_colour_text_derpy_fists_of_hashut_book_of_unbroken_fury	[[col:red]]From the Fists of Hashut.[[/col]] Every act of the House's fury, written down. It is read aloud before a siege, at length.	false
+ancillaries_onscreen_name_derpy_fists_of_hashut_the_altar_s_ember	The Altar's Ember	false
+ancillaries_colour_text_derpy_fists_of_hashut_the_altar_s_ember	[[col:red]]From the Fists of Hashut.[[/col]] A living ember of the Black Altar itself. What it touches burns, and the Fists count that a blessing.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_goad_of_the_herd	Goad of the Herd	false
+ancillaries_colour_text_derpy_horns_of_hashut_goad_of_the_herd	[[col:red]]From the Horns of Hashut.[[/col]] For steering beasts. It works on Hobgoblins, and the Horns see no reason to own two tools.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_trampling_maul	Trampling Maul	false
+ancillaries_colour_text_derpy_horns_of_hashut_trampling_maul	[[col:red]]From the Horns of Hashut.[[/col]] Swung from the back of a charge. The maul is honestly the lesser part of the impact.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_goring_lance	Goring Lance	false
+ancillaries_colour_text_derpy_horns_of_hashut_goring_lance	[[col:red]]From the Horns of Hashut.[[/col]] Set against a charge rather than carried into one. The Horns rarely have cause to use it that way.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_horn_tipped_glaive	Horn-Tipped Glaive	false
+ancillaries_colour_text_derpy_horns_of_hashut_horn_tipped_glaive	[[col:red]]From the Horns of Hashut.[[/col]] Tipped with a bull's horn rather than steel, because the herd fights harder when it recognises the weapon.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_the_great_bull_s_horn	The Great Bull's Horn	false
+ancillaries_colour_text_derpy_horns_of_hashut_the_great_bull_s_horn	[[col:red]]From the Horns of Hashut.[[/col]] Taken from the beast Vraznak broke first. He has never named it, and the herd has never needed him to.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_hide_barding	Hide Barding	false
+ancillaries_colour_text_derpy_horns_of_hashut_hide_barding	[[col:red]]From the Horns of Hashut.[[/col]] Cheap plate over thick hide. It stops nothing well and everything a little.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_taurine_warhelm	Taurine Warhelm	false
+ancillaries_colour_text_derpy_horns_of_hashut_taurine_warhelm	[[col:red]]From the Horns of Hashut.[[/col]] Horned, heavy, and worn low. Peripheral vision is not a concern to something that only charges forwards.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_hoof_iron_plate	Hoof-Iron Plate	false
+ancillaries_colour_text_derpy_horns_of_hashut_hoof_iron_plate	[[col:red]]From the Horns of Hashut.[[/col]] Reforged from worn hoof-shoes. The herd finds this appropriate and the quartermaster finds it cheap.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_renderplate	Renderplate	false
+ancillaries_colour_text_derpy_horns_of_hashut_renderplate	[[col:red]]From the Horns of Hashut.[[/col]] Plates cut from the pit's leavings. The Horns hold that a beast serves the herd twice.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_herdfather_s_barding	Herdfather's Barding	false
+ancillaries_colour_text_derpy_horns_of_hashut_herdfather_s_barding	[[col:red]]From the Horns of Hashut.[[/col]] Barding for the firstborn, not the rider. Vraznak's mastery makes it ferocious; the armour only keeps it alive long enough.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_hoof_charm	Hoof-Charm	false
+ancillaries_colour_text_derpy_horns_of_hashut_hoof_charm	[[col:red]]From the Horns of Hashut.[[/col]] A shoe from a beast that survived a charge. Worn by riders who intend to do the same.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_herd_bell	Herd-Bell	false
+ancillaries_colour_text_derpy_horns_of_hashut_herd_bell	[[col:red]]From the Horns of Hashut.[[/col]] Rung once before a charge. The herd does not need telling twice, and never has.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_taurine_fetish	Taurine Fetish	false
+ancillaries_colour_text_derpy_horns_of_hashut_taurine_fetish	[[col:red]]From the Horns of Hashut.[[/col]] Carved in the shape of a bull mid-goring. The Horns do not make subtle jewellery.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_firstborn_s_horn_tip	Firstborn's Horn-Tip	false
+ancillaries_colour_text_derpy_horns_of_hashut_firstborn_s_horn_tip	[[col:red]]From the Horns of Hashut.[[/col]] The tip of the firstborn's horn, snapped in a wall. The wall came down; the horn is kept.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_the_great_bull_s_token	The Great Bull's Token	false
+ancillaries_colour_text_derpy_horns_of_hashut_the_great_bull_s_token	[[col:red]]From the Horns of Hashut.[[/col]] Hashut's own mark, in bone. Vraznak wore it before the herd would follow him at all.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_drover_s_whistle	Drover's Whistle	false
+ancillaries_colour_text_derpy_horns_of_hashut_drover_s_whistle	[[col:red]]From the Horns of Hashut.[[/col]] One note and the herd stops eating and starts moving.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_stampede_horn	Stampede Horn	false
+ancillaries_colour_text_derpy_horns_of_hashut_stampede_horn	[[col:red]]From the Horns of Hashut.[[/col]] Heard from the far side of a valley. Everything with hooves in between starts running.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_goad_rune_casket	Goad-Rune Casket	false
+ancillaries_colour_text_derpy_horns_of_hashut_goad_rune_casket	[[col:red]]From the Horns of Hashut.[[/col]] Holds the goad-runes that keep the Bull Centaurs in the line for the first thirty seconds.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_reins_of_the_thundering_herd	Reins of the Thundering Herd	false
+ancillaries_colour_text_derpy_horns_of_hashut_reins_of_the_thundering_herd	[[col:red]]From the Horns of Hashut.[[/col]] Not fitted to any beast. The herd follows whoever is holding them, which is the point.	false
+ancillaries_onscreen_name_derpy_horns_of_hashut_the_herd_caller	The Herd-Caller	false
+ancillaries_colour_text_derpy_horns_of_hashut_the_herd_caller	[[col:red]]From the Horns of Hashut.[[/col]] It does not call the herd so much as inform it. The distinction matters when it is used wrongly.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_overseer_s_lash	Overseer's Lash	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_overseer_s_lash	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Standard issue. It is replaced far more often than the overseers are.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_chain_flail	Chain-Flail	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_chain_flail	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] A length of slave-chain with something heavy on the end. The symbolism is not accidental.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_shackle_breaker_maul	Shackle-Breaker Maul	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_shackle_breaker_maul	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Named for what it does to shackles. It is never used to free anyone.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_the_tally_rod	The Tally Rod	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_the_tally_rod	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Notched once per hundred taken alive. The rod has been replaced four times; the count has not been reset.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_black_dwarf_s_scourge	Black Dwarf's Scourge	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_black_dwarf_s_scourge	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] The lash their master used before his hand set. It still hangs where he left it, and the columns still move faster when it is carried.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_chain_shard_mail	Chain-Shard Mail	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_chain_shard_mail	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Made from broken slave-chain. The Slaves waste nothing, least of all irony.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_overseer_s_harness	Overseer's Harness	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_overseer_s_harness	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Reinforced at the back, because the danger is rarely in front.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_pitmaster_plate	Pitmaster Plate	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_pitmaster_plate	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Blackened by shaft-smoke and never cleaned. It marks rank more reliably than any badge.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_manacle_forged_cuirass	Manacle-Forged Cuirass	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_manacle_forged_cuirass	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Every plate was once a manacle. The wearer is invited to consider which side of it he is on.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_the_granite_shell	The Granite Shell	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_the_granite_shell	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Grey stone-dust worked into the steel, in imitation of a lord who is slowly becoming the mountain.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_chain_link_charm	Chain-Link Charm	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_chain_link_charm	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] One link, filed off a chain that held for forty years. It is worn as a reminder to the wearer.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_overseer_s_seal	Overseer's Seal	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_overseer_s_seal	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Stamped on the day's tally. An unstamped tally is not a tally, it is an accusation.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_stone_dust_phial	Stone-Dust Phial	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_stone_dust_phial	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Dust from their master's own hand, before it set. It is not for sale at any price.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_manacle_of_the_first_column	Manacle of the First Column	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_manacle_of_the_first_column	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] The first manacle the House ever forged. It has never been opened.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_the_black_dwarf_s_weight	The Black Dwarf's Weight	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_the_black_dwarf_s_weight	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Stone, cut to the weight of a Hobgoblin's day of labour. Carried to keep the arithmetic honest.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_quota_slate	Quota-Slate	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_quota_slate	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] The day's quota, and the shortfall, in the same hand. The second column is always longer.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_column_bell	Column Bell	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_column_bell	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Rung at the shaft-head. The column has learned to move before it stops ringing.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_shackle_key_ring	Shackle-Key Ring	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_shackle_key_ring	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Every key to every shackle in the House. It is heavy, and it is never lent.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_ledger_of_the_endless_column	Ledger of the Endless Column	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_ledger_of_the_endless_column	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Where the column came from, and how much of it is left. The two numbers rarely match.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_the_grey_reckoning	The Grey Reckoning	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_the_grey_reckoning	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Their master's own count, kept in grey stone. It has not been wrong yet.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_dock_hook	Dock-Hook	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_dock_hook	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] For hauling cargo. It hauls other things adequately.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_ballast_maul	Ballast Maul	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_ballast_maul	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] A pig of ballast iron with a handle driven through it. The Labourfleet builds down to a price.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_harpoon_of_the_deep_docks	Harpoon of the Deep Docks	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_harpoon_of_the_deep_docks	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Meant for whatever comes up the slipway at night. It has never come back unused.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_chain_shot_cleaver	Chain-Shot Cleaver	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_chain_shot_cleaver	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Two blades on a length of chain, thrown low. It was designed to take masts down and adapted downward from there.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_uzkulak_s_anchor_breaker	Uzkulak's Anchor-Breaker	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_uzkulak_s_anchor_breaker	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] It parted a Norscan cable in one swing and put the ship onto the rocks with all aboard. Abnagg had the cable brought back.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_salt_rimed_plate	Salt-Rimed Plate	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_salt_rimed_plate	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] White with salt after a single crossing. Scraping it is a punishment detail.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_convoy_guard_harness	Convoy Guard Harness	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_convoy_guard_harness	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Made to be worn for a fortnight without removal, because it usually is.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_deep_dock_cuirass	Deep Dock Cuirass	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_deep_dock_cuirass	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Sealed at the joints against the water in the lower docks. The water is not the worst thing down there.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_tide_iron_harness	Tide-Iron Harness	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_tide_iron_harness	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Forged from iron pulled off the seabed. It rusts in a pattern the Fleet reads as a blessing.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_deepwater_regalia	Deepwater Regalia	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_deepwater_regalia	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Abnagg's harness from the year the Fleet took the whole coast. It has been under water twice and lost neither time.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_salt_charm	Salt-Charm	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_salt_charm	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Salt crusted around a nail from a hull that came home. The Fleet is superstitious about which hull.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_bosun_s_token	Bosun's Token	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_bosun_s_token	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Handed to a bosun on his first crossing and taken back on his last. Most are returned early.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_deep_dock_amulet	Deep Dock Amulet	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_deep_dock_amulet	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Worn against whatever is under the lower docks. Whether it works is not testable twice.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_anchor_iron_fetish	Anchor-Iron Fetish	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_anchor_iron_fetish	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Cast from an anchor that held through the storm of the black year. The rest of the fleet did not.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_the_tide_s_indulgence	The Tide's Indulgence	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_the_tide_s_indulgence	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] The Fleet does not pray to the sea. It pays it, and this is the receipt.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_manifest_case	Manifest-Case	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_manifest_case	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Holds the manifest and, in a false bottom, the real one.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_dock_lantern	Dock Lantern	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_dock_lantern	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Burns green in fog. Every hull in Uzkulak knows what green means and closes up.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_tide_glass	Tide-Glass	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_tide_glass	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] Shows the tide four hours ahead. Abnagg has taken three coastlines on that four hours.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_uzkulak_s_standing_orders	Uzkulak's Standing Orders	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_uzkulak_s_standing_orders	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] The Labourfleet's orders, unchanged in sixty years, because they have not needed changing.	false
+ancillaries_onscreen_name_derpy_warfleet_of_uzkulak_the_iron_tide_s_ledger	The Iron Tide's Ledger	false
+ancillaries_colour_text_derpy_warfleet_of_uzkulak_the_iron_tide_s_ledger	[[col:green]]From the Labourfleet of Uzkulak.[[/col]] What the Fleet has carried, and what it has carried away. The second ledger is the longer.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_gutting_hook	Gutting Hook	false
+ancillaries_colour_text_derpy_black_kraken_armada_gutting_hook	[[col:green]]From the Black Kraken Armada.[[/col]] For fish, in principle.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_boarding_cleaver	Boarding Cleaver	false
+ancillaries_colour_text_derpy_black_kraken_armada_boarding_cleaver	[[col:green]]From the Black Kraken Armada.[[/col]] Short, heavy, and no use at all beyond arm's length. Nothing on a deck is beyond arm's length.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_kraken_tooth_cleaver	Kraken-Tooth Cleaver	false
+ancillaries_colour_text_derpy_black_kraken_armada_kraken_tooth_cleaver	[[col:green]]From the Black Kraken Armada.[[/col]] Set with a tooth from something the Armada dragged up and would rather not discuss.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_tentacle_coil_whip	Tentacle-Coil Whip	false
+ancillaries_colour_text_derpy_black_kraken_armada_tentacle_coil_whip	[[col:green]]From the Black Kraken Armada.[[/col]] Cured tentacle, still faintly moving. The Armada's armourers do not handle it barehanded.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_the_black_kraken_s_beak	The Black Kraken's Beak	false
+ancillaries_colour_text_derpy_black_kraken_armada_the_black_kraken_s_beak	[[col:green]]From the Black Kraken Armada.[[/col]] Taken from the beast the Armada is named for, after it took four hulls. Tordrek considers the exchange favourable.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_drowned_man_s_plate	Drowned Man's Plate	false
+ancillaries_colour_text_derpy_black_kraken_armada_drowned_man_s_plate	[[col:green]]From the Black Kraken Armada.[[/col]] Salvaged off the seabed with the previous owner still in it. He was removed.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_barnacle_cuirass	Barnacle Cuirass	false
+ancillaries_colour_text_derpy_black_kraken_armada_barnacle_cuirass	[[col:green]]From the Black Kraken Armada.[[/col]] The growth is left on. It turns a blade about as well as an extra plate and costs nothing.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_ink_slick_harness	Ink-Slick Harness	false
+ancillaries_colour_text_derpy_black_kraken_armada_ink_slick_harness	[[col:green]]From the Black Kraken Armada.[[/col]] Treated with kraken ink. In poor light the wearer is a shape and not much more.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_abyssal_scale	Abyssal Scale	false
+ancillaries_colour_text_derpy_black_kraken_armada_abyssal_scale	[[col:green]]From the Black Kraken Armada.[[/col]] Scaled from something caught below the sounding line. It is cold to the touch in any weather.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_the_kraken_s_shell	The Kraken's Shell	false
+ancillaries_colour_text_derpy_black_kraken_armada_the_kraken_s_shell	[[col:green]]From the Black Kraken Armada.[[/col]] The full harness of the Armada's admiral, black and unpolished. Tordrek has worn it into water no other Dawi Zharr will enter.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_drowned_coin	Drowned Coin	false
+ancillaries_colour_text_derpy_black_kraken_armada_drowned_coin	[[col:green]]From the Black Kraken Armada.[[/col]] Taken off a drowned man and never spent. The Armada holds that spending it ends the luck.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_barnacle_charm	Barnacle Charm	false
+ancillaries_colour_text_derpy_black_kraken_armada_barnacle_charm	[[col:green]]From the Black Kraken Armada.[[/col]] Growth scraped from a hull that came back when it should not have.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_ink_sac_phial	Ink-Sac Phial	false
+ancillaries_colour_text_derpy_black_kraken_armada_ink_sac_phial	[[col:green]]From the Black Kraken Armada.[[/col]] One drop blinds a man for an hour. The Armada carries it for exactly that hour.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_kraken_tooth_fetish	Kraken-Tooth Fetish	false
+ancillaries_colour_text_derpy_black_kraken_armada_kraken_tooth_fetish	[[col:green]]From the Black Kraken Armada.[[/col]] A tooth from the beast, set in salvaged silver. It is cold, and it does not warm.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_the_abyssal_warrant	The Abyssal Warrant	false
+ancillaries_colour_text_derpy_black_kraken_armada_the_abyssal_warrant	[[col:green]]From the Black Kraken Armada.[[/col]] Signed by nothing with a hand. The Armada does not explain it and does not sail without it.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_reaver_s_compass	Reaver's Compass	false
+ancillaries_colour_text_derpy_black_kraken_armada_reaver_s_compass	[[col:green]]From the Black Kraken Armada.[[/col]] Points at the nearest thing worth taking rather than at north. Tordrek prefers it.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_sounding_line_reel	Sounding-Line Reel	false
+ancillaries_colour_text_derpy_black_kraken_armada_sounding_line_reel	[[col:green]]From the Black Kraken Armada.[[/col]] Runs out at four hundred fathoms without finding bottom. It has been re-spooled twice.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_storm_glass	Storm-Glass	false
+ancillaries_colour_text_derpy_black_kraken_armada_storm_glass	[[col:green]]From the Black Kraken Armada.[[/col]] Clouds an hour before the weather does. The crews trust it more than the sky.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_the_deep_charts	The Deep Charts	false
+ancillaries_colour_text_derpy_black_kraken_armada_the_deep_charts	[[col:green]]From the Black Kraken Armada.[[/col]] Every sounding the Armada has ever taken, including the ones it does not discuss.	false
+ancillaries_onscreen_name_derpy_black_kraken_armada_the_kraken_s_summons	The Kraken's Summons	false
+ancillaries_colour_text_derpy_black_kraken_armada_the_kraken_s_summons	[[col:green]]From the Black Kraken Armada.[[/col]] Sounded once, off the shelf. What answered took four hulls, and Tordrek has never sounded it since.	false
+ancillaries_onscreen_name_derpy_bzaark_cracked_hellblade	Cracked Hellblade	false
+ancillaries_colour_text_derpy_bzaark_cracked_hellblade	[[col:yellow]]From the House of Bzaark.[[/col]] A binding that failed halfway. The blade works; the House recommends not looking into the crack.	false
+ancillaries_onscreen_name_derpy_bzaark_binding_chisel	Binding Chisel	false
+ancillaries_colour_text_derpy_bzaark_binding_chisel	[[col:yellow]]From the House of Bzaark.[[/col]] For cutting sigils into iron while the iron is occupied. Precision matters more than force.	false
+ancillaries_onscreen_name_derpy_bzaark_unstable_hellblade	Unstable Hellblade	false
+ancillaries_colour_text_derpy_bzaark_unstable_hellblade	[[col:yellow]]From the House of Bzaark.[[/col]] It grows hotter the longer it is held. The House issues gloves and no guarantees.	false
+ancillaries_onscreen_name_derpy_bzaark_daemon_bound_maul	Daemon-Bound Maul	false
+ancillaries_colour_text_derpy_bzaark_daemon_bound_maul	[[col:yellow]]From the House of Bzaark.[[/col]] Something is in the head of it, and it wants out through whatever is in front.	false
+ancillaries_onscreen_name_derpy_bzaark_riven_blade	Bzaark's Riven Blade	false
+ancillaries_colour_text_derpy_bzaark_riven_blade	[[col:yellow]]From the House of Bzaark.[[/col]] Forged half in this world. The other half is still where Bzaark found it, and it cuts from there.	false
+ancillaries_onscreen_name_derpy_bzaark_ashcloth_mantle	Ashcloth Mantle	false
+ancillaries_colour_text_derpy_bzaark_ashcloth_mantle	[[col:yellow]]From the House of Bzaark.[[/col]] Woven of binding-ash. It smells of a rite that went badly and it cost nothing.	false
+ancillaries_onscreen_name_derpy_bzaark_daemonhide_mantle	Daemonhide Mantle	false
+ancillaries_colour_text_derpy_bzaark_daemonhide_mantle	[[col:yellow]]From the House of Bzaark.[[/col]] Flayed from a bound thing that failed its purpose. It failed usefully.	false
+ancillaries_onscreen_name_derpy_bzaark_binding_rune_plate	Binding-Rune Plate	false
+ancillaries_colour_text_derpy_bzaark_binding_rune_plate	[[col:yellow]]From the House of Bzaark.[[/col]] Runed inside and out. The inner runes are the ones that matter, and the wearer cannot check them.	false
+ancillaries_onscreen_name_derpy_bzaark_riven_veil_cuirass	Riven Veil Cuirass	false
+ancillaries_colour_text_derpy_bzaark_riven_veil_cuirass	[[col:yellow]]From the House of Bzaark.[[/col]] Blows land slightly to one side of where they were aimed. The House has never explained this and has never had to.	false
+ancillaries_onscreen_name_derpy_bzaark_daemonshell	Daemonshell	false
+ancillaries_colour_text_derpy_bzaark_daemonshell	[[col:yellow]]From the House of Bzaark.[[/col]] A daemon worked into the plate rather than into an engine. Bzaark's finest binding, and the only one he wears.	false
+ancillaries_onscreen_name_derpy_bzaark_binding_bead	Binding-Bead	false
+ancillaries_colour_text_derpy_bzaark_binding_bead	[[col:yellow]]From the House of Bzaark.[[/col]] A bead of cooled binding-slag. It hums when something is paying attention.	false
+ancillaries_onscreen_name_derpy_bzaark_warding_sigil	Warding Sigil	false
+ancillaries_colour_text_derpy_bzaark_warding_sigil	[[col:yellow]]From the House of Bzaark.[[/col]] The ward every apprentice cuts first, and the one that keeps most of them alive.	false
+ancillaries_onscreen_name_derpy_bzaark_veil_iron_charm	Veil-Iron Charm	false
+ancillaries_colour_text_derpy_bzaark_veil_iron_charm	[[col:yellow]]From the House of Bzaark.[[/col]] Iron that has been through the veil and come back. It is a slightly wrong colour.	false
+ancillaries_onscreen_name_derpy_bzaark_daemon_s_tooth_amulet	Daemon's Tooth Amulet	false
+ancillaries_colour_text_derpy_bzaark_daemon_s_tooth_amulet	[[col:yellow]]From the House of Bzaark.[[/col]] Pulled from something that objected. The objection is still faintly audible.	false
+ancillaries_onscreen_name_derpy_bzaark_the_unbroken_circle	The Unbroken Circle	false
+ancillaries_colour_text_derpy_bzaark_the_unbroken_circle	[[col:yellow]]From the House of Bzaark.[[/col]] The circle Bzaark has never had to redraw. He checks it daily anyway.	false
+ancillaries_onscreen_name_derpy_bzaark_cage_lantern	Cage-Lantern	false
+ancillaries_colour_text_derpy_bzaark_cage_lantern	[[col:yellow]]From the House of Bzaark.[[/col]] There is a light in it. The House is confident the light cannot get out.	false
+ancillaries_onscreen_name_derpy_bzaark_sigil_compass	Sigil Compass	false
+ancillaries_colour_text_derpy_bzaark_sigil_compass	[[col:yellow]]From the House of Bzaark.[[/col]] The needle points at the nearest thinning of the veil, which is rarely where anyone wants to go.	false
+ancillaries_onscreen_name_derpy_bzaark_ash_glass_retort	Ash-Glass Retort	false
+ancillaries_colour_text_derpy_bzaark_ash_glass_retort	[[col:yellow]]From the House of Bzaark.[[/col]] Distils failed bindings back into workable ash. Nothing in the House is wasted, least of all mistakes.	false
+ancillaries_onscreen_name_derpy_bzaark_working_tome	Bzaark's Working Tome	false
+ancillaries_colour_text_derpy_bzaark_working_tome	[[col:yellow]]From the House of Bzaark.[[/col]] The workings, in Bzaark's own hand, with the failures left in and annotated.	false
+ancillaries_onscreen_name_derpy_bzaark_the_riven_aperture	The Riven Aperture	false
+ancillaries_colour_text_derpy_bzaark_the_riven_aperture	[[col:yellow]]From the House of Bzaark.[[/col]] A hole he opened and did not close, kept in a box. He says it is under control.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_gearwork_pistol	Gearwork Pistol	false
+ancillaries_colour_text_derpy_snakebeards_artificers_gearwork_pistol	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Fires reliably four times out of five. The workshop is aware of the fifth.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_calibrated_hand_cannon	Calibrated Hand-Cannon	false
+ancillaries_colour_text_derpy_snakebeards_artificers_calibrated_hand_cannon	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Sighted in personally before issue. The Artificers do not believe in sighting in afterwards.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_precision_hand_cannon	Precision Hand-Cannon	false
+ancillaries_colour_text_derpy_snakebeards_artificers_precision_hand_cannon	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Bored true and proofed twice. It costs what four ordinary ones cost and is worth six.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_micrometer_rifle	Micrometer Rifle	false
+ancillaries_colour_text_derpy_snakebeards_artificers_micrometer_rifle	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Adjustable to a hair at three hundred paces. Thymbrin's perfectionism made it; his standards issue it to almost nobody.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_snakebeard_s_masterpiece	Snakebeard's Masterpiece	false
+ancillaries_colour_text_derpy_snakebeards_artificers_snakebeard_s_masterpiece	[[col:yellow]]From Snakebeard's Artificers.[[/col]] The one gun Thymbrin has never found fault with. He has tried, at length, and in writing.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_toolwright_apron	Toolwright Apron	false
+ancillaries_colour_text_derpy_snakebeards_artificers_toolwright_apron	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Leather and pockets. It stops sparks, which is most of what the workshop throws.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_gearwork_carapace	Gearwork Carapace	false
+ancillaries_colour_text_derpy_snakebeards_artificers_gearwork_carapace	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Clockwork in the joints. It whirs, and the wearer stops noticing inside a week.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_piston_braced_plate	Piston-Braced Plate	false
+ancillaries_colour_text_derpy_snakebeards_artificers_piston_braced_plate	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Braced to absorb a hand-cannon's recoil. It absorbs other things adequately.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_artificer_s_exoframe	Artificer's Exoframe	false
+ancillaries_colour_text_derpy_snakebeards_artificers_artificer_s_exoframe	[[col:yellow]]From Snakebeard's Artificers.[[/col]] A frame worn over the plate, taking the weight so the hands stay steady. The hands are the expensive part.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_the_master_s_rig	The Master's Rig	false
+ancillaries_colour_text_derpy_snakebeards_artificers_the_master_s_rig	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Thymbrin's own harness, adjusted five hundred times and never once declared finished.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_proof_mark_token	Proof-Mark Token	false
+ancillaries_colour_text_derpy_snakebeards_artificers_proof_mark_token	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Struck on every barrel that passed proof. Worn by whoever struck it.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_gunsmith_s_charm	Gunsmith's Charm	false
+ancillaries_colour_text_derpy_snakebeards_artificers_gunsmith_s_charm	[[col:yellow]]From Snakebeard's Artificers.[[/col]] A spent ball that did not burst the barrel. Thymbrin considers luck a data point.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_tolerance_gauge	Tolerance Gauge	false
+ancillaries_colour_text_derpy_snakebeards_artificers_tolerance_gauge	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Two pins at a fixed gap. If the work fits between them it is wrong.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_misfire_ward	Misfire Ward	false
+ancillaries_colour_text_derpy_snakebeards_artificers_misfire_ward	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Worn at the belt by every crew. Thymbrin holds that a ward is cheaper than a hand.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_the_perfect_bore	The Perfect Bore	false
+ancillaries_colour_text_derpy_snakebeards_artificers_the_perfect_bore	[[col:yellow]]From Snakebeard's Artificers.[[/col]] A section of barrel bored true to a hair, and kept as the standard. Everything is measured against it.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_ranging_slide_rule	Ranging Slide-Rule	false
+ancillaries_colour_text_derpy_snakebeards_artificers_ranging_slide_rule	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Gives the elevation for any range in the time it takes to say the range.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_blueprint_tube	Blueprint Tube	false
+ancillaries_colour_text_derpy_snakebeards_artificers_blueprint_tube	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Sealed against damp. Its contents have never been outside the workshop.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_powder_scale	Powder-Scale	false
+ancillaries_colour_text_derpy_snakebeards_artificers_powder_scale	[[col:yellow]]From Snakebeard's Artificers.[[/col]] Weighs a charge to the grain. Thymbrin regards eyeballing it as a form of sabotage.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_snakebeard_s_tolerances	Snakebeard's Tolerances	false
+ancillaries_colour_text_derpy_snakebeards_artificers_snakebeard_s_tolerances	[[col:yellow]]From Snakebeard's Artificers.[[/col]] The tolerances every Artificer works to, in his own hand, revised five hundred times.	false
+ancillaries_onscreen_name_derpy_snakebeards_artificers_the_master_gauge	The Master Gauge	false
+ancillaries_colour_text_derpy_snakebeards_artificers_the_master_gauge	[[col:yellow]]From Snakebeard's Artificers.[[/col]] The master against which every other gauge in the House is checked. It is checked against nothing.	false
+ancillaries_onscreen_name_derpy_azeros_ember_athame	Ember Athame	false
+ancillaries_colour_text_derpy_azeros_ember_athame	[[col:yellow]]From the House of Azeros.[[/col]] A short blade kept in the coals until issue. It cools slowly and cuts warm.	false
+ancillaries_onscreen_name_derpy_azeros_cinderbrand	Cinderbrand	false
+ancillaries_colour_text_derpy_azeros_cinderbrand	[[col:yellow]]From the House of Azeros.[[/col]] Quenched in ash rather than water. The edge is worse and the burn is far better.	false
+ancillaries_onscreen_name_derpy_azeros_flamewrought_athame	Flamewrought Athame	false
+ancillaries_colour_text_derpy_azeros_flamewrought_athame	[[col:yellow]]From the House of Azeros.[[/col]] Shaped in flame without a hammer touching it. The House will not say how, and the Flamewrights will not either.	false
+ancillaries_onscreen_name_derpy_azeros_emberglass_scythe	Emberglass Scythe	false
+ancillaries_colour_text_derpy_azeros_emberglass_scythe	[[col:yellow]]From the House of Azeros.[[/col]] Glass drawn from the forge's throat, still glowing at the core. It shatters eventually. So does what it meets.	false
+ancillaries_onscreen_name_derpy_azeros_firstflame	Azeros' Firstflame	false
+ancillaries_colour_text_derpy_azeros_firstflame	[[col:yellow]]From the House of Azeros.[[/col]] Lit from the House's original fire and never permitted to go out. Azeros has carried it since the day he took the forge.	false
+ancillaries_onscreen_name_derpy_azeros_cinder_silk_robes	Cinder-Silk Robes	false
+ancillaries_colour_text_derpy_azeros_cinder_silk_robes	[[col:yellow]]From the House of Azeros.[[/col]] Spun from forge-fibre. It will not burn, which is the only claim the House makes for it.	false
+ancillaries_onscreen_name_derpy_azeros_ashglass_mail	Ashglass Mail	false
+ancillaries_colour_text_derpy_azeros_ashglass_mail	[[col:yellow]]From the House of Azeros.[[/col]] Rings of forge-glass over cloth. It looks fragile and is spitefully not.	false
+ancillaries_onscreen_name_derpy_azeros_emberplate	Emberplate	false
+ancillaries_colour_text_derpy_azeros_emberplate	[[col:yellow]]From the House of Azeros.[[/col]] Warm to the touch even in a Dark Lands winter. The wearer is never cold and rarely comfortable.	false
+ancillaries_onscreen_name_derpy_azeros_kindled_carapace	Kindled Carapace	false
+ancillaries_colour_text_derpy_azeros_kindled_carapace	[[col:yellow]]From the House of Azeros.[[/col]] It glows brighter as the fight goes on. The House regards being visible as an acceptable price for being terrifying.	false
+ancillaries_onscreen_name_derpy_azeros_firstflame_regalia	Firstflame Regalia	false
+ancillaries_colour_text_derpy_azeros_firstflame_regalia	[[col:yellow]]From the House of Azeros.[[/col]] Beaten out on the House's founding anvil. Azeros wears it and the forges work harder, which he considers the entire point.	false
+ancillaries_onscreen_name_derpy_azeros_ember_bead	Ember-Bead	false
+ancillaries_colour_text_derpy_azeros_ember_bead	[[col:yellow]]From the House of Azeros.[[/col]] A bead drawn from the forge's lip. It has never once gone cold.	false
+ancillaries_onscreen_name_derpy_azeros_forge_ward	Forge-Ward	false
+ancillaries_colour_text_derpy_azeros_forge_ward	[[col:yellow]]From the House of Azeros.[[/col]] The ward smiths cut before lighting. Azeros permits no fire without it.	false
+ancillaries_onscreen_name_derpy_azeros_slag_glass_charm	Slag-Glass Charm	false
+ancillaries_colour_text_derpy_azeros_slag_glass_charm	[[col:yellow]]From the House of Azeros.[[/col]] Slag drawn into glass. It looks like a jewel and cost nothing at all.	false
+ancillaries_onscreen_name_derpy_azeros_firstflame_cinder	Firstflame Cinder	false
+ancillaries_colour_text_derpy_azeros_firstflame_cinder	[[col:yellow]]From the House of Azeros.[[/col]] A cinder of the House's original fire. There are eleven, and this is one.	false
+ancillaries_onscreen_name_derpy_azeros_the_undying_coal	The Undying Coal	false
+ancillaries_colour_text_derpy_azeros_the_undying_coal	[[col:yellow]]From the House of Azeros.[[/col]] It cannot be put out. The House has tried, twice, on the orders of a master who no longer holds the forge.	false
+ancillaries_onscreen_name_derpy_azeros_bellows_whistle	Bellows-Whistle	false
+ancillaries_colour_text_derpy_azeros_bellows_whistle	[[col:yellow]]From the House of Azeros.[[/col]] Sounds when the coals drop below working heat. It has sounded four times in a century.	false
+ancillaries_onscreen_name_derpy_azeros_quench_phial	Quench-Phial	false
+ancillaries_colour_text_derpy_azeros_quench_phial	[[col:yellow]]From the House of Azeros.[[/col]] Quenches a blade at exactly the right moment, whatever the smith thinks.	false
+ancillaries_onscreen_name_derpy_azeros_temper_glass	Temper Glass	false
+ancillaries_colour_text_derpy_azeros_temper_glass	[[col:yellow]]From the House of Azeros.[[/col]] Read the colour through it and the temper is right. The Flamewrights say this is cheating.	false
+ancillaries_onscreen_name_derpy_azeros_the_first_forge_ledger	The First Forge Ledger	false
+ancillaries_colour_text_derpy_azeros_the_first_forge_ledger	[[col:yellow]]From the House of Azeros.[[/col]] Everything the First Forge has made, and who it was made for. Some entries are struck through.	false
+ancillaries_onscreen_name_derpy_azeros_own_tongs	Azeros' Own Tongs	false
+ancillaries_colour_text_derpy_azeros_own_tongs	[[col:yellow]]From the House of Azeros.[[/col]] The tongs Azeros learned on. He still uses them, and no one else is permitted to.	false
+ancillaries_onscreen_name_derpy_astragoth_prophet_s_rod	Prophet's Rod	false
+ancillaries_colour_text_derpy_astragoth_prophet_s_rod	[[col:magic]]From the Disciples of Hashut.[[/col]] For gesturing at things that need burning. It is surprisingly effective at closer ranges.	false
+ancillaries_onscreen_name_derpy_astragoth_rune_etched_crozier	Rune-Etched Crozier	false
+ancillaries_colour_text_derpy_astragoth_rune_etched_crozier	[[col:magic]]From the Disciples of Hashut.[[/col]] A shepherd's crook, for a flock that would happily eat the shepherd.	false
+ancillaries_onscreen_name_derpy_astragoth_hammer_of_the_ironhand	Hammer of the Ironhand	false
+ancillaries_colour_text_derpy_astragoth_hammer_of_the_ironhand	[[col:magic]]From the Disciples of Hashut.[[/col]] Named for the hand, not for the metal. The distinction stopped mattering some centuries ago.	false
+ancillaries_onscreen_name_derpy_astragoth_sceptre_of_petrified_years	Sceptre of Petrified Years	false
+ancillaries_colour_text_derpy_astragoth_sceptre_of_petrified_years	[[col:magic]]From the Disciples of Hashut.[[/col]] Every band of stone on the haft is a century Astragoth did not die. There is very little haft left.	false
+ancillaries_onscreen_name_derpy_astragoth_word_made_iron	Astragoth's Word Made Iron	false
+ancillaries_colour_text_derpy_astragoth_word_made_iron	[[col:magic]]From the Disciples of Hashut.[[/col]] The eldest Sorcerer-Prophet says a thing and iron obliges. He says very few things now, and none of them twice.	false
+ancillaries_onscreen_name_derpy_astragoth_stonecrust_robes	Stonecrust Robes	false
+ancillaries_colour_text_derpy_astragoth_stonecrust_robes	[[col:magic]]From the Disciples of Hashut.[[/col]] The dust settles into the weave and sets. Replacing them is easier than cleaning them.	false
+ancillaries_onscreen_name_derpy_astragoth_petrifying_vestments	Petrifying Vestments	false
+ancillaries_colour_text_derpy_astragoth_petrifying_vestments	[[col:magic]]From the Disciples of Hashut.[[/col]] Worn by those who wish to imitate the Prophet. Some of them succeed, which is the risk.	false
+ancillaries_onscreen_name_derpy_astragoth_ironhand_carapace	Ironhand Carapace	false
+ancillaries_colour_text_derpy_astragoth_ironhand_carapace	[[col:magic]]From the Disciples of Hashut.[[/col]] Plate shaped for a body that has begun to set. There is a fitting; there is not a refitting.	false
+ancillaries_onscreen_name_derpy_astragoth_mantle_of_the_ossified	Mantle of the Ossified	false
+ancillaries_colour_text_derpy_astragoth_mantle_of_the_ossified	[[col:magic]]From the Disciples of Hashut.[[/col]] Heavy as masonry and about as flexible. The wearer moves slowly and is not required to move faster.	false
+ancillaries_onscreen_name_derpy_astragoth_the_weight_of_ages	The Weight of Ages	false
+ancillaries_colour_text_derpy_astragoth_the_weight_of_ages	[[col:magic]]From the Disciples of Hashut.[[/col]] Astragoth's own harness, half armour and half scaffolding. Hashut's curse holds him upright; the plate merely agrees.	false
+ancillaries_onscreen_name_derpy_astragoth_temple_bead	Temple Bead	false
+ancillaries_colour_text_derpy_astragoth_temple_bead	[[col:magic]]From the Disciples of Hashut.[[/col]] Issued to every acolyte. Most never receive a second thing from the temple.	false
+ancillaries_onscreen_name_derpy_astragoth_conclave_seal	Conclave Seal	false
+ancillaries_colour_text_derpy_astragoth_conclave_seal	[[col:magic]]From the Disciples of Hashut.[[/col]] Closes a Conclave ruling. Forging one has been tried once, and answered once.	false
+ancillaries_onscreen_name_derpy_astragoth_stone_ward_amulet	Stone-Ward Amulet	false
+ancillaries_colour_text_derpy_astragoth_stone_ward_amulet	[[col:magic]]From the Disciples of Hashut.[[/col]] Worn against the curse rather than in imitation of it. The distinction is doctrinal and fiercely held.	false
+ancillaries_onscreen_name_derpy_astragoth_petrified_knuckle	Petrified Knuckle	false
+ancillaries_colour_text_derpy_astragoth_petrified_knuckle	[[col:magic]]From the Disciples of Hashut.[[/col]] A finger the Prophet lost to the stone. The temple keeps every one of them.	false
+ancillaries_onscreen_name_derpy_astragoth_the_ironhand_s_ward	The Ironhand's Ward	false
+ancillaries_colour_text_derpy_astragoth_the_ironhand_s_ward	[[col:magic]]From the Disciples of Hashut.[[/col]] What has kept the eldest Sorcerer-Prophet upright for longer than most holds have stood.	false
+ancillaries_onscreen_name_derpy_astragoth_ruling_scroll	Ruling-Scroll	false
+ancillaries_colour_text_derpy_astragoth_ruling_scroll	[[col:magic]]From the Disciples of Hashut.[[/col]] One ruling per scroll. There is no provision for amendment.	false
+ancillaries_onscreen_name_derpy_astragoth_temple_censer	Temple Censer	false
+ancillaries_colour_text_derpy_astragoth_temple_censer	[[col:magic]]From the Disciples of Hashut.[[/col]] Swung through the temple twice daily, whether or not anyone is in it.	false
+ancillaries_onscreen_name_derpy_astragoth_ossified_glass	Ossified Glass	false
+ancillaries_colour_text_derpy_astragoth_ossified_glass	[[col:magic]]From the Disciples of Hashut.[[/col]] Grey glass that shows how much of a body has already turned. Nobody looks twice.	false
+ancillaries_onscreen_name_derpy_astragoth_the_conclave_record	The Conclave Record	false
+ancillaries_colour_text_derpy_astragoth_the_conclave_record	[[col:magic]]From the Disciples of Hashut.[[/col]] Every ruling the Conclave has made. The early volumes are read only by the Prophet.	false
+ancillaries_onscreen_name_derpy_astragoth_own_seal	Astragoth's Own Seal	false
+ancillaries_colour_text_derpy_astragoth_own_seal	[[col:magic]]From the Disciples of Hashut.[[/col]] Astragoth's mark. Nothing bearing it has been refused in three hundred years.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_ashwood_rod	Ashwood Rod	false
+ancillaries_colour_text_derpy_legion_of_azgorh_ashwood_rod	[[col:magic]]From the Legion of Azgorh.[[/col]] Cut from a tree the Legion burned. It has been dry for a very long time.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_cinderbrand_stave	Cinderbrand Stave	false
+ancillaries_colour_text_derpy_legion_of_azgorh_cinderbrand_stave	[[col:magic]]From the Legion of Azgorh.[[/col]] The head glows without fuel. The Hellsmiths stopped asking why.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_hellfire_sceptre	Hellfire Sceptre	false
+ancillaries_colour_text_derpy_legion_of_azgorh_hellfire_sceptre	[[col:magic]]From the Legion of Azgorh.[[/col]] Channels the Fortress's own fire. It is heavier when hot, which is always.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_blade_of_the_black_fortress	Blade of the Black Fortress	false
+ancillaries_colour_text_derpy_legion_of_azgorh_blade_of_the_black_fortress	[[col:magic]]From the Legion of Azgorh.[[/col]] Forged in Azgorh's deepest hearth and quenched in nothing at all. It cooled on its own schedule.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_drazhoath_s_ashen_wrath	Drazhoath's Ashen Wrath	false
+ancillaries_colour_text_derpy_legion_of_azgorh_drazhoath_s_ashen_wrath	[[col:magic]]From the Legion of Azgorh.[[/col]] The Ashen Lord does not raise his voice. He raises this, and the Legion of Azgorh brings fire and ruin down upon the foe.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_ashcloak	Ashcloak	false
+ancillaries_colour_text_derpy_legion_of_azgorh_ashcloak	[[col:magic]]From the Legion of Azgorh.[[/col]] Grey cloth over grey plate. Practical, in a fortress where everything is grey.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_cinder_scale_mail	Cinder-Scale Mail	false
+ancillaries_colour_text_derpy_legion_of_azgorh_cinder_scale_mail	[[col:magic]]From the Legion of Azgorh.[[/col]] Scales that hold the forge's heat for a full day's march.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_hellforged_plate	Hellforged Plate	false
+ancillaries_colour_text_derpy_legion_of_azgorh_hellforged_plate	[[col:magic]]From the Legion of Azgorh.[[/col]] Beaten out in Azgorh with a bound flame in the coals. It is warm, and it does not dent.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_mantle_of_azgorh	Mantle of Azgorh	false
+ancillaries_colour_text_derpy_legion_of_azgorh_mantle_of_azgorh	[[col:magic]]From the Legion of Azgorh.[[/col]] Worn by whoever holds the Black Fortress. It has had six owners; two of them handed it over.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_the_ashen_shroud	The Ashen Shroud	false
+ancillaries_colour_text_derpy_legion_of_azgorh_the_ashen_shroud	[[col:magic]]From the Legion of Azgorh.[[/col]] Drazhoath's own harness, ash-blackened and cool to the touch only from the outside.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_ash_bead	Ash-Bead	false
+ancillaries_colour_text_derpy_legion_of_azgorh_ash_bead	[[col:magic]]From the Legion of Azgorh.[[/col]] Ash of the Black Fortress, pressed and strung. Everyone in Azgorh has one, and nobody bought it.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_hellsmith_s_ward	Hellsmith's Ward	false
+ancillaries_colour_text_derpy_legion_of_azgorh_hellsmith_s_ward	[[col:magic]]From the Legion of Azgorh.[[/col]] Cut by the Hellsmiths before they light anything. It is not optional.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_k_daai_binding_ring	K'daai Binding Ring	false
+ancillaries_colour_text_derpy_legion_of_azgorh_k_daai_binding_ring	[[col:magic]]From the Legion of Azgorh.[[/col]] Holds one K'daai. The Binder wears it, and the Binder does not sleep well.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_cinder_of_the_black_fortress	Cinder of the Black Fortress	false
+ancillaries_colour_text_derpy_legion_of_azgorh_cinder_of_the_black_fortress	[[col:magic]]From the Legion of Azgorh.[[/col]] A cinder from the Fortress hearth, which has not gone out since it was lit.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_the_ashen_ward	The Ashen Ward	false
+ancillaries_colour_text_derpy_legion_of_azgorh_the_ashen_ward	[[col:magic]]From the Legion of Azgorh.[[/col]] What the Ashen Lord wears under the plate. It has been struck twice and neither showed.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_furnace_whistle	Furnace Whistle	false
+ancillaries_colour_text_derpy_legion_of_azgorh_furnace_whistle	[[col:magic]]From the Legion of Azgorh.[[/col]] Sounds through the whole Fortress when a furnace runs cold. It is a very rare sound.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_ash_glass	Ash-Glass	false
+ancillaries_colour_text_derpy_legion_of_azgorh_ash_glass	[[col:magic]]From the Legion of Azgorh.[[/col]] Grey glass. Look through it at a K'daai and you see what is actually in there.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_binding_brazier	Binding Brazier	false
+ancillaries_colour_text_derpy_legion_of_azgorh_binding_brazier	[[col:magic]]From the Legion of Azgorh.[[/col]] Keeps the fire-daemons attentive between battles. It is never allowed to gutter.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_the_azgorh_muster_roll	The Azgorh Muster-Roll	false
+ancillaries_colour_text_derpy_legion_of_azgorh_the_azgorh_muster_roll	[[col:magic]]From the Legion of Azgorh.[[/col]] Every gun and every crew in the Legion of Azgorh, and what became of both.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_drazhoath_s_signet	Drazhoath's Signet	false
+ancillaries_colour_text_derpy_legion_of_azgorh_drazhoath_s_signet	[[col:magic]]From the Legion of Azgorh.[[/col]] Drazhoath's mark, pressed in hot wax that never quite cools.	false
+ancillaries_onscreen_name_derpy_zhatan_guard_sergeant_s_axe	Guard Sergeant's Axe	false
+ancillaries_colour_text_derpy_zhatan_guard_sergeant_s_axe	[[col:magic]]From the Warhost of Zharr.[[/col]] Standard issue to sergeants. Recovered and reissued, indefinitely.	false
+ancillaries_onscreen_name_derpy_zhatan_blackshard_maul	Blackshard Maul	false
+ancillaries_colour_text_derpy_zhatan_blackshard_maul	[[col:magic]]From the Warhost of Zharr.[[/col]] Blackshard is poor steel and superb at being heavy. The Guard leans on the second quality.	false
+ancillaries_onscreen_name_derpy_zhatan_hammer_of_the_infernal_guard	Hammer of the Infernal Guard	false
+ancillaries_colour_text_derpy_zhatan_hammer_of_the_infernal_guard	[[col:magic]]From the Warhost of Zharr.[[/col]] Swung on a count, in a line, alongside nine hundred others. Individually it is unremarkable.	false
+ancillaries_onscreen_name_derpy_zhatan_executioner_s_greataxe	Executioner's Greataxe	false
+ancillaries_colour_text_derpy_zhatan_executioner_s_greataxe	[[col:magic]]From the Warhost of Zharr.[[/col]] For Guardsmen who fail the standard. It has been used on the Guard more often than on anyone else.	false
+ancillaries_onscreen_name_derpy_zhatan_blacksteel	Zhatan's Blacksteel	false
+ancillaries_colour_text_derpy_zhatan_blacksteel	[[col:magic]]From the Warhost of Zharr.[[/col]] Issued to the Infernal Guard, and taken back from the dead ones. Zhatan has never had to issue this one twice.	false
+ancillaries_onscreen_name_derpy_zhatan_blackshard_mail	Blackshard Mail	false
+ancillaries_colour_text_derpy_zhatan_blackshard_mail	[[col:magic]]From the Warhost of Zharr.[[/col]] Cheap, black, and everywhere. The Guard is armoured in quantity first.	false
+ancillaries_onscreen_name_derpy_zhatan_infernal_guard_harness	Infernal Guard Harness	false
+ancillaries_colour_text_derpy_zhatan_infernal_guard_harness	[[col:magic]]From the Warhost of Zharr.[[/col]] Fitted to no one in particular, which is the point. Any Guardsman can wear any harness.	false
+ancillaries_onscreen_name_derpy_zhatan_tower_warden_plate	Tower Warden Plate	false
+ancillaries_colour_text_derpy_zhatan_tower_warden_plate	[[col:magic]]From the Warhost of Zharr.[[/col]] Marked for the Tower garrison. Wearing it outside Zharr-Naggrund is a statement.	false
+ancillaries_onscreen_name_derpy_zhatan_blacksteel_cuirass	Blacksteel Cuirass	false
+ancillaries_colour_text_derpy_zhatan_blacksteel_cuirass	[[col:magic]]From the Warhost of Zharr.[[/col]] Kept to a standard the rest of Zharr-Naggrund cannot meet, and Zhatan reminds them of it.	false
+ancillaries_onscreen_name_derpy_zhatan_bulwark	Zhatan's Bulwark	false
+ancillaries_colour_text_derpy_zhatan_bulwark	[[col:magic]]From the Warhost of Zharr.[[/col]] The full blackshard harness of Zhatan's own. The Guard does not break, and neither, so far, has this.	false
+ancillaries_onscreen_name_derpy_zhatan_guard_token	Guard Token	false
+ancillaries_colour_text_derpy_zhatan_guard_token	[[col:magic]]From the Warhost of Zharr.[[/col]] Issued with the plate. Handed back with the plate, by whoever carries the body.	false
+ancillaries_onscreen_name_derpy_zhatan_blackshard_charm	Blackshard Charm	false
+ancillaries_colour_text_derpy_zhatan_blackshard_charm	[[col:magic]]From the Warhost of Zharr.[[/col]] A blackshard offcut on a thong. Worth nothing and never sold.	false
+ancillaries_onscreen_name_derpy_zhatan_tower_ward	Tower Ward	false
+ancillaries_colour_text_derpy_zhatan_tower_ward	[[col:magic]]From the Warhost of Zharr.[[/col]] Worn by the Tower garrison. Outside Zharr-Naggrund it marks a man as somebody's problem.	false
+ancillaries_onscreen_name_derpy_zhatan_oath_plate_of_the_guard	Oath-Plate of the Guard	false
+ancillaries_colour_text_derpy_zhatan_oath_plate_of_the_guard	[[col:magic]]From the Warhost of Zharr.[[/col]] The oath, stamped into a plate rather than spoken. The Guard trusts metal further than air.	false
+ancillaries_onscreen_name_derpy_zhatan_the_unbroken_line	The Unbroken Line	false
+ancillaries_colour_text_derpy_zhatan_the_unbroken_line	[[col:magic]]From the Warhost of Zharr.[[/col]] Nine hundred names, in order of the line they held. None of them broke it.	false
+ancillaries_onscreen_name_derpy_zhatan_muster_slate	Muster-Slate	false
+ancillaries_colour_text_derpy_zhatan_muster_slate	[[col:magic]]From the Warhost of Zharr.[[/col]] The Guard's strength, updated after every engagement. It is rarely revised upward.	false
+ancillaries_onscreen_name_derpy_zhatan_guard_whistle	Guard Whistle	false
+ancillaries_colour_text_derpy_zhatan_guard_whistle	[[col:magic]]From the Warhost of Zharr.[[/col]] Three notes: hold, advance, and the one nobody has heard.	false
+ancillaries_onscreen_name_derpy_zhatan_blackshard_assay	Blackshard Assay	false
+ancillaries_colour_text_derpy_zhatan_blackshard_assay	[[col:magic]]From the Warhost of Zharr.[[/col]] Tests a blackshard billet in the time it takes to look at it. Failures go back to the pit.	false
+ancillaries_onscreen_name_derpy_zhatan_the_infernal_guard_roll	The Infernal Guard Roll	false
+ancillaries_colour_text_derpy_zhatan_the_infernal_guard_roll	[[col:magic]]From the Warhost of Zharr.[[/col]] Every Guardsman, when he joined, and how he left. Most entries end the same way.	false
+ancillaries_onscreen_name_derpy_zhatan_warrant	Zhatan's Warrant	false
+ancillaries_colour_text_derpy_zhatan_warrant	[[col:magic]]From the Warhost of Zharr.[[/col]] Zhatan's own warrant. It is not argued with, and has not been for ninety years.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_chain_glyph_charm	Chain-Glyph Charm	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_chain_glyph_charm	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] A link cut from a slave-chain and scored with one binding rune. It will not hold a daemon. It holds a Hobgoblin very well, which is all that was asked.	false
+ancillaries_onscreen_name_derpy_slaves_of_the_black_dwarf_keystone_of_the_bound_column	Keystone of the Bound Column	false
+ancillaries_colour_text_derpy_slaves_of_the_black_dwarf_keystone_of_the_bound_column	[[col:green]]From the Slaves of the Black Dwarf.[[/col]] Set into the base of a column the gangs are chained to. The stone takes the strain, the slaves take the blame, and the overseer takes neither.	false
+ancillaries_onscreen_name_derpy_baal_rite_beads_of_the_ninth_father	Rite-Beads of the Ninth Father	false
+ancillaries_colour_text_derpy_baal_rite_beads_of_the_ninth_father	[[col:red]]From the House of Baal.[[/col]] Nine beads of ash-glass, one per generation. Told through in order they steady a casting; told out of order they steady nothing and offend everyone.	false
+ancillaries_onscreen_name_derpy_baal_the_ninefold_reliquary	The Ninefold Reliquary	false
+ancillaries_colour_text_derpy_baal_the_ninefold_reliquary	[[col:red]]From the House of Baal.[[/col]] Nine ancestors' ashes in nine nested jars. Gargath opens the outermost when he wants advice, and has never yet been rude enough to open the ninth.	false
+ancillaries_onscreen_name_derpy_astragoth_prophet_s_chalk	Prophet's Chalk	false
+ancillaries_colour_text_derpy_astragoth_prophet_s_chalk	[[col:magic]]From the Disciples of Hashut.[[/col]] Ground from the bones of a Daemonsmith who miscast. Drawing the circle with it is a courtesy to the students, not a protection for the master.	false
+ancillaries_onscreen_name_derpy_astragoth_slate_of_auguries	Astragoth's Slate of Auguries	false
+ancillaries_colour_text_derpy_astragoth_slate_of_auguries	[[col:magic]]From the Disciples of Hashut.[[/col]] He writes the omen, then the year, then who was told. Three centuries of slate say he has been wrong twice, and both entries have been sanded off.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_emberbrand_censer	Emberbrand Censer	false
+ancillaries_colour_text_derpy_legion_of_azgorh_emberbrand_censer	[[col:magic]]From the Legion of Azgorh.[[/col]] Swung before the K'daai are woken, so they smell the Legion before they smell meat. It has been dropped twice. Neither bearer needed burying.	false
+ancillaries_onscreen_name_derpy_legion_of_azgorh_cinder_cage_of_azgorh	Cinder-Cage of Azgorh	false
+ancillaries_colour_text_derpy_legion_of_azgorh_cinder_cage_of_azgorh	[[col:magic]]From the Legion of Azgorh.[[/col]] A daemon of fire, kept small and kept angry. Drazhoath feeds it on the wick of a lamp and considers that generous.	false
+ancillaries_onscreen_name_derpy_conclave_the_bought_vote	The Bought Vote	false
+ancillaries_colour_text_derpy_conclave_the_bought_vote	[[col:magic]]From the Servants of the Conclave.[[/col]] Pressed into hot wax to register a vote. The Conclave has never counted the votes, only the seals, and Ghorth owns a great many seals.	false
+ancillaries_onscreen_name_derpy_conclave_the_cruel_auspice	The Cruel Auspice	false
+ancillaries_colour_text_derpy_conclave_the_cruel_auspice	[[col:magic]]From the Servants of the Conclave.[[/col]] Ghorth reads the future in it and reports whichever version serves him. The Conclave stopped asking whether it lies and started asking what it costs.	false
+ancillaries_onscreen_name_derpy_conclave_usher_s_rod	Usher's Rod	false
+ancillaries_colour_text_derpy_conclave_usher_s_rod	[[col:magic]]From the Servants of the Conclave.[[/col]] For tapping the floor when a speaker has run long. It is iron-shod, and speakers rarely run long twice.	false
+ancillaries_onscreen_name_derpy_conclave_gavel_of_adjournment	Gavel of Adjournment	false
+ancillaries_colour_text_derpy_conclave_gavel_of_adjournment	[[col:magic]]From the Servants of the Conclave.[[/col]] Struck once to close a session. Anything said afterwards is not on the record, and neither is anyone who says it.	false
+ancillaries_onscreen_name_derpy_conclave_sentencing_sceptre	Sentencing Sceptre	false
+ancillaries_colour_text_derpy_conclave_sentencing_sceptre	[[col:magic]]From the Servants of the Conclave.[[/col]] Held aloft while the verdict is read out. It has never yet been raised over an acquittal.	false
+ancillaries_onscreen_name_derpy_conclave_rod_of_the_sixth_decree	Rod of the Sixth Decree	false
+ancillaries_colour_text_derpy_conclave_rod_of_the_sixth_decree	[[col:magic]]From the Servants of the Conclave.[[/col]] The sixth decree is not written down anywhere. Every Sorcerer-Prophet knows it, and none of them will say it aloud.	false
+ancillaries_onscreen_name_derpy_conclave_ghorth_s_final_reading	Ghorth's Final Reading	false
+ancillaries_colour_text_derpy_conclave_ghorth_s_final_reading	[[col:magic]]From the Servants of the Conclave.[[/col]] Ghorth reads the charge, the evidence and the sentence in one breath. He has never yet needed a second.	false
+ancillaries_onscreen_name_derpy_conclave_session_robes	Session Robes	false
+ancillaries_colour_text_derpy_conclave_session_robes	[[col:magic]]From the Servants of the Conclave.[[/col]] Heavy, black, and cut so the wearer cannot be told from the rest of the chamber. That is the entire design brief.	false
+ancillaries_onscreen_name_derpy_conclave_vestments_of_precedent	Vestments of Precedent	false
+ancillaries_colour_text_derpy_conclave_vestments_of_precedent	[[col:magic]]From the Servants of the Conclave.[[/col]] Every ruling the wearer has won, stitched inside where only he can read them. The outside is deliberately plain.	false
+ancillaries_onscreen_name_derpy_conclave_mantle_of_held_secrets	Mantle of Held Secrets	false
+ancillaries_colour_text_derpy_conclave_mantle_of_held_secrets	[[col:magic]]From the Servants of the Conclave.[[/col]] Lined with what other Sorcerer-Prophets have confessed. Ghorth has it re-lined whenever the Conclave grows nervous.	false
+ancillaries_onscreen_name_derpy_conclave_regalia_of_the_high_seat	Regalia of the High Seat	false
+ancillaries_colour_text_derpy_conclave_regalia_of_the_high_seat	[[col:magic]]From the Servants of the Conclave.[[/col]] Worn only by whoever holds the high seat. It has been re-fitted twice in nine centuries and never re-tailored.	false
+ancillaries_onscreen_name_derpy_conclave_the_unassailable_seat	The Unassailable Seat	false
+ancillaries_colour_text_derpy_conclave_the_unassailable_seat	[[col:magic]]From the Servants of the Conclave.[[/col]] The seat is not furniture. It is the argument that no vote has ever gone against him, worn where the chamber can see.	false
+ancillaries_onscreen_name_derpy_conclave_attendance_token	Attendance Token	false
+ancillaries_colour_text_derpy_conclave_attendance_token	[[col:magic]]From the Servants of the Conclave.[[/col]] Handed in at the door and returned on leaving. Those not returned are investigated at some length.	false
+ancillaries_onscreen_name_derpy_conclave_seal_of_proxy	Seal of Proxy	false
+ancillaries_colour_text_derpy_conclave_seal_of_proxy	[[col:magic]]From the Servants of the Conclave.[[/col]] Lets one prophet vote in another's name. Ghorth holds nine of them and has never once said whose.	false
+ancillaries_onscreen_name_derpy_conclave_charm_of_the_kept_secret	Charm of the Kept Secret	false
+ancillaries_colour_text_derpy_conclave_charm_of_the_kept_secret	[[col:magic]]From the Servants of the Conclave.[[/col]] Sealed shut around something written. Opening it is a capital matter, so nobody knows whether anything is inside.	false
+ancillaries_onscreen_name_derpy_conclave_ward_of_the_high_seat	Ward of the High Seat	false
+ancillaries_colour_text_derpy_conclave_ward_of_the_high_seat	[[col:magic]]From the Servants of the Conclave.[[/col]] The high seat's own protection, renewed at every session. It has outlasted four attempts to sit in it uninvited.	false
+ancillaries_onscreen_name_derpy_conclave_the_unbroken_quorum	The Unbroken Quorum	false
+ancillaries_colour_text_derpy_conclave_the_unbroken_quorum	[[col:magic]]From the Servants of the Conclave.[[/col]] The Conclave cannot sit without quorum, and quorum cannot break while this is worn. It has not been off in eleven years.	false
+ancillaries_onscreen_name_derpy_conclave_wax_pot_of_the_chamber	Wax-Pot of the Chamber	false
+ancillaries_colour_text_derpy_conclave_wax_pot_of_the_chamber	[[col:magic]]From the Servants of the Conclave.[[/col]] The wax never sets hard enough to be permanent. The Conclave has never asked why, and Ghorth has never explained.	false
+ancillaries_onscreen_name_derpy_conclave_register_of_favours	Register of Favours	false
+ancillaries_colour_text_derpy_conclave_register_of_favours	[[col:magic]]From the Servants of the Conclave.[[/col]] Who owes what, to whom, and since when. Nothing in it is money, which is precisely what makes it dangerous.	false
+ancillaries_onscreen_name_derpy_conclave_ear_glass_of_the_long_hall	Ear-Glass of the Long Hall	false
+ancillaries_colour_text_derpy_conclave_ear_glass_of_the_long_hall	[[col:magic]]From the Servants of the Conclave.[[/col]] Held to a wall it returns whatever was said on the other side. It is small enough to be a ring, and is worn as one.	false
+ancillaries_onscreen_name_derpy_conclave_casket_of_sealed_motions	Casket of Sealed Motions	false
+ancillaries_colour_text_derpy_conclave_casket_of_sealed_motions	[[col:magic]]From the Servants of the Conclave.[[/col]] Motions the Conclave voted to seal rather than hear. They are all still in there, and they are all still valid.	false
+ancillaries_onscreen_name_derpy_conclave_the_ledger_of_owed_silence	The Ledger of Owed Silence	false
+ancillaries_colour_text_derpy_conclave_the_ledger_of_owed_silence	[[col:magic]]From the Servants of the Conclave.[[/col]] Every silence Ghorth has bought, and the price. The last column is blank, because none of them has been paid for yet.	false
