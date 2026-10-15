@@ -32,12 +32,12 @@ Design reasoning: **[docs/ANCILLARY_ACQUISITION_DESIGN.md](docs/ANCILLARY_ACQUIS
 
 | | |
 |---|---:|
-| Python generators (`tools/`) | 8,808 lines |
-| Campaign + settings Lua (`Modding Files/pack/script/`) | 3,550 lines |
+| Python generators and checks (`tools/`) | 9,192 lines |
+| Campaign + settings Lua (`Modding Files/pack/script/`) | 3,587 lines |
 | UI layouts (`.twui.xml`) | 987 lines |
-| Generated DB tables | 31 tables, 2,688 rows |
+| Generated DB tables | 30 tables, 2,636 rows |
 | Generated localisation | 1,350 strings |
-| Documentation | 79 KB |
+| Documentation | 84 KB |
 
 Everything under `Modding Files/` is **generated** - the TSVs, the three `.twui.xml` files, the
 campaign script and the settings Lua are all outputs, committed so the repo is readable without
@@ -61,8 +61,8 @@ tools/import_house_ancillaries.py   pushes the generated files into a .pack via 
 So the committed artefacts can be checked against their source:
 
 ```
-py tools/gen_commission_dilemmas.py --check    # regenerate the tables and the campaign Lua
-git diff                                       # empty, or the generator and the repo disagree
+py tools/gen_commission_dilemmas.py    # rewrites the tables and the campaign Lua in place
+git diff                               # empty, or the generator and the repo disagree
 ```
 
 ## Testing a mod that has no test framework
@@ -72,12 +72,18 @@ runtime error inside a listener is dropped silently with no log line. So the che
 the game:
 
 ```
-py tools/gen_commission_dilemmas.py --selftest
-py tools/gen_custom_abilities.py --selftest
-py tools/gen_anc_debug_script.py --selftest
+py tools/check_commission_queue.py
+py tools/check_commission_queue.py --selftest
 py tools/check_lua_api.py "Modding Files/pack/script/campaign/mod/zzz_derpy_chd_commission.lua"
 py tools/check_lua_undeclared.py
 ```
+
+`check_commission_queue.py` runs the shipped commission Lua under Lua 5.1 against a stubbed
+campaign and reads back what it launched: a normal commission, a dilemma that never drew (offered
+again once at the next turn start, then dropped), a save from before that recovery existed, and a
+completion on the same turn the head went up. `--selftest` cuts the recovery out and requires the
+check to fail. It needs `lua.exe` 5.1 and proves the queue logic, not that the game behaves the
+same way.
 
 `check_lua_api.py` indexes CA's own published script reference and flags any `cm:` / `core:` /
 `common.` call CA does not document, plus `:` versus `.` separator mistakes.
@@ -95,6 +101,11 @@ Measured 2026-09-17 over 653 script logs:
 - The rites panel is refreshed twice per open, at 0.1s and 0.5s. Across 85 opens the early pass
   failed to find CA's ritual list 27 times, and the late pass never failed once. The second
   refresh is load-bearing, not caution.
+- Measured 2026-10-15 over 2,027 script logs: every commission that reached its due turn
+  delivered its dilemma, and the only cancel ever logged was a double-perform on 2026-08-27.
+  CA's own Tower of Zharr unit-cap rituals, a seat claim and both cooldown technologies all
+  overlapped a Grand commission without cancelling it. No commission has been logged since
+  2026-09-17, so nothing is measured on the 9.0 or 2026-10-09 builds.
 - The vault route ran 61 times. The spoils route checked 163 won battles and never once met one
   of the fourteen attributed houses, so its dice roll is still unobserved.
 
@@ -109,8 +120,8 @@ re-pathed copy that drifts.
 `openpyxl` for the design sheet. `gen_commission_dilemmas.py` reads cached vanilla DB tables out
 of a gitignored `.skilltree_cache/`, populated from a local game install.
 `import_house_ancillaries.py` additionally needs [RPFM](https://github.com/Frodo45127/rpfm)
-running, since a `.pack` is a binary container that only RPFM writes. The `--selftest` paths need
-neither.
+running, since a `.pack` is a binary container that only RPFM writes. `check_commission_queue.py`
+needs neither, only Lua 5.1.
 
 **Two pieces of load-bearing weirdness.** `randomly_dropped` is `false` on all 430 items on
 purpose: set it `true` and the engine's own post-battle roll hands out scripted-only pieces for
@@ -129,6 +140,7 @@ tools/
   gen_commission_dilemmas.py   the four flows, and the campaign Lua that runs them
   gen_anc_debug_script.py      MCT settings and the debug toggles
   import_house_ancillaries.py  pushes the generated files into a .pack via RPFM
+  check_commission_queue.py    runs the commission Lua against a stubbed campaign
   anc_effect_scopes.py         generated: 1,150 effect keys and the scope vanilla uses on each
   read_vanilla_cache.py        reads cached vanilla DB tables offline
   read_pack_index.py           lists the contents of any .pack offline

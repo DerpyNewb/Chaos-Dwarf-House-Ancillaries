@@ -21,14 +21,16 @@ Vanilla counts in this doc come from `.skilltree_cache/*.json` via
 
 ## 1. The tables
 
-Vanilla ships **1,326 rituals** across **184 categories**.
+Vanilla ships **1,470 rituals** across **187 categories** (9.0, read off `db.pack` with
+`tools/read_vanilla_db.py` 2026-10-09; 8.x had 1,326 across 184).
 
 | Table | Ver. used | What it is |
 |---|---|---|
 | `rituals_tables` | **4** | the rite itself — cast, cooldown, category, icon, price pointer |
 | `campaign_group_rituals_tables` | 1 | **which factions can see it.** Not optional — see §3 |
-| `ritual_payloads_tables` | 0 | what completing it does; 1,326 rows, one per ritual |
-| `ritual_payload_*_tables` | 0 | the payload's parts: `_effect_bundles`, `_ancillaries`, `_basic_components`, `_trigger_dilemmas` |
+| `ritual_payloads_tables` | 0 | what completing it does; 1,493 rows, about one per ritual |
+| `ritual_payload_*_tables` | 0 | the payload's parts: `_ancillaries`, `_basic_components`, `_trigger_dilemmas` |
+| `ritual_payload_effect_bundles_tables` | **2** | 9.0 bumped it from 1, adding `scale_effects_by_ritual_uses`; an old fragment needs `update_table` |
 | `resource_costs_tables` | 0 | a price record; `treasury_cost` is the gold half |
 | `resource_cost_pooled_resource_junctions_tables` | 1 | the pooled-resource half, **N rows per price** |
 | `ritual_categories_tables` | — | vanilla only; `group`, `refund_on_cancel`, `trigger_events` |
@@ -46,7 +48,7 @@ global_cooldown_time · start_payload · icon · failure_cooldown_time · requir
 expended_resources · target · target_expended_resources · target_required_resources ·
 target_cooldown · target_category_cooldown · effects_while_performing · custom_cost_id ·
 on_trigger_vo_event · flags · self_payload · percentage_cost_increase_per_use · sort_order ·
-influence_cost
+influence_cost · max_times_cost_can_increase
 ```
 
 If a rite fires a dilemma, add the dilemma set —
@@ -211,10 +213,13 @@ cancel *does* raise an event to hang a self-heal on. `STANDARD_RITUAL` carries
 ### The two ways to live with it
 
 1. **`cast_time 0` + `cooldown_time`** — what all 50 vanilla rows do. Nothing below applies.
-   (The commissions themselves moved off a nonzero `cast_time` **length** on 2026-08-30 — see
-   the correction at the end of Ceiling 3 — but they still run a nonzero `cast_time` of **1**,
-   never 0, specifically to keep raising `RitualStartedEvent` for this locking rule to hang on;
-   `cast_time 0` rituals raise only `RitualCompletedEvent` and never enter this problem at all.)
+   (The commissions themselves moved the per-tier wait off `cast_time` to `cooldown_time` on
+   2026-08-30 (see the correction at the end of Ceiling 3), but they still run a nonzero
+   `cast_time`, never 0, specifically to keep raising `RitualStartedEvent` for this locking
+   rule to hang on: lesser 1, greater 1, master 2, grand 1. The Grand was 3 until
+   2026-10-15, when it was cut to 1 to shrink the window a cancel can land in; see "What does
+   not displace a commission" below. `cast_time 0` rituals raise only `RitualCompletedEvent`
+   and never enter this problem at all.)
 2. **Lock all of them** while one runs — siblings *and* the rite in flight — so the panel
    refuses the click instead of eating it. That is what the commissions do, and it costs a
    reason line on every card, which §7 ceiling 4 writes back.
@@ -244,6 +249,50 @@ Locking, done right:
   `attempt to call method 'ritual_status' (a nil value)`, about one dispatch per turn pass out
   of ~335 factions, and **an erroring listener condition takes the listener out for that
   dispatch**, so the self-heal silently never runs.
+
+### What does not displace a commission (measured 2026-10-15 in 2,027 script logs)
+
+The rule above is about a second ritual with a cast time. Two things that look like they
+should break it do not:
+
+- CA's Tower of Zharr performs a ritual on the player every few turns. The t2 sorcery and
+  t2 military seats `cm:perform_ritual` a random Hell-Forge unit cap each (every 4 turns per seat,
+  `wh3_dlc23_campaign_chd_tower_of_zharr.lua:329-360`). In `script_log_150926_1745.txt` that fired
+  at turn 58 start while a Grand (cast 3) started on turn 56 was in flight, and the Grand still
+  delivered at turn 59. `cast_time 0` rituals complete on the spot and never become the ritual
+  in flight. (`zzz_derpy_guilds.lua` near line 4236 still carries a comment saying the opposite;
+  it is wrong, and was written from this document before the measurement.)
+- A Tower seat claim, a vault dilemma and both cooldown techs (Grand cooldown 3, equal to its
+  then cast of 3) overlapped that same Grand without cancelling it.
+
+Every commission that reached its due turn in those logs delivered its dilemma; the only
+`CANCELLED` line ever logged is the 2026-08-27 double-perform. Players reported the Grand
+"cancelled twice" on 2026-10-12 with no logs, and no cause was found. No commission has been
+performed in any log since 2026-09-17, before patch 9.0 and the 2026-10-09 patch. The `CANCELLED`
+log line now carries the turn number. The Grand was cut from cast 3 to 1 as a hedge, not a fix.
+
+### The dilemma queue, and how one lost dilemma used to end it
+
+Completions go into `QUEUE[faction name]`, saved with the game, and `offer()` puts up only the
+head; `DilemmaChoiceMadeEvent` on a commission key or the binding drops the head and offers the
+next. `push()` offers a rite only when it lands at the head, so before 2026-10-15 one dilemma
+that never drew, or whose answer never reached the drain, shut every later commission out for the
+rest of the campaign and logged nothing. A header comment promised the queue "stalls until the
+next completion"; it never recovered at all.
+
+`reoffer_stale_head` now runs on the human player's `FactionTurnStart`. `LAUNCHED[faction]`
+(saved) records the turn the head went up. A head left from an earlier turn is offered once
+more; if that one is not answered either it is dropped, so a drain that is never reached costs
+one repeat dilemma and not one a turn. A `binding` head with nothing in `PENDING` is dropped, and
+a save wedged by the old script (no `LAUNCHED` entry) is unstuck the same way. It assumes a
+pending dilemma blocks End Turn, which is why "left from an earlier turn" means "lost". If that
+is ever shown false, a pending dilemma could be offered a second time.
+
+`tools/check_commission_queue.py` runs the shipped Lua under Lua 5.1 against a stubbed campaign:
+normal commission, lost dilemma, same-turn completion, an old wedged save, an empty gamble. The
+pre-fix script fails 6 of its 10 checks; `--selftest` cuts the recovery out and the harness must
+fail. It does not prove a dilemma can be lost in the real game, only that the queue used to be
+unable to recover from one.
 
 ---
 
@@ -279,6 +328,16 @@ calling the resolver function directly (clean).
 
 **This is not a cosmetic failure.** A dilemma cannot be dismissed without answering it, so a
 fired dilemma you cannot answer bricks the save.
+
+The match is not fatal everywhere: the commission pack matches its own builder dilemmas and does
+not crash. `zzz_derpy_chd_commission.lua` arms exactly this listener (`derpy_commission_answered`,
+condition `POOLS[context:dilemma()] ~= nil or == BINDING`) and the logs show it reaching its
+handler for 25 binding answers (`pushed the binding on` / `broke up`) and 27 `draining queue`
+lines (an answer that left another dilemma queued) between 2026-08-28 and 2026-09-15. So whatever
+crashed the Exchange's Hashut demands is not "a match on a builder dilemma" alone. Nothing has
+been measured on the 9.0 / 2026-10-09 builds, where no commission has run. The Resource
+Overhaul's DB-dilemma listener was seen working on 2026-10-11, which says only that
+`context:dilemma()` still returns the key string.
 
 Nothing in CA's docs hints at it and no vanilla script listens for
 `DilemmaChoiceMadeEvent` on a *scripted* dilemma, so there is no precedent to copy. If you need
@@ -571,9 +630,10 @@ cast length into it as fake text, because at the time `cast_time` carried the re
 and `cooldown_time` was unused. `HANDOFF_20260830_RITE_COOLDOWN_AND_SPOILS.md` then found **a
 ritual's `cast_time` cannot be modified by any effect** — `effect_bonus_value_ritual_junctions`
 has ten `bonus_value_id`s over 932 vanilla rows and none of them touch cast time — so the
-commissions' 2/3/4/5-turn stagger moved from `cast_time` to `cooldown_time` instead: every tier
-is now `cast_time = 1` (never 0, so `RitualStartedEvent` still fires — see §5), and
-`cooldown_time` carries the real wait. `cooldown_display` no longer needs repurposing: it now
+commissions' 2/3/4/5-turn stagger moved from `cast_time` to `cooldown_time` instead: the cast
+became short (never 0, so `RitualStartedEvent` still fires, see §5; today it is 1/1/2/1,
+lesser/greater/master/grand, from `CAST_TURNS` in the generator), and `cooldown_time` carries
+the real wait. `cooldown_display` no longer needs repurposing: it now
 shows the genuine cooldown for free.
 
 **The gap that replaced it: `CooldownUponActivation` is the raw `rituals_tables.cooldown_time`
@@ -856,7 +916,7 @@ It searches *all* descendants at each step, so a bare `"button_rituals"` is enou
 
 ## 9. Script API
 
-### The four events
+### The events
 
 `RitualStartedEvent` · `RitualCompletedEvent` · `RitualCancelledEvent` ·
 `RitualsCompletedAndDelayedEvent`.
@@ -869,6 +929,17 @@ Context on the first three: `context:ritual():ritual_key()`, `context:ritual():c
 (`ESHIN_RITUAL_DELAYED`).
 
 **Custom Tower of Zharr seats raise only `RitualCompletedEvent`**, never `RitualStartedEvent`.
+
+**9.0 added three more**, all in CA's 9.0 `scripting_doc.html` and none yet used here:
+`RitualAboutToStartEvent`, `RitualCooldownOverEvent` and `RitualCategoryCooldownOverEvent`,
+plus `cm:apply_ritual_cooldown(faction, ritual, turns)`, `ritual_cooldown_remaining` and
+`ritual:ritual_target():get_target_expended_resources()` (the cost actually paid). The cooldown
+events are the natural trigger for a "rite ready" feed. CA's worked uses:
+`wh3_dlc29_nag_black_pyramid.lua:450-470` (about-to-start and the cost paid) and
+`wh3_dlc29_glottkin_rotborne_rituals.lua:796` (cooldown over)
+(`sessions/HANDOFF_20260925_UPDATE_9_0_NEW_CAPABILITY.md` §2, which also lists
+`CcoCampaignRitual.ScriptRequirements(id)`, a script-supplied lock reason in CA's own panel -
+relevant to §7's ceiling 4, untested).
 
 ### Interfaces
 
@@ -990,5 +1061,6 @@ and the bridge has no frontend half to get back in with. Budget one clean eval p
 | [`sessions/HANDOFF_20260828_PANEL_CLOCK_AND_DROP_LEAK.md`](sessions/HANDOFF_20260828_PANEL_CLOCK_AND_DROP_LEAK.md) | the `state` vocabulary, `show_message_event`'s index, the feed icons |
 | [`sessions/HANDOFF_20260830_RITE_COOLDOWN_AND_SPOILS.md`](sessions/HANDOFF_20260830_RITE_COOLDOWN_AND_SPOILS.md) | the 2/3/4/5 stagger moves from `cast_time` to `cooldown_time`; cast_time cannot be modified by any effect; the `cooldown_mod`/`percentage_cost_mod` tech discounts |
 | [`sessions/HANDOFF_20260830_PANEL_TECHS_AND_CAST.md`](sessions/HANDOFF_20260830_PANEL_TECHS_AND_CAST.md) | the four tech effects confirmed live; `CooldownUponActivation` carries no effect modifier |
+| [`sessions/HANDOFF_20261015_COMMISSION_QUEUE_RECOVERY.md`](sessions/HANDOFF_20261015_COMMISSION_QUEUE_RECOVERY.md) | the queue could not recover from a lost dilemma (fixed); the Grand cast 3 -> 1; what the logs rule out; the cancels still unexplained |
 | [`TOWER_OF_ZHARR_CUSTOM_SEATS.md`](TOWER_OF_ZHARR_CUSTOM_SEATS.md) | the other ritual family — seats, tiers, the 11 tables |
 | [`HELLFORGE_UNIT_CAPS.md`](HELLFORGE_UNIT_CAPS.md) | the third — `<ritual>_cost_mod`, the category ceiling |

@@ -18,7 +18,9 @@ DEFAULT_SCAN = os.path.join(ROOT, "Modding Files", "pack", "script")
 SINGLETONS = {
     "cm":     {"cm", "campaign_manager"},
     "core":   {"core"},
-    "bm":     {"bm", "battle_manager"},
+    # battle_manager:new() calls set_object_class(bm, self, b) with b the empire_battle, so
+    # every battle: member answers on bm - CA calls bm:camera() 810 times
+    "bm":     {"bm", "battle_manager", "battle"},
     "common": {"common"},
 }
 SIG = re.compile(r'class="function_name"><strong><code>(.*?)</code>')
@@ -124,6 +126,36 @@ def _has_init(call_args, dotted):
     return parts[want - 1].strip() not in ("", "nil")
 
 
+def _anchored(call_args, dotted):
+    """True when the pattern is a literal that starts with ^.
+
+    WH3's string.find returns NOTHING AT ALL for an anchored pattern - not nil, no
+    values: string.find("abc", "^a") gave select("#") == 0 in game on 2026-09-28,
+    through the wh3 bridge, while string.match and string.gsub honoured the same ^
+    and stock lua.exe matches it. The Iron Court's edict lock walked the HUD for
+    string.find(id, "^button_") and found none of the five buttons on screen.
+
+    Use string.match(s, "^...") or string.sub(s, 1, n) == "..." instead.
+    """
+    depth, parts, cur = 0, [], []
+    for ch in call_args:
+        if ch in "([{":
+            depth += 1
+        elif ch in ")]}":
+            depth -= 1
+        if ch == "," and depth == 0:
+            parts.append("".join(cur))
+            cur = []
+        else:
+            cur.append(ch)
+    parts.append("".join(cur))
+    at = 1 if dotted else 0
+    if len(parts) <= at:
+        return False
+    pat = parts[at].strip()
+    return pat[:2] in ('"^', "'^") or pat[:3] == "[[^"
+
+
 # CALLS THAT DO NOT EXIST, but read as if they should. CA's own docs are the trap
 # here: each of these appears ONLY inside a code EXAMPLE for a differently-named
 # function, so grepping the docs "finds" it. Nothing in data_script.pack defines
@@ -139,6 +171,34 @@ NONEXISTENT = {
     "effect.get_localised_string": "does not exist; use common.get_localised_string",
 }
 
+# CALLS CA'S DOCS OMIT BUT CA'S OWN SHIPPED SCRIPTS MAKE. The index above is built from the docs
+# alone, so these read as unknown. Every entry names the CA files that call it - a zero-hit grep
+# of Modding Files/reference/ca_scripts_wh3 means it does not belong here.
+CA_USED = {
+    "cm:entity_add_pooled_resource_transaction":
+        "wh3_campaign_grudges.lua:870, wh3_cp1_bhashiva.lua:1354-1356 (negative values too)",
+    "cm:set_victory_mission_rewards_disabled":
+        "main_warhammer/victory_objectives_config.lua:13909 (true, every load of a 9.0 IE game)",
+}
+
+
+# AN EVENT-CONTEXT FIELD CALLED AS A METHOD. `context.string` on a campaign event is a
+# plain string field, so `context:string()` reads it (truthy), then calls it, and throws
+# "attempt to call method 'string' (a string value)". CA never writes it: across the 831
+# Lua files in reference/ca_scripts_wh3 there are 690 `context.string` FIELD reads and
+# zero `:string()` calls of any kind, so this has no legitimate spelling to spare.
+#
+# WHY ONE LINE OF IT IS SO EXPENSIVE. The throw happens inside a listener callback, and
+# CA's event_protected_callback xpcalls the callback but NOT the failure handler that runs
+# afterwards - script_error escapes event_callback and every listener still queued behind
+# the thrower is abandoned. Two such lines in zzz_derpy_iron_court_ui.lua starved 31
+# PanelOpenedCampaign and 9 PanelClosedCampaign listeners - the Zharr Exchange, the
+# commissions, the Tower of Zharr, MBXP, the Old World mod and other people's Workshop
+# mods - for as long as the Iron Court had shipped, and NOTHING reached the script log.
+# The report that finally surfaced it blamed an unrelated mod.
+# See docs/sessions/HANDOFF_20260921_PANEL_LISTENER_CHAIN_BREAK.md.
+FIELD_CALL = re.compile(r"\b(\w+)\s*:\s*(string)\s*\(\s*\)")
+
 
 def check(path, docs):
     hits = []
@@ -146,6 +206,8 @@ def check(path, docs):
         for n, line in enumerate(fh, 1):
             line = line.split("--", 1)[0]  # ponytail: naive, "--" inside a string literal wins
             for recv, sep, member in CALL.findall(line):
+                if "%s%s%s" % (recv, sep, member) in CA_USED:
+                    continue
                 seps = {docs.get(p, {}).get(member) for p in SINGLETONS[recv]}
                 seps.discard(None)
                 if not seps:
@@ -162,6 +224,11 @@ def check(path, docs):
                 elif sep != want:
                     hits.append((n, "separator", "cm:%s()%s%s() -> use '%s'"
                                  % (acc, sep, member, want)))
+            for recv, field in FIELD_CALL.findall(line):
+                hits.append((n, "field-call",
+                             "%s:%s() - .%s is a plain field, not a method; calling it "
+                             "throws and abandons every listener queued behind this one"
+                             % (recv, field, field)))
             for bad, fix in NONEXISTENT.items():
                 if bad + "(" in line:
                     hits.append((n, "nonexistent", "%s() %s" % (bad, fix)))
@@ -172,6 +239,10 @@ def check(path, docs):
                                  "string.find plain flag - corrupts the string subsystem "
                                  "process-wide for the whole game; drop it and escape the "
                                  "pattern instead"))
+                elif _anchored(args, dotted):
+                    hits.append((n, "find-anchor",
+                                 "string.find with a ^ pattern - WH3's find returns no "
+                                 "values at all for it; use string.match or string.sub"))
                 elif _has_init(args, dotted):
                     hits.append((n, "find-init",
                                  "string.find init argument - WH3's find silently returns "
@@ -226,6 +297,26 @@ def selftest():
         os.remove(tmp)
     assert got == [(2, "unknown"), (3, "separator")], got
 
+    # A CALL CA'S DOCS OMIT BUT CA'S SHIPPED SCRIPTS MAKE passes; an undocumented one CA never
+    # makes still fails, or the allowlist has swallowed the check.
+    tmp4 = os.path.join(ROOT, "_selftest_used.lua")
+    open(tmp4, "w").write("cm:entity_add_pooled_resource_transaction(r, 'j', 1)\n"
+                          "cm:entity_add_pooled_resource_transactionn(r, 'j', 1)\n")
+    try:
+        used = [(n, k) for n, k, _ in check(tmp4, docs)]
+    finally:
+        os.remove(tmp4)
+    assert used == [(2, "unknown")], used
+
+    # bm: reaches the battle: page through its second parent; a member on neither still fails.
+    tmp5 = os.path.join(ROOT, "_selftest_bm.lua")
+    open(tmp5, "w").write("bm:camera()\nbm:cameraa()\n")
+    try:
+        bm_calls = [(n, k) for n, k, _ in check(tmp5, docs)]
+    finally:
+        os.remove(tmp5)
+    assert bm_calls == [(2, "unknown")], bm_calls
+
     # THE CHAINED RECEIVER. Both halves watched - the real member must pass and the
     # shipped typo must fail, or the rule is decoration.
     tmp3 = os.path.join(ROOT, "_selftest_chain.lua")
@@ -241,6 +332,22 @@ def selftest():
         os.remove(tmp3)
     assert chain == [(2, "unknown"), (3, "separator")], chain
 
+    # THE FIELD CALLED AS A METHOD, and the correct spelling beside it. The clean line
+    # matters as much as the caught one: this rule fires on a bare `:string()` with no
+    # receiver whitelist, so a false positive here would refuse a pack.
+    tmp4 = os.path.join(ROOT, "_selftest_field.lua")
+    open(tmp4, "w").write(chr(10).join([
+        "if context.string ~= X then return end",                       # 1 clean, the fix
+        "if context.string and context:string() ~= X then return end",  # 2 caught
+        "local n = ctx:string()",                                       # 3 caught, any receiver
+        "local s = tostring(context.string)",                           # 4 clean
+    ]))
+    try:
+        field = [(n, k) for n, k, _ in check(tmp4, docs)]
+    finally:
+        os.remove(tmp4)
+    assert field == [(2, "field-call"), (3, "field-call")], field
+
     # The plain flag, in both spellings, and the shapes that must NOT trip it.
     tmp2 = os.path.join(ROOT, "_selftest_find.lua")
     open(tmp2, "w").write(
@@ -252,6 +359,10 @@ def selftest():
         'local f = string.find(s, p, 1, false)\n'         # 6 caught, init
         'local g = string.find(s, "%%(%%d+,%%d+%%)", 1)\n'  # 7 caught, commas in the pattern
         'local h = string.find(s, "%%|")\n'               # 8 clean, no init
+        'local i = string.find(s, "^button_")\n'         # 9 caught, anchored
+        'local j = s:find("^a")\n'                       # 10 caught, anchored
+        'local k = string.match(s, "^a")\n'              # 11 clean, match honours ^
+        'local l = string.find(s, "a^")\n'               # 12 clean, ^ not first
     )
     try:
         found = [(n, k) for n, k, _ in check(tmp2, docs)]
@@ -261,7 +372,8 @@ def selftest():
     # walk was case 7 exactly - a pattern and an offset - and it found nothing in
     # game for every load the mod ever did.
     assert found == [(1, "string-corruption"), (2, "string-corruption"),
-                     (5, "find-init"), (6, "find-init"), (7, "find-init")], found
+                     (5, "find-init"), (6, "find-init"), (7, "find-init"),
+                     (9, "find-anchor"), (10, "find-anchor")], found
 
     # explain() must reach BOTH doc shapes, and must carry the parameter text -
     # the half a signature-only read drops.

@@ -1133,7 +1133,7 @@ local CAST = {
 	["derpy_chd_commission_lesser"] = 1,
 	["derpy_chd_commission_greater"] = 1,
 	["derpy_chd_commission_master"] = 2,
-	["derpy_chd_commission_grand"] = 3,
+	["derpy_chd_commission_grand"] = 1,
 }
 
 -- The tech list COOLDOWN_TECHS writes, for the same reason COST_TECHS exists above.
@@ -1183,6 +1183,16 @@ local EXHAUSTED = "derpy_chd_commission_exhausted"
 -- synchronised game state, so anything derived from cm:get_local_faction_name() desyncs.
 local QUEUE_SAVE = "derpy_commission_queue"
 local QUEUE = {}       -- faction name -> { ritual_key, ... }; [1] is the one on screen
+
+-- faction name -> { turn = when its queue head last went up, again = re-offered once }.
+-- A dilemma is assumed to block End Turn, so a head from an earlier turn was lost, not pending.
+local LAUNCH_SAVE = "derpy_commission_launched"
+local LAUNCHED = {}
+
+local function note_launch(faction, again)
+	LAUNCHED[faction:name()] = { turn = cm:model():turn_number(), again = again }
+	cm:set_saved_value(LAUNCH_SAVE, LAUNCHED)
+end
 
 local function log(msg)
 	out("XXX derpy_commission "..tostring(msg).." XXX")
@@ -1450,6 +1460,7 @@ local function roll_rung(base)
 end
 
 local function offer(faction, rk)
+	note_launch(faction, false)
 	if rk == BINDING then
 		return offer_binding(faction)
 	end
@@ -1529,6 +1540,7 @@ end
 cm:add_first_tick_callback(
 	function()
 		QUEUE = cm:get_saved_value(QUEUE_SAVE) or {}
+		LAUNCHED = cm:get_saved_value(LAUNCH_SAVE) or {}
 		PENDING = cm:get_saved_value(BINDING_SAVE) or {}
 	end
 )
@@ -1585,6 +1597,30 @@ core:add_listener(
 -- intervention factions), whose bare null interface carries ONLY is_null_interface - any
 -- other call on it is "attempt to call method (a nil value)", one BIG FAT SCRIPT ERROR per
 -- turn pass, which took the self-heal down with it. Observed 6 errors / 2004 dispatches.
+-- Re-offer a head left from an earlier turn once, then drop it. A save from before LAUNCHED
+-- has no entry and gets the same single repeat.
+local function reoffer_stale_head(faction)
+	local fname = faction:name()
+	local q = QUEUE[fname]
+	local seen = LAUNCHED[fname]
+	if not q or not q[1] or (seen and seen.turn == cm:model():turn_number()) then
+		return
+	end
+	if (q[1] == BINDING and not PENDING[fname]) or (seen and seen.again) then
+		log(fname.." drops "..q[1].." - it was already offered twice or has nothing to offer")
+		table.remove(q, 1)
+		save_queue()
+		if q[1] then
+			offer(faction, q[1])
+		end
+		return
+	end
+	log(fname.." re-offers "..q[1].." - still queued from turn "
+		..tostring(seen and seen.turn).." (waiting: "..#q..")")
+	offer(faction, q[1])
+	note_launch(faction, true)
+end
+
 core:add_listener(
 	"derpy_commission_unstick",
 	"FactionTurnStart",
@@ -1592,7 +1628,11 @@ core:add_listener(
 		return has_commissions(context:faction())
 	end,
 	function(context)
-		resync_locks(context:faction())
+		local faction = context:faction()
+		resync_locks(faction)
+		if faction:is_human() then
+			reoffer_stale_head(faction)
+		end
 	end,
 	true
 )
@@ -1612,7 +1652,8 @@ core:add_listener(
 	function(context)
 		local faction = context:performing_faction()
 		local who = (faction and not faction:is_null_interface()) and faction:name() or "?"
-		log(who.." CANCELLED "..context:ritual():ritual_key())
+		log(who.." CANCELLED "..context:ritual():ritual_key().." on turn "
+			..tostring(cm:model():turn_number()))
 		-- resync, NOT a blanket unlock: if this cancel is the engine dropping rite A
 		-- because rite B was just started, B is still in flight and must stay unlocked
 		-- while the rest stay locked.
@@ -1626,8 +1667,7 @@ core:add_listener(
 -- Drain. The head is always the dilemma on screen because that is the only one ever
 -- launched, so a mismatch means the engine reordered something - log it and drop the head
 -- anyway rather than let the queue wedge and swallow every later commission.
--- ponytail: no recovery if a dilemma is lost outright (queue stalls until the next
--- completion). Add a turn-start re-launch of the head if that is ever seen happening.
+-- A dilemma lost outright is recovered at turn start by reoffer_stale_head above.
 core:add_listener(
 	"derpy_commission_answered",
 	"DilemmaChoiceMadeEvent",
@@ -2236,10 +2276,7 @@ local RUNNING_TEXT = "The forge is working on this order. Nothing else can be co
 -- 45 characters each and does not grow - RUNNING_TEXT is 86 and renders complete, so
 -- anything at or under that is safe and a third line is untested. Keep it short.
 --
--- %d is the tier's COOLDOWN now, not its cast: the wait moved from cast_time to
--- cooldown_time (see CAST_TURNS in the generator), so the payout is always next turn and
--- what differs per tier is how long before that order can be placed again. It is read live
--- off the card rather than baked, because the tech tree shortens it.
+-- %d is the cast: turns until the pieces arrive. The cooldown is drawn in the card's clock.
 local READY_TEXT = "Ready in %d turn(s). Seven pieces are laid out - you take one."
 
 -- Tier order, which is neither alphabetical (that is RITES) nor anything the panel can

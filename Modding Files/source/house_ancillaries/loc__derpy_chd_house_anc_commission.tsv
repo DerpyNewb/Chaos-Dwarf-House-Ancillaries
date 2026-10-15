@@ -330,17 +330,17 @@ campaign_payload_ui_details_description_derpy_chd_binding_risk	Double it. A seco
 campaign_payload_ui_details_description_derpy_chd_binding_great	Strengthen it. One of a kind, if it takes.	false
 campaign_payload_ui_details_description_derpy_chd_binding_melt	Melt it down. The piece is gone for good.	false
 derpy_chd_binding_unique_title	The Binding Takes	false
-derpy_chd_binding_unique_primary	It went deeper than the Daemonsmith intended. The piece you commissioned went into the binding and did not come back out.	false
-derpy_chd_binding_unique_secondary	What is on the anvil in its place is one of a kind, and he is already regretting having shown you it could be done.	false
+derpy_chd_binding_unique_primary	Your Piece Is Spent on a Unique	false
+derpy_chd_binding_unique_secondary	The binding went deeper than the Daemonsmith intended. The piece you commissioned went into it and did not come back out. What lies on the anvil in its place is one of a kind, and he already regrets showing you it could be done.	false
 derpy_chd_binding_win_title	The Binding Holds	false
-derpy_chd_binding_win_primary	It took. The second piece came off the anvil with the first still glowing.	false
-derpy_chd_binding_win_secondary	Both are yours. The forge-masters are not saying how, and you are not asking.	false
+derpy_chd_binding_win_primary	You Keep Both Pieces	false
+derpy_chd_binding_win_secondary	The binding took. The second piece came off the anvil while the first was still glowing, and both are yours. The forge-masters are not saying how, and you are not asking.	false
 derpy_chd_binding_down_title	The Binding Slips	false
-derpy_chd_binding_down_primary	The metal took the change badly. The piece you commissioned is gone, and what was salvaged off the anvil works only after a fashion.	false
-derpy_chd_binding_down_secondary	You hold a lesser piece than the one you ordered. The order will not be amended.	false
+derpy_chd_binding_down_primary	A Lesser Piece Replaces Yours	false
+derpy_chd_binding_down_secondary	The metal took the change badly. The piece you commissioned is gone, and what the Daemonsmith salvaged off the anvil is a lesser piece than the one you ordered. The order will not be amended.	false
 derpy_chd_binding_ruin_title	The Binding Turns Inward	false
-derpy_chd_binding_ruin_primary	It went into the metal and kept going, and there was nothing left to rack when it stopped.	false
-derpy_chd_binding_ruin_secondary	The piece is gone. The shift is gone. Nothing came back.	false
+derpy_chd_binding_ruin_primary	Your Piece Is Destroyed	false
+derpy_chd_binding_ruin_secondary	The binding went into the metal and kept going, and when it stopped there was nothing left to put on the rack. The piece is gone, along with the shift's work.	false
 derpy_chd_binding_slip_title	The Binding Will Not Take	false
-derpy_chd_binding_slip_primary	The Daemonsmith works at it until the glow dies, then puts his tools down without a word.	false
-derpy_chd_binding_slip_secondary	Nothing changed. The piece is exactly as it was.	false
+derpy_chd_binding_slip_primary	Your Piece Is Unchanged	false
+derpy_chd_binding_slip_secondary	The Daemonsmith works at it until the glow dies, then puts his tools down without a word. The piece is exactly as it was.	false

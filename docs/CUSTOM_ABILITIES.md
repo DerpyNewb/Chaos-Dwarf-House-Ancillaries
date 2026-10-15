@@ -36,6 +36,7 @@ Optional, and only where the mechanic needs them:
 | `special_ability_phase_attribute_effects_tables` | granting an attribute instead of a stat |
 | `special_ability_intensity_settings_tables` | the ability scales with something (Gazrakh scales on `damage_taken`) |
 | `unit_abilities_to_additional_ui_effects_juncs_tables` | an extra explanatory line in the tooltip |
+| `special_ability_to_invalid_usage_flags_tables` + `special_ability_to_auto_deactivate_flags_tables` | melee-only: `out_of_melee` in both, as Kharkadon's capstone aura ships it (`tools/gen_new_house_lords.py`) |
 
 ## The enable link is the whole trick
 
@@ -47,7 +48,10 @@ effect_bonus_value_unit_ability_junctions_tables
 ```
 
 Vanilla usage across 4,707 rows: `enable` 2106, `recharge_mod` 1049, `cost_mod` 506,
-`enable_overchage` 395, `miscast_percentage_mod` 156, `disable` 114, `uses_mod` 94.
+`enable_overchage` 395, `miscast_percentage_mod` 156, `disable` 114, `uses_mod` 94. In 9.0
+(read 2026-10-09 with `tools/read_vanilla_db.py`) it is 5,608 rows and fifteen values: `enable`
+2298, `recharge_mod` 1524, `cost_mod` 550, `enable_overchage` 408, `miscast_percentage_mod` 161,
+`uses_mod` 141, `disable` 136, then eight smaller `*_mod`s and `disable_overchage` 3.
 
 `unit_abilities_tables.requires_effect_enabling` is a **different** thing. The *spell*
 `wh3_dlc23_spell_hashut_hell_hammer` sets it `true`; the *item ability* sets it `false` and is
@@ -60,7 +64,7 @@ unit_abilities_tables
   key=<ability>  requires_effect_enabling=false  icon_name=<icon>  type=wh_type_augment
   uniqueness=wh_main_anc_group_unique  is_unit_upgrade=true  source_type=active
 
-unit_special_abilities_tables            (70 columns; the ones that matter)
+unit_special_abilities_tables            (71 columns at v74; the ones that matter)
   key=<ability>  active_time=48  recharge_time=120  num_uses=-1
   affect_self=true  always_affect_self=true  passive=false
   targetting_aoe=wh_abilities_generic_buff  ai_usage=augment_melee_self
@@ -96,6 +100,10 @@ unit_abilities_tooltip_text_<ability>      the description             (1,457 va
 
 `special_ability_phases_onscreen_name_<phase>` exists but vanilla leaves it **empty** on this
 example, so it is not required.
+
+Write the tooltip text as lore. The engine already prints the stat, target, range, duration and
+cooldown lines under it, and a paragraph restating them was rejected on sight in game
+(`docs/sessions/HANDOFF_20261006_KHARKADON_ITEMS.md`).
 
 Separately, `effects_description_<effect>` is what the **ancillary panel** prints — that is the
 `Ability: "…"` line, and it is a different key from the ability's own name. See
@@ -192,12 +200,13 @@ That is how a buff-with-a-drawback is built, and we use none of it.
 
 `special_ability_phases.effect_type = negative`, `target_enemies = true` on the junction,
 `targetting_aoe = wh_abilities_generic_debuff`, `ai_usage = hex_melee` or `hex_melee_area`.
-Vanilla's negative phases: 832 of 2,304.
+Vanilla's negative phases: 832 of 2,304 (9.0: 921 of 2,526, plus 14 `neutral`).
 
 ### Attributes, not just stats
 
 `special_ability_phase_attribute_effects_tables` is `(attribute, phase, attribute_type)` where
-`attribute_type` is `positive` (409 rows) or `negative` (42). It grants a real attribute for
+`attribute_type` is `positive` (409 rows) or `negative` (42); 452 and 51 in 9.0, and the full
+key list is in `docs/ABILITIES.md` §8. It grants a real attribute for
 the phase's duration — `causes_fear`, `causes_terror`, `unbreakable`, `immune_to_psychology`,
 `fatigue_immune`, `flying`, `invulnerable`, `cannot_die`, `charge_reflection`,
 `devastating_flanker`, `expendable`, `force_rally`, `glorious_charge`, `can_block_missiles_360`
@@ -212,7 +221,7 @@ seven of the 30 abilities as attribute grants rather than stat bumps. See `docs/
 - `special_ability_intensity_settings_tables` makes an ability scale with something.
   Armour of Gazrakh scales on `damage_taken`, `linear_multiplier`, max 300.
 - A **passive** is `source_type=passive` plus `unit_special_abilities.passive=true`. The
-  Rare rungs currently take a generic attribute effect where a real passive would read better.
+  Rare tier currently takes a generic attribute effect where a real passive would read better.
 
 ## What this does not cover
 
@@ -224,6 +233,10 @@ seven of the 30 abilities as attribute grants rather than stat bumps. See `docs/
 - Army abilities (`army_special_abilities_tables`) and agent abilities.
 
 ## Reading vanilla tables at all
+
+**With RPFM shut**, `py tools/read_vanilla_db.py unit_abilities_tables` decodes any table out of
+CA's `db.pack` (since 2026-09-24), and `tools/read_vanilla_cache.py` reads the tables already in
+`.skilltree_cache`. The MCP route below is for when RPFM is open anyway.
 
 `global_search` returned zero matches for every pattern tried, including controls that certainly
 exist — it is not a usable route here. What works:

@@ -221,7 +221,10 @@ TIERS = [
 # The cast itself can NEVER be shortened - effect_bonus_value_ritual_junctions has ten
 # bonus_value_ids over 932 vanilla rows and not one of them reaches cast_time. Only the
 # cooldown half is reducible, which is the other reason to keep the cast small.
-CAST_TURNS = {"lesser": 1, "greater": 1, "master": 2, "grand": 3}
+#
+# Grand cast cut 3 -> 1 (2026-10-15) after cancel reports with no known cause; see HANDOFF_20261015.
+# Keep every cast below its cooldown so the technology cut stays visible.
+CAST_TURNS = {"lesser": 1, "greater": 1, "master": 2, "grand": 1}
 
 COOLDOWN_EFFECT = "derpy_chd_commission_cooldown_mod"
 # A bare filename under ui/campaign ui/effect_bundles/ in ui.pack; the pack ships no image.
@@ -509,31 +512,39 @@ BINDING_OUTCOMES = [
     # takes loc KEYS, so no line can name the item - the feed message is the player's only
     # notice that the commissioned piece was consumed, and UNIQUE shipped reading as a pure
     # gain. Three of the five take the piece: UNIQUE, DOWNGRADE and RUIN.
+    #
+    # PRIMARY IS THE SUBTITLE, SECONDARY THE BODY (2026-10-10). The panel draws primary in
+    # the large font under the title and secondary in the boxed panel below it; CA's own
+    # rows keep primary to a few words. Ours had the body in the large font.
     ("UNIQUE", "derpy_chd_binding_unique",
      "The Binding Takes",
-     "It went deeper than the Daemonsmith intended. The piece you commissioned went into "
-     "the binding and did not come back out.",
-     "What is on the anvil in its place is one of a kind, and he is already regretting "
-     "having shown you it could be done.", True),
+     "Your Piece Is Spent on a Unique",
+     "The binding went deeper than the Daemonsmith intended. The piece you commissioned "
+     "went into it and did not come back out. What lies on the anvil in its place is one "
+     "of a kind, and he already regrets showing you it could be done.", True),
     ("DOUBLE", "derpy_chd_binding_win",
      "The Binding Holds",
-     "It took. The second piece came off the anvil with the first still glowing.",
-     "Both are yours. The forge-masters are not saying how, and you are not asking.", True),
+     "You Keep Both Pieces",
+     "The binding took. The second piece came off the anvil while the first was still "
+     "glowing, and both are yours. The forge-masters are not saying how, and you are not "
+     "asking.", True),
     ("DOWNGRADE", "derpy_chd_binding_down",
      "The Binding Slips",
-     "The metal took the change badly. The piece you commissioned is gone, and what was "
-     "salvaged off the anvil works only after a fashion.",
-     "You hold a lesser piece than the one you ordered. The order will not be amended.", False),
+     "A Lesser Piece Replaces Yours",
+     "The metal took the change badly. The piece you commissioned is gone, and what the "
+     "Daemonsmith salvaged off the anvil is a lesser piece than the one you ordered. The "
+     "order will not be amended.", False),
     ("RUIN", "derpy_chd_binding_ruin",
      "The Binding Turns Inward",
-     "It went into the metal and kept going, and there was nothing left to rack when it "
-     "stopped.",
-     "The piece is gone. The shift is gone. Nothing came back.", False),
+     "Your Piece Is Destroyed",
+     "The binding went into the metal and kept going, and when it stopped there was "
+     "nothing left to put on the rack. The piece is gone, along with the shift's work.",
+     False),
     ("KEPT", "derpy_chd_binding_slip",
      "The Binding Will Not Take",
+     "Your Piece Is Unchanged",
      "The Daemonsmith works at it until the glow dies, then puts his tools down without "
-     "a word.",
-     "Nothing changed. The piece is exactly as it was.", False),
+     "a word. The piece is exactly as it was.", False),
 ]
 
 # THE TWO PUSHES. One button covering all four outcomes made the good ones indivisible -
@@ -717,6 +728,11 @@ def vanilla_pool():
         import read_vanilla_cache as rvc
         anc, _ = rvc.load("ancillaries")
         items, fields = rvc.load("faction_set_items")
+        # faction_set says who may OWN an item, not who may WEAR it. Seven vanilla items drop at
+        # random and are still locked to one agent subtype; none is CHD-eligible today, so this
+        # changes nothing yet - it is here so a patch cannot slip one in (2026-09-24, the victory
+        # trophies shipped five of Zhatan's and Gorduz's items this way).
+        locked = {r["ancillary"] for r in rvc.load("ancillaries_included_agent_subtypes")[0]}
     except Exception as exc:                       # noqa: BLE001 - the message is the point
         raise SystemExit(
             "cannot read the vanilla ancillary tables from .skilltree_cache: %s\n"
@@ -765,7 +781,7 @@ def vanilla_pool():
     for r in anc:
         if r["faction_set"] not in ok or r["category"] in VANILLA_SKIP_CATEGORIES:
             continue
-        if not r["randomly_dropped"]:
+        if not r["randomly_dropped"] or r["key"] in locked:
             continue
         rung, slot = rung_of(r["uniqueness_score"]), slot_of(r)
         if rung is None or slot not in slots:
@@ -1055,6 +1071,9 @@ def main():
     loc.append(["campaign_payload_ui_details_description_" + BINDING_MELT,
                 BINDING_MELT_TEXT, "false"])
     for _, key, title, primary, secondary, _good in BINDING_OUTCOMES:
+        # One line of large type, as CA's own primaries are; the sentences go in secondary.
+        assert len(primary) <= 36 and not primary.endswith("."), "subtitle: " + key
+        assert secondary, "a blank secondary draws an empty plate: " + key
         loc.append([key + "_title", title, "false"])
         loc.append([key + "_primary", primary, "false"])
         loc.append([key + "_secondary", secondary, "false"])
@@ -1248,6 +1267,16 @@ local EXHAUSTED = "%(exhausted)s"
 -- synchronised game state, so anything derived from cm:get_local_faction_name() desyncs.
 local QUEUE_SAVE = "derpy_commission_queue"
 local QUEUE = {}       -- faction name -> { ritual_key, ... }; [1] is the one on screen
+
+-- faction name -> { turn = when its queue head last went up, again = re-offered once }.
+-- A dilemma is assumed to block End Turn, so a head from an earlier turn was lost, not pending.
+local LAUNCH_SAVE = "derpy_commission_launched"
+local LAUNCHED = {}
+
+local function note_launch(faction, again)
+\tLAUNCHED[faction:name()] = { turn = cm:model():turn_number(), again = again }
+\tcm:set_saved_value(LAUNCH_SAVE, LAUNCHED)
+end
 
 local function log(msg)
 \tout("XXX derpy_commission "..tostring(msg).." XXX")
@@ -1503,6 +1532,7 @@ local function roll_rung(base)
 end
 
 local function offer(faction, rk)
+\tnote_launch(faction, false)
 \tif rk == BINDING then
 \t\treturn offer_binding(faction)
 \tend
@@ -1582,6 +1612,7 @@ end
 cm:add_first_tick_callback(
 \tfunction()
 \t\tQUEUE = cm:get_saved_value(QUEUE_SAVE) or {}
+\t\tLAUNCHED = cm:get_saved_value(LAUNCH_SAVE) or {}
 \t\tPENDING = cm:get_saved_value(BINDING_SAVE) or {}
 \tend
 )
@@ -1638,6 +1669,30 @@ core:add_listener(
 -- intervention factions), whose bare null interface carries ONLY is_null_interface - any
 -- other call on it is "attempt to call method (a nil value)", one BIG FAT SCRIPT ERROR per
 -- turn pass, which took the self-heal down with it. Observed 6 errors / 2004 dispatches.
+-- Re-offer a head left from an earlier turn once, then drop it. A save from before LAUNCHED
+-- has no entry and gets the same single repeat.
+local function reoffer_stale_head(faction)
+\tlocal fname = faction:name()
+\tlocal q = QUEUE[fname]
+\tlocal seen = LAUNCHED[fname]
+\tif not q or not q[1] or (seen and seen.turn == cm:model():turn_number()) then
+\t\treturn
+\tend
+\tif (q[1] == BINDING and not PENDING[fname]) or (seen and seen.again) then
+\t\tlog(fname.." drops "..q[1].." - it was already offered twice or has nothing to offer")
+\t\ttable.remove(q, 1)
+\t\tsave_queue()
+\t\tif q[1] then
+\t\t\toffer(faction, q[1])
+\t\tend
+\t\treturn
+\tend
+\tlog(fname.." re-offers "..q[1].." - still queued from turn "
+\t\t..tostring(seen and seen.turn).." (waiting: "..#q..")")
+\toffer(faction, q[1])
+\tnote_launch(faction, true)
+end
+
 core:add_listener(
 \t"derpy_commission_unstick",
 \t"FactionTurnStart",
@@ -1645,7 +1700,11 @@ core:add_listener(
 \t\treturn has_commissions(context:faction())
 \tend,
 \tfunction(context)
-\t\tresync_locks(context:faction())
+\t\tlocal faction = context:faction()
+\t\tresync_locks(faction)
+\t\tif faction:is_human() then
+\t\t\treoffer_stale_head(faction)
+\t\tend
 \tend,
 \ttrue
 )
@@ -1665,7 +1724,8 @@ core:add_listener(
 \tfunction(context)
 \t\tlocal faction = context:performing_faction()
 \t\tlocal who = (faction and not faction:is_null_interface()) and faction:name() or "?"
-\t\tlog(who.." CANCELLED "..context:ritual():ritual_key())
+\t\tlog(who.." CANCELLED "..context:ritual():ritual_key().." on turn "
+\t\t\t..tostring(cm:model():turn_number()))
 \t\t-- resync, NOT a blanket unlock: if this cancel is the engine dropping rite A
 \t\t-- because rite B was just started, B is still in flight and must stay unlocked
 \t\t-- while the rest stay locked.
@@ -1679,8 +1739,7 @@ core:add_listener(
 -- Drain. The head is always the dilemma on screen because that is the only one ever
 -- launched, so a mismatch means the engine reordered something - log it and drop the head
 -- anyway rather than let the queue wedge and swallow every later commission.
--- ponytail: no recovery if a dilemma is lost outright (queue stalls until the next
--- completion). Add a turn-start re-launch of the head if that is ever seen happening.
+-- A dilemma lost outright is recovered at turn start by reoffer_stale_head above.
 core:add_listener(
 \t"derpy_commission_answered",
 \t"DilemmaChoiceMadeEvent",
@@ -2147,10 +2206,7 @@ local RUNNING_TEXT = "The forge is working on this order. Nothing else can be co
 -- 45 characters each and does not grow - RUNNING_TEXT is 86 and renders complete, so
 -- anything at or under that is safe and a third line is untested. Keep it short.
 --
--- %%d is the tier's COOLDOWN now, not its cast: the wait moved from cast_time to
--- cooldown_time (see CAST_TURNS in the generator), so the payout is always next turn and
--- what differs per tier is how long before that order can be placed again. It is read live
--- off the card rather than baked, because the tech tree shortens it.
+-- %%d is the cast: turns until the pieces arrive. The cooldown is drawn in the card's clock.
 local READY_TEXT = "Ready in %%d turn(s). Seven pieces are laid out - you take one."
 
 -- Tier order, which is neither alphabetical (that is RITES) nor anything the panel can
