@@ -8,7 +8,7 @@ if not mct then return end
 
 local m = mct:register_mod("derpy_chd_house_ancillaries")
 m:set_title("Chaos Dwarf House Ancillaries")
-m:set_author("derpy")
+m:set_author("_D3rpyN3wb_")
 m:set_description("430 ancillaries across 14 Chaos Dwarf houses - five each of follower, banner, weapon, armour, talisman and enchanted item, plus ten arcane items. Switch a house off to keep its items out of your pool, or turn on the debug grant to receive every enabled item at campaign start.")
 
 m:add_new_section("debug", "Debug")

@@ -166,7 +166,7 @@ That is one of **thirty** shapes vanilla uses, not eight — the full distributi
 
 | type | rows | what it is |
 |---|---|---|
-| `wh_type_augment` | 715 | self/single-target buff — **all we build** |
+| `wh_type_augment` | 715 | self/single-target buff — **all we built until 2026-08-26** |
 | `wh_type_area_of_augments` | 437 | buff everyone nearby |
 | `wh_type_area_of_hexes` | 244 | debuff an area of enemies |
 | `wh_type_hex` | 176 | debuff one enemy |
@@ -194,7 +194,8 @@ special_ability_to_special_ability_phase_junctions
 ```
 
 Note the two junction rows: one ability can drive several phases with different targeting.
-That is how a buff-with-a-drawback is built, and we use none of it.
+That is how a buff-with-a-drawback is built. We used none of it until the 2026-08-26 rework;
+`tithe_of_blood` and `tally_of_the_fallen` now do (`docs/ABILITIES.md` §7).
 
 ### For a hex (debuff)
 
@@ -236,25 +237,24 @@ seven of the 30 abilities as attribute grants rather than stat bumps. See `docs/
 
 **With RPFM shut**, `py tools/read_vanilla_db.py unit_abilities_tables` decodes any table out of
 CA's `db.pack` (since 2026-09-24), and `tools/read_vanilla_cache.py` reads the tables already in
-`.skilltree_cache`. The MCP route below is for when RPFM is open anyway.
+`.skilltree_cache`. The MCP route below works too; `rpfm_server` starts itself.
 
-`global_search` returned zero matches for every pattern tried, including controls that certainly
-exist — it is not a usable route here. What works:
+In v1, `global_search` returned zero matches for every pattern tried, including controls that
+certainly exist, so it was not a usable route here (its v2 successor `run_search` has not been
+retried). What works, in the RPFM 5.3+ API through `tools/rpfm_client.py`:
 
 ```python
-I.call("set_game_selected", {"game_name": "warhammer_3", "rebuild_dependencies": True})
-I.call("open_packfiles", {"paths": [any_pack]})
-I.call("extract_packed_files", {
-    "pack_key": any_pack,
-    "source_paths": json.dumps({"GameFiles": [{"File": "db/unit_abilities_tables/data__"}]}),
-    "destination_path": out, "export_as_tsv": True})
+from rpfm_client import call, ensure_game
+ensure_game(deps=True)
+call("extract_files", {"source": "game_files",
+                       "paths": ["db/unit_abilities_tables/data__"],
+                       "destination": out, "as_tsv": True})
 ```
 
-Two things bite here:
+`table_rows` reads the same table straight back as values, without a file on disk.
 
-- **The dependency cache is per session AND per call.** `set_game_selected` with
-  `rebuild_dependencies=False` binds the schema but leaves `is_there_a_dependency_database`
-  **false**, so every GameFiles read returns empty rather than erroring. Pass `True` (~3s once
-  the cache exists on disk). Building the cache itself is `generate_dependencies_cache` — 48s,
-  and `set_game_selected(rebuild_dependencies=True)` does **not** do it.
-- Each `py` invocation is a **new MCP session**, so it re-binds from scratch every time.
+One thing bites here: **until the vanilla data is loaded, every `game_files` read returns empty
+rather than erroring.** `ensure_game(deps=True)` loads it (~3 s from the on-disk cache) and
+rebuilds an outdated cache (`generate_dependencies_cache`, ~85 s) the first time after an RPFM
+or game update. Before 5.3 this cost every `py` invocation its own session and its own rebind;
+the session is shared now, so a second run usually finds it loaded.

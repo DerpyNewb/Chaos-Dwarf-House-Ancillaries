@@ -89,7 +89,7 @@ def mct_file(hs):
          '',
          'local m = mct:register_mod(%s)' % lua_str(MCT_KEY),
          'm:set_title("Chaos Dwarf House Ancillaries")',
-         'm:set_author("derpy")',
+         'm:set_author("_D3rpyN3wb_")',
          'm:set_description("%d ancillaries across %d Chaos Dwarf houses - five each of '
          'follower, banner, weapon, armour, talisman and enchanted item, plus ten arcane '
          'items. Switch a house off to keep its items out of your pool, or turn on the '

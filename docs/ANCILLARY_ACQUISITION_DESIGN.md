@@ -11,7 +11,10 @@ refreshed to the 430-item build.
 `ancillaries.randomly_dropped` is **`false` on all 430**: it had been `true` on the 344
 non-Uniques, and the engine's post-battle roll was handing them out for free past every flow
 (`HANDOFF_20260828_PANEL_CLOCK_AND_DROP_LEAK.md` §2). Read this doc for *why* each flow is
-shaped the way it is; read the handoffs for what shipped.
+shaped the way it is; read the handoffs for what shipped. The latest change to flow A is
+`HANDOFF_20261015_COMMISSION_QUEUE_RECOVERY.md`: a lost dilemma no longer wedges the saved
+queue (a stale head is re-offered once, then dropped; `tools/check_commission_queue.py`), and the
+Grand casts in 1 turn, not 3. Player-reported cancels are still unexplained.
 
 Every mechanism below was checked against vanilla `db.pack` and CA's own scripting docs.
 
@@ -40,7 +43,7 @@ forge-made items as their own tier.
 | Table | Grants on |
 |---|---|
 | `ritual_payload_ancillaries_tables` | a ritual completing |
-| `character_skill_level_to_ancillaries_junctions_tables` | taking a skill — HLL already uses this for the 13 lords' gear |
+| `character_skill_level_to_ancillaries_junctions_tables` | taking a skill — HLL already uses this for its lords' gear (16 lords on 2026-11-23) |
 | `technology_nodes_to_ancillaries_junctions_tables` | researching a technology |
 | `character_ancillary_quest_ui_details_tables` | a lord reaching a `rank`, optionally `instant`, optionally a quest battle |
 | `start_pos_character_ancillaries_tables` | campaign start |
@@ -73,6 +76,9 @@ Each tier uses a different system, so nothing competes and every tier feels diff
 | **Uncommon** (90) | Hell-Forge commission — a cheap ritual | Labour | rituals + `ritual_payload_ancillaries` |
 | **Rare** (130/145) | Hell-Forge commission — an expensive ritual | Labour + Armaments | same set |
 | **Unique** (200) | claiming that house's **Tower of Zharr seat** | a seat | `ritual_payload_ancillaries` on the seat's payload, or Lua on `RitualCompletedEvent` |
+
+As built, nothing drops at random: `randomly_dropped` is false on all 430 (see the top). Battle
+loot comes from flow C's spoils, which draw from all 344 non-Uniques, not only the Commons.
 
 Why this shape:
 
@@ -116,7 +122,7 @@ It also gives the ten houses a reason to be interesting to a player who is not o
 - **Technology unlocks** — `technology_nodes_to_ancillaries_junctions_tables`, one row per
   item, no rituals, no Lua. Weakest fiction, smallest build.
 - **Lord rank** — `character_ancillary_quest_ui_details_tables` (`agent_subtype`, `rank`).
-  Good for the 13 lords, useless for the houses, since it keys on a lord not a faction.
+  Good for the legendary lords, useless for the houses, since it keys on a lord not a faction.
 - **Pure Lua** — one listener, `cm:add_ancillary_to_faction` on whatever trigger you like.
   Fastest to prototype, and the only route that can ignore `faction_set`.
 

@@ -15,20 +15,22 @@ in the tables below. The Hell-Forge unit caps are a third ritual family —
 [`HELLFORGE_UNIT_CAPS.md`](HELLFORGE_UNIT_CAPS.md).
 
 Vanilla counts in this doc come from `.skilltree_cache/*.json` via
-`tools/read_vanilla_cache.py`, readable **with RPFM closed**.
+`tools/read_vanilla_cache.py`, readable **with RPFM closed**. The table counts were re-read on
+2026-11-23 from the cache as refreshed on 2026-11-03.
 
 ---
 
 ## 1. The tables
 
-Vanilla ships **1,470 rituals** across **187 categories** (9.0, read off `db.pack` with
-`tools/read_vanilla_db.py` 2026-10-09; 8.x had 1,326 across 184).
+Vanilla ships **1,473 rituals** across **186 categories** (read off `db.pack` with
+`tools/read_vanilla_db.py` 2026-11-23; 1,470 across 187 under 9.0 on 2026-10-09; 8.x had 1,326
+across 184).
 
 | Table | Ver. used | What it is |
 |---|---|---|
 | `rituals_tables` | **4** | the rite itself — cast, cooldown, category, icon, price pointer |
 | `campaign_group_rituals_tables` | 1 | **which factions can see it.** Not optional — see §3 |
-| `ritual_payloads_tables` | 0 | what completing it does; 1,493 rows, about one per ritual |
+| `ritual_payloads_tables` | 0 | what completing it does; 1,497 rows, about one per ritual |
 | `ritual_payload_*_tables` | 0 | the payload's parts: `_ancillaries`, `_basic_components`, `_trigger_dilemmas` |
 | `ritual_payload_effect_bundles_tables` | **2** | 9.0 bumped it from 1, adding `scale_effects_by_ritual_uses`; an old fragment needs `update_table` |
 | `resource_costs_tables` | 0 | a price record; `treasury_cost` is the gold half |
@@ -89,9 +91,9 @@ id=STANDARD_RITUAL  trigger_events=False  needs_tracking=False  refund_on_cancel
 active_cooldown_can_be_increased=False  group=""  sort_order=0
 ```
 
-**`trigger_events=False` does not gate the script events.** Only 25 of 184 categories set it
+**`trigger_events=False` does not gate the script events.** Only 33 of 214 categories set it
 and `STANDARD_RITUAL` is not one — yet `RitualCompletedEvent` demonstrably fires for the
-commissions. `needs_tracking` is set on exactly two categories, both `cast_time 0`, so it is
+commissions. `needs_tracking` is set on exactly three categories, all `cast_time 0`, so it is
 not about cast time either.
 
 ---
@@ -126,7 +128,7 @@ script-locked, and vice versa.
 `rituals.expended_resources` points at a `resource_costs` row. Gold lives on that row
 (`treasury_cost`); every pooled resource is a **junction row** pointing back at it.
 
-**One `resource_costs` row takes as many junction rows as you like** — 244 vanilla price
+**One `resource_costs` row takes as many junction rows as you like** — 254 vanilla price
 records already carry more than one. A two-resource price is one `resource_costs` row and two
 `resource_cost_pooled_resource_junctions` rows. No id gymnastics.
 
@@ -175,7 +177,7 @@ price the generator already wrote.
 
 ## 5. Timing, and the one-in-flight rule
 
-**Every one of the 50 vanilla `STANDARD_RITUAL` rows is `cast_time = 0`.** The only non-zero
+**Every one of the 52 vanilla `STANDARD_RITUAL` rows is `cast_time = 0`.** The only non-zero
 cast times in the entire game are `WORLDROOTS_HEALING` (10 rows), `MOTHERLAND_RITUAL` (8),
 `GREAT_GAME_1/2/4` (2/2/2), `WAAAGH_RITUAL` (1) and `BLACK_ARK_TELEPORT` (1) — none of them
 drawn by the rites panel. So a cast time on a rite is off CA's beaten path, and §7 is the
@@ -212,7 +214,7 @@ cancel *does* raise an event to hang a self-heal on. `STANDARD_RITUAL` carries
 
 ### The two ways to live with it
 
-1. **`cast_time 0` + `cooldown_time`** — what all 50 vanilla rows do. Nothing below applies.
+1. **`cast_time 0` + `cooldown_time`** — what all 52 vanilla rows do. Nothing below applies.
    (The commissions themselves moved the per-tier wait off `cast_time` to `cooldown_time` on
    2026-08-30 (see the correction at the end of Ceiling 3), but they still run a nonzero
    `cast_time`, never 0, specifically to keep raising `RitualStartedEvent` for this locking
@@ -299,11 +301,11 @@ unable to recover from one.
 ## 6. Payloads, and firing a dilemma
 
 `rituals.completion_payload` is a FK to `ritual_payloads`. **It can never be blank** — zero of
-1,326 vanilla rituals leave it empty. When the payload is all script-side, use vanilla's
-do-nothing record **`empty`**, which 26 vanilla rituals already use.
+1,473 vanilla rituals leave it empty. When the payload is all script-side, use vanilla's
+do-nothing record **`empty`**, which 37 vanilla rituals already use.
 
 **A ritual payload may consist solely of a dilemma trigger.** `ritual_payload_trigger_dilemmas`
-is two columns (`payload`, `dilemma`) and has 2 vanilla rows; the proof case
+is two columns (`payload`, `dilemma`) and has 3 vanilla rows; the proof case
 (`wh3_dlc24_ritual_cth_mos_balance_faction_gain_doctrine`) has rows in that table and in **no
 other** `ritual_payload_*` table. `cdir_events_dilemma_option_junctions` is **not** needed for a
 ritual-fired dilemma — it gates `cm:trigger_dilemma` only.
@@ -343,7 +345,7 @@ Nothing in CA's docs hints at it and no vanilla script listens for
 `DilemmaChoiceMadeEvent` on a *scripted* dilemma, so there is no precedent to copy. If you need
 a player decision with script-side consequences, the working shape is:
 
-- `cm:show_message_event` for the ask (four tables behind the index — see §11),
+- `cm:show_message_event` for the ask (four tables behind the index — see below),
 - a deadline in `cm:set_saved_value`,
 - an existing **panel button** for the answer,
 - and the penalty applied at turn start if the deadline passes.
@@ -386,7 +388,7 @@ CA's own precedent: `script/campaign/main_warhammer/minor_cults/mc_peg_street_pa
 **Script can never invent a choice.** `cdir_events_dilemma_choices` is a fixed **17-row engine
 vocabulary** — `FIRST`…`NINTH`, `CANCEL`, `SCRIPTED_1`…`SCRIPTED_7`. Script decides what a
 choice *gives*; the DB decides that it exists, and its label. Choices-per-dilemma across all
-1,127 vanilla dilemmas: **2 → 710, 3 → 185, 4 → 209, 5 → 2, 7 → 3, 9 → 1**.
+1,167 vanilla dilemmas: **2 → 736, 3 → 193, 4 → 211, 5 → 3, 7 → 3, 9 → 1**.
 
 ### A line of prose under a button: `text_display`, and the four legal `state` values
 
@@ -401,14 +403,14 @@ this and both are recorded wrong elsewhere:
   the row's `state`, not the payload type.
 
 `campaign_payload_ui_details_tables.state` has a **fixed four-value vocabulary**, counted over
-all 704 vanilla rows:
+all 927 vanilla rows:
 
 | `state` | vanilla rows |
 |---|---|
-| `default` | 478 |
-| `positive` | 183 |
-| `negative` | 34 |
-| `positive_if_value_positive` | 9 |
+| `default` | 578 |
+| `positive` | 280 |
+| `negative` | 59 |
+| `positive_if_value_positive` | 10 |
 
 **Anything else is ignored in silence and the row draws nothing.** The shipped value was
 `"text"`, which is not one of the four; changing it to `default` made all four lines appear
@@ -419,7 +421,7 @@ Two more properties of this table, both learned the same way:
 
 - It only **styles** a payload that already draws. It never makes one draw. Vanilla has no
   `text_display` row and no `faction_ancillary_gain` row, and both render fine without one.
-- `negative` **is** legal (34 vanilla rows use it), contradicting the same handoff's §6.5.
+- `negative` **is** legal (59 vanilla rows use it), contradicting the same handoff's §6.5.
 
 ### `cm:show_message_event`'s 6th argument is not a free number
 
@@ -456,6 +458,11 @@ Schema versions, for the four rows a new message needs:
 item it is about**. Anything the player must be told about a specific item has to be true of
 every item the message can fire for.
 
+**`primary_key` is the short subtitle in large type; `secondary_key` is the body in the box.**
+Four of our mods had them the other way round until 2026-10-10 (`sessions/PATCH_NOTES_20261010_EVENT_TEXT.md`);
+each generator now refuses a subtitle over 36 characters, a subtitle ending in a full stop, or an
+empty box.
+
 ### Event-feed icons are circular badges, and they live in `ui.pack`
 
 `event_feed_message_events.override_icon` is a **bare filename**, resolved against
@@ -471,12 +478,15 @@ Extracting them to look at is unreliable: pack index entries are
 `<u32 size><u8 flag><path>NUL`, but the size is the **stored** size and the pack may be Lz4 or
 Zstd, so matching PNG blobs (signature → `IEND`) by index size lands about 40% of the time.
 RPFM MCP `extract_packed_files` on a `GameFiles` folder path returned
-`files_extracted_success` with an **empty list**.
+`files_extracted_success` with an **empty list**. (Superseded: each stored block is a `u32`
+length then a zstd frame, so `tools/read_pack_index.py`'s `read()` plus that unwrap decodes all
+70 icons offline, checked 2026-11-23; `tools/export_exchange_icons.py` records the route. RPFM
+5.3 renamed `extract_packed_files` to `extract_files`.)
 
 ### `dilemmas_tables.ui_image` is a per-culture video, and a bare name is not a fallback
 
 The looping video behind a dilemma panel is `movies/eventpics/<name>.ca_vp8`, in
-**`data/movies_ev.pack`** (646 files, all uncompressed, so `tools/read_pack_index.py` lists
+**`data/movies_ev.pack`** (693 files on 2026-11-23, all uncompressed, so `tools/read_pack_index.py` lists
 them with RPFM closed). A `ui_image` written **bare** resolves against the **viewing player's
 culture folder** — every one of CA's 42 Chaos Dwarf dilemmas writes `faction`, `politics`,
 `convoy_good`, `zharr_boon` and so on, and each of those files exists **only** under
@@ -511,7 +521,7 @@ panel also sets `is_large_dilemma`/`is_large_incident` — a different panel lay
 so a raw byte grep finds any of this with RPFM closed: find the component id, walk back to the
 nearest `<?xml` and forward to the next one, and that span is the file. (`ui/skins/**` — the
 PNGs — is in **`ui2.pack`**; `ui.pack` has no `ui/skins` at all. `local_en.pack` is Zstd and is
-*not* greppable — RPFM only.)
+*not* greppable, but `tools/read_vanilla_loc.py` decodes it with RPFM closed.)
 
 Structure: a `<hierarchy>` GUID tree plus a flat `<components>` block. **A component needs an
 entry in BOTH, bound by the same `this=` GUID** — miss the hierarchy node and it is valid,
@@ -551,7 +561,7 @@ property that 15 vanilla ritual lists sort on. Chain it on:
     .Sort(-…AbsoluteTreasuryChange + …SlaveCost, true).Sort(RitualContext.SortOrder, true)
 ```
 
-Last call is the primary key, CA's own key survives as the tie-break, and since **47 of the 50
+Last call is the primary key, CA's own key survives as the tie-break, and since **49 of the 52
 vanilla `STANDARD_RITUAL` rows leave `sort_order` 0** every other race degenerates to exactly
 CA's old order. Chained sorts are CA's own idiom, which also means the sort is *assumed* stable —
 unverified on another race's panel.
@@ -562,7 +572,7 @@ unverified on another race's panel.
 **`PooledResourceTransactionList.FirstContext`**. So a rite with two pooled costs draws **one
 price, one icon, one header total**, and which one is whatever order the engine holds the
 junction rows in — four rites from the same generator did not agree with each other. Zero of the
-50 vanilla `STANDARD_RITUAL` rows carry more than one pooled cost, so CA never had to care.
+52 vanilla `STANDARD_RITUAL` rows carry more than one pooled cost, so CA never had to care.
 
 No DB column reaches this (§4). A second visible price needs a second widget, and **neither
 host container positions it for you** — `cost` and `info_holder` have no `component_type` and
@@ -629,7 +639,8 @@ described repurposing `cooldown_display` by setting `cooldown_time` to 0 and bak
 cast length into it as fake text, because at the time `cast_time` carried the real per-tier wait
 and `cooldown_time` was unused. `HANDOFF_20260830_RITE_COOLDOWN_AND_SPOILS.md` then found **a
 ritual's `cast_time` cannot be modified by any effect** — `effect_bonus_value_ritual_junctions`
-has ten `bonus_value_id`s over 932 vanilla rows and none of them touch cast time — so the
+has eleven `bonus_value_id`s over 1,451 vanilla rows (2026-11-23) and none of them touch cast
+time — so the
 commissions' 2/3/4/5-turn stagger moved from `cast_time` to `cooldown_time` instead: the cast
 became short (never 0, so `RitualStartedEvent` still fires, see §5; today it is 1/1/2/1,
 lesser/greater/master/grand, from `CAST_TURNS` in the generator), and `cooldown_time` carries
@@ -727,8 +738,9 @@ Seven strings, no faction scoping anywhere:
 | campaign bar `button_rituals` | `{{tr:rites_button}}` / `{{tr:rites_button_tooltip}}` | `Rites` / `Perform rites to instantly…` |
 
 **`{{tr:key}}` resolves against `ui_text_replacements`, whose rows live in
-`text/db/ui_text_replacements__.loc` inside `local_en.pack`** — PFH5, Release, **Zstd**, so RPFM
-is the only way to read them. Overriding one renames the panel for Dark Elves, Lizardmen, Skaven,
+`text/db/ui_text_replacements__.loc` inside `local_en.pack`** — PFH5, Release, **Zstd**, so a
+byte grep finds nothing; read them with RPFM or with `py tools/read_vanilla_loc.py
+ui_text_replacements`, which works with RPFM closed. Overriding one renames the panel for Dark Elves, Lizardmen, Skaven,
 Khorne, Tomb Kings, High Elves and Vampire Coast in their own campaigns. Write them at runtime
 instead, in a pass that only ever runs for the local faction (§9, the culture gate).
 
@@ -768,7 +780,8 @@ is kept as `rituals_panel.twui.xml.bak_override_20260827` and is not packed.
 
 What ships instead: `ui/campaign ui/derpy_chd_rite_costs.twui.xml` and
 `derpy_chd_rite_totals.twui.xml`, both mod-owned names, created into CA's live panel by
-`zzz_derpy_chd_commission.lua` on `PanelOpenedCampaign`.
+`zzz_derpy_chd_commission.lua` on `PanelOpenedCampaign`. The pack also ships a third runtime file,
+`derpy_chd_rite_fire.twui.xml`, which draws the embers on the cards and lifts no ceiling.
 
 | Ceiling | Runtime replacement |
 |---|---|

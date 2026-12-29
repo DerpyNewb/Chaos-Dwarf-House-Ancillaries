@@ -119,8 +119,8 @@ re-pathed copy that drifts.
 **Running it locally.** The generators need Python 3, and `gen_house_ancillaries.py` needs
 `openpyxl` for the design sheet. `gen_commission_dilemmas.py` reads cached vanilla DB tables out
 of a gitignored `.skilltree_cache/`, populated from a local game install.
-`import_house_ancillaries.py` additionally needs [RPFM](https://github.com/Frodo45127/rpfm)
-running, since a `.pack` is a binary container that only RPFM writes. `check_commission_queue.py`
+`import_house_ancillaries.py` additionally needs [RPFM](https://github.com/Frodo45127/rpfm) 5.3 or
+later, since a `.pack` is a binary container that only RPFM writes. It starts RPFM's server itself. `check_commission_queue.py`
 needs neither, only Lua 5.1.
 
 **Two pieces of load-bearing weirdness.** `randomly_dropped` is `false` on all 430 items on
@@ -140,6 +140,7 @@ tools/
   gen_commission_dilemmas.py   the four flows, and the campaign Lua that runs them
   gen_anc_debug_script.py      MCT settings and the debug toggles
   import_house_ancillaries.py  pushes the generated files into a .pack via RPFM
+  rpfm_client.py               talks to RPFM's server (with rpfm_mcp_bridge.py, which starts it)
   check_commission_queue.py    runs the commission Lua against a stubbed campaign
   anc_effect_scopes.py         generated: 1,150 effect keys and the scope vanilla uses on each
   read_vanilla_cache.py        reads cached vanilla DB tables offline
